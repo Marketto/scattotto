@@ -1,0 +1,233 @@
+{
+  "title": "Scattotto privacy notice and terms of use",
+  "updated": "Version {v}",
+  "summary": [
+    "The data you enter stays on this device: the developer does not receive or see it.",
+    "No account needed and no ads.",
+    "Anonymous usage statistics are optional and you can turn them off at any time in Settings.",
+    "You use the app at your own risk, within the limits of the law: read the disclaimer below."
+  ],
+  "disclaimerTitle": "Disclaimer",
+  "disclaimer": "The app is provided free of charge \"as is\", without warranties of any kind. By installing and using it on your device you accept that, to the extent permitted by law, the developer is not liable for direct or indirect damage, data loss, device malfunctions or decisions made on the basis of what the app shows. Keep copies of important data with the export function.",
+  "approve": "I specifically approve the disclaimer (Articles 1341 and 1342 of the Italian Civil Code).",
+  "privacy": [
+    [
+      "h",
+      "1. Who is responsible",
+      "titolare"
+    ],
+    [
+      "p",
+      "Scattotto is a free and open-source app developed by Marketto on a non-professional basis. The developer does not receive, see or keep the data you enter: for this data the developer is not the controller, because it is processed on your device for purely personal or household purposes (Art. 2(2)(c) of Regulation (EU) 2016/679, \"GDPR\"). The developer is, however, the controller of the optional anonymous statistics (section 4). Privacy contact: github.com/Marketto/scattotto/issues (a public page: do not post personal data there)."
+    ],
+    [
+      "h",
+      "2. What data",
+      "dati"
+    ],
+    [
+      "p",
+      "a) Data you enter in the app: [to adapt: list the kinds of data the app handles]. b) Settings (language, theme, consent choices). c) Technical request data (IP address, browser, date and time), which the service hosting the app receives as for any website."
+    ],
+    [
+      "h",
+      "3. Where it is stored",
+      "dove"
+    ],
+    [
+      "p",
+      "The data stays in the browser storage on this device (localStorage). This storage is only used to make the app you chose work and not to track you, so it needs no consent (Art. 5(3) of Directive 2002/58/EC; in Italy Art. 122 of the Privacy Code). The app does not use cookies."
+    ],
+    [
+      "h",
+      "4. Purposes and legal bases",
+      "finalita"
+    ],
+    [
+      "p",
+      "a) Making the app work: it is the service you request by accepting the terms of use (Art. 6(1)(b) GDPR). b) Publishing and securing the website (technical logs of the host): legitimate interest of the provider (Art. 6(1)(f) GDPR). c) Anonymous usage statistics, only with your consent (Art. 6(1)(a) GDPR): they count events such as \"open\" or \"feature used\", without cookies or identifiers."
+    ],
+    [
+      "h",
+      "5. Who may receive data",
+      "destinatari"
+    ],
+    [
+      "p",
+      "No data is sold or disclosed to the developer. Technical data may reach only these providers, independent controllers under their own privacy notices: GitHub (Microsoft), which hosts the app on GitHub Pages and logs visitors' IP addresses for security; GoatCounter, only if you consent to statistics, which according to its privacy notice uses no cookies, does not store IP addresses, has its servers in the European Union and shares no data with third parties. [Add every other service the app uses, for example the cloud chosen for saving.]"
+    ],
+    [
+      "h",
+      "6. Transfers outside the European Union",
+      "trasferimenti"
+    ],
+    [
+      "p",
+      "GitHub may process technical data in the United States. According to its privacy notice, transfers rely on the EU-US adequacy decision (Data Privacy Framework, Decision (EU) 2023/1795) or on the European Commission's standard contractual clauses (Art. 45 and 46 GDPR)."
+    ],
+    [
+      "h",
+      "7. How long",
+      "conservazione"
+    ],
+    [
+      "p",
+      "Data on the device stays until you delete it in the app or clear the site data in the browser. The developer keeps nothing. Providers' technical logs follow the periods in their privacy notices."
+    ],
+    [
+      "h",
+      "8. Your rights",
+      "diritti"
+    ],
+    [
+      "p",
+      "You have the rights set out in Articles 15 to 22 GDPR: access, rectification, erasure, restriction, portability and objection. For data on the device you exercise them directly in the app (edit, export, delete); for data held by providers, contact them. You can withdraw consent to statistics at any time in Settings, without affecting your use of the app. You can lodge a complaint with the supervisory authority of the country where you live or work (in Italy the Garante per la protezione dei dati personali, garanteprivacy.it). Outside the European Union you have the equivalent rights under your country's law, for example in the United Kingdom (UK GDPR), Switzerland (FADP) or Brazil (LGPD)."
+    ],
+    [
+      "h",
+      "9. Obligation and automated decisions",
+      "obbligo"
+    ],
+    [
+      "p",
+      "You are not obliged to enter any data. The app makes no automated decisions producing legal effects concerning you (Art. 22 GDPR)."
+    ],
+    [
+      "h",
+      "10. Security",
+      "sicurezza"
+    ],
+    [
+      "p",
+      "The data is accessible to anyone who can use your device and browser. Protect the device with a screen lock, do not use the app on shared devices and keep exported copies safe."
+    ],
+    [
+      "h",
+      "11. Children",
+      "minori"
+    ],
+    [
+      "p",
+      "The app is not specifically designed for children and does not ask for age. Below the age of digital consent in their country (14 in Italy), the optional statistics may be turned on only with a parent's consent."
+    ],
+    [
+      "h",
+      "12. Changes",
+      "modifiche"
+    ],
+    [
+      "p",
+      "If this notice changes, the app shows it again and asks you to accept it before continuing."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Scope and acceptance",
+      "oggetto"
+    ],
+    [
+      "p",
+      "These terms govern the use of the app Scattotto, made available free of charge by Marketto (\"developer\"). By using the app you confirm you have read and accepted them; if you do not accept them, do not use it."
+    ],
+    [
+      "h",
+      "2. Licence",
+      "licenza"
+    ],
+    [
+      "p",
+      "The code is open source under the PolyForm Noncommercial 1.0.0 licence (github.com/Marketto/scattotto). Using the app is free and needs no registration."
+    ],
+    [
+      "h",
+      "3. Permitted use",
+      "uso"
+    ],
+    [
+      "p",
+      "Use the app lawfully. You are responsible for how you use it and for the data you enter, including data about other people: enter it only if you have the right to."
+    ],
+    [
+      "h",
+      "4. No advice",
+      "consulenza"
+    ],
+    [
+      "p",
+      "Results, suggestions and mascot phrases are for information only and do not replace a professional. Decisions made using the app are yours."
+    ],
+    [
+      "h",
+      "5. Third-party services",
+      "servizi"
+    ],
+    [
+      "p",
+      "Any optional external services (for example a cloud) are governed by their own terms; access, keys and any costs charged by providers are your responsibility."
+    ],
+    [
+      "h",
+      "6. Backups",
+      "copie"
+    ],
+    [
+      "p",
+      "Data can be lost, for example by clearing the browser data or through a device fault. Regularly export a backup copy with the dedicated function."
+    ],
+    [
+      "h",
+      "7. Availability and updates",
+      "disponibilita"
+    ],
+    [
+      "p",
+      "The app updates itself. The developer may change, suspend or discontinue it at any time; it is not guaranteed to be always available or compatible with every device."
+    ],
+    [
+      "h",
+      "8. No warranty",
+      "garanzie"
+    ],
+    [
+      "p",
+      "The app is provided \"as is\" and \"as available\", without warranties of any kind, express or implied, to the extent permitted by law."
+    ],
+    [
+      "h",
+      "9. Limitation of liability",
+      "responsabilita"
+    ],
+    [
+      "p",
+      "To the fullest extent permitted by law, the developer is not liable for direct or indirect damage arising from the use of or inability to use the app, including data loss, errors, decisions made on the basis of the app or acts of third-party services. This clause does not limit liability for wilful misconduct or gross negligence (Art. 1229 of the Italian Civil Code), for personal injury, or any rights that the law grants consumers and that cannot be waived."
+    ],
+    [
+      "h",
+      "10. Changes to the terms",
+      "modifiche"
+    ],
+    [
+      "p",
+      "The terms may change with new versions: the app shows them to you and you can keep using it only by accepting them; otherwise you can stop and export your data."
+    ],
+    [
+      "h",
+      "11. Governing law and jurisdiction",
+      "legge"
+    ],
+    [
+      "p",
+      "Italian law applies. If you are a consumer, the mandatory rules of your country of residence and the jurisdiction of the court of your place of residence or domicile remain unaffected (Art. 66-bis of Italian Legislative Decree 206/2005)."
+    ],
+    [
+      "h",
+      "12. Contact",
+      "contatti"
+    ],
+    [
+      "p",
+      "Reports and complaints: github.com/Marketto/scattotto/issues."
+    ]
+  ]
+}

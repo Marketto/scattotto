@@ -1,0 +1,233 @@
+{
+  "title": "Informativa privacy e condizioni d'uso di Scattotto",
+  "updated": "Versione {v}",
+  "summary": [
+    "I dati che inserisci restano su questo dispositivo: lo sviluppatore non li riceve e non li vede.",
+    "Non servono account e non ci sono pubblicità.",
+    "Le statistiche anonime d'uso sono facoltative e puoi spegnerle quando vuoi dalle Impostazioni.",
+    "Usi l'app sotto la tua responsabilità, nei limiti di legge: leggi lo scarico di responsabilità qui sotto."
+  ],
+  "disclaimerTitle": "Scarico di responsabilità",
+  "disclaimer": "L'app è fornita gratuitamente «così com'è», senza garanzie di alcun tipo. Installandola e usandola sul tuo dispositivo accetti che, nei limiti consentiti dalla legge, lo sviluppatore non risponde di danni diretti o indiretti, perdita di dati, malfunzionamenti del dispositivo o decisioni prese in base a quanto mostrato dall'app. Fai copie dei dati importanti con la funzione di esportazione.",
+  "approve": "Approvo in modo specifico lo scarico di responsabilità (artt. 1341 e 1342 del Codice civile).",
+  "privacy": [
+    [
+      "h",
+      "1. Chi è responsabile",
+      "titolare"
+    ],
+    [
+      "p",
+      "Scattotto è un'app gratuita e open source sviluppata da Marketto a titolo non professionale. Lo sviluppatore non riceve, non vede e non conserva i dati che inserisci: per questi dati non è titolare del trattamento, perché il trattamento avviene sul tuo dispositivo per finalità personali o domestiche (art. 2, par. 2, lett. c del Regolamento UE 2016/679, «GDPR»). È invece titolare delle statistiche anonime facoltative (punto 4). Contatto per la privacy: github.com/Marketto/scattotto/issues (è una pagina pubblica: non scriverci dati personali)."
+    ],
+    [
+      "h",
+      "2. Quali dati",
+      "dati"
+    ],
+    [
+      "p",
+      "a) Dati che inserisci nell'app: [da adattare: elenca i tipi di dati che l'app tratta]. b) Impostazioni (lingua, tema, scelte sui consensi). c) Dati tecnici della richiesta (indirizzo IP, browser, data e ora), che il servizio che ospita l'app riceve come per ogni sito."
+    ],
+    [
+      "h",
+      "3. Dove sono conservati",
+      "dove"
+    ],
+    [
+      "p",
+      "I dati restano nella memoria del browser su questo dispositivo (localStorage). Questa memoria serve solo a far funzionare l'app che hai scelto e non serve a tracciarti: per questo non richiede un consenso (art. 5, par. 3 della direttiva 2002/58/CE; in Italia art. 122 del Codice privacy). L'app non usa cookie."
+    ],
+    [
+      "h",
+      "4. Finalità e basi giuridiche",
+      "finalita"
+    ],
+    [
+      "p",
+      "a) Far funzionare l'app: è il servizio che chiedi accettando le condizioni d'uso (art. 6, par. 1, lett. b GDPR). b) Pubblicazione e sicurezza del sito (registri tecnici di chi ospita l'app): legittimo interesse del fornitore (art. 6, par. 1, lett. f GDPR). c) Statistiche anonime d'uso, solo se acconsenti (art. 6, par. 1, lett. a GDPR): contano eventi come «apertura» o «funzione usata», senza cookie e senza identificativi."
+    ],
+    [
+      "h",
+      "5. A chi possono arrivare i dati",
+      "destinatari"
+    ],
+    [
+      "p",
+      "Nessun dato viene venduto né comunicato allo sviluppatore. I dati tecnici possono arrivare solo a questi fornitori, titolari autonomi secondo le loro informative: GitHub (Microsoft), che ospita l'app su GitHub Pages e registra l'indirizzo IP dei visitatori per sicurezza; GoatCounter, solo se acconsenti alle statistiche, che secondo la sua informativa non usa cookie, non conserva indirizzi IP, ha i server nell'Unione europea e non condivide dati con terzi. [Aggiungi ogni altro servizio usato dall'app, ad esempio il cloud scelto per il salvataggio.]"
+    ],
+    [
+      "h",
+      "6. Trasferimenti fuori dall'Unione europea",
+      "trasferimenti"
+    ],
+    [
+      "p",
+      "GitHub può trattare i dati tecnici negli Stati Uniti. Secondo la sua informativa, i trasferimenti si basano sulla decisione di adeguatezza UE-USA (Data Privacy Framework, decisione (UE) 2023/1795) o sulle clausole contrattuali standard della Commissione europea (art. 45 e 46 GDPR)."
+    ],
+    [
+      "h",
+      "7. Per quanto tempo",
+      "conservazione"
+    ],
+    [
+      "p",
+      "I dati sul dispositivo restano finché non li cancelli dall'app o non cancelli i dati del sito dal browser. Lo sviluppatore non conserva nulla. I registri tecnici dei fornitori seguono i tempi delle loro informative."
+    ],
+    [
+      "h",
+      "8. I tuoi diritti",
+      "diritti"
+    ],
+    [
+      "p",
+      "Hai i diritti previsti dagli articoli da 15 a 22 del GDPR: accesso, rettifica, cancellazione, limitazione, portabilità e opposizione. Per i dati sul dispositivo li eserciti direttamente dall'app (modifica, esportazione, cancellazione); per i dati presso i fornitori ti rivolgi a loro. Puoi revocare il consenso alle statistiche in ogni momento dalle Impostazioni, senza conseguenze sull'uso dell'app. Puoi proporre reclamo all'autorità di controllo del paese in cui vivi o lavori (in Italia il Garante per la protezione dei dati personali, garanteprivacy.it). Fuori dall'Unione europea hai i diritti equivalenti previsti dalla legge del tuo paese, per esempio nel Regno Unito (UK GDPR), in Svizzera (nLPD) o in Brasile (LGPD)."
+    ],
+    [
+      "h",
+      "9. Obbligatorietà e decisioni automatizzate",
+      "obbligo"
+    ],
+    [
+      "p",
+      "Non sei obbligato a inserire alcun dato. L'app non prende decisioni automatizzate che producano effetti giuridici su di te (art. 22 GDPR)."
+    ],
+    [
+      "h",
+      "10. Sicurezza",
+      "sicurezza"
+    ],
+    [
+      "p",
+      "I dati sono accessibili a chi può usare il tuo dispositivo e il tuo browser. Proteggi il dispositivo con un blocco schermo, non usare l'app su dispositivi condivisi e conserva con cura le copie esportate."
+    ],
+    [
+      "h",
+      "11. Minori",
+      "minori"
+    ],
+    [
+      "p",
+      "L'app non è pensata in modo specifico per i bambini e non chiede l'età. Sotto l'età del consenso digitale del proprio paese (in Italia 14 anni) le statistiche facoltative possono essere attivate solo con il consenso di un genitore."
+    ],
+    [
+      "h",
+      "12. Modifiche",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Se l'informativa cambia, l'app te la mostra di nuovo e ti chiede di accettarla prima di continuare."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Oggetto e accettazione",
+      "oggetto"
+    ],
+    [
+      "p",
+      "Queste condizioni regolano l'uso dell'app Scattotto, messa a disposizione gratuitamente da Marketto («sviluppatore»). Usando l'app dichiari di averle lette e accettate; se non le accetti, non usarla."
+    ],
+    [
+      "h",
+      "2. Licenza",
+      "licenza"
+    ],
+    [
+      "p",
+      "Il codice è open source con licenza PolyForm Noncommercial 1.0.0 (github.com/Marketto/scattotto). L'uso dell'app è gratuito e non richiede registrazione."
+    ],
+    [
+      "h",
+      "3. Uso consentito",
+      "uso"
+    ],
+    [
+      "p",
+      "Usa l'app in modo lecito. Rispondi dell'uso che ne fai e dei dati che inserisci, anche quando riguardano altre persone: inseriscili solo se ne hai il diritto."
+    ],
+    [
+      "h",
+      "4. Nessuna consulenza",
+      "consulenza"
+    ],
+    [
+      "p",
+      "Risultati, suggerimenti e frasi della mascotte hanno solo valore informativo e non sostituiscono un professionista. Le decisioni prese usando l'app sono tue."
+    ],
+    [
+      "h",
+      "5. Servizi di terzi",
+      "servizi"
+    ],
+    [
+      "p",
+      "Gli eventuali servizi esterni facoltativi (per esempio un cloud) sono regolati dalle loro condizioni; accessi, chiavi e costi addebitati dai fornitori sono a tuo carico."
+    ],
+    [
+      "h",
+      "6. Copie di sicurezza",
+      "copie"
+    ],
+    [
+      "p",
+      "I dati possono andare persi, per esempio cancellando i dati del browser o per un guasto del dispositivo. Esporta regolarmente una copia di sicurezza con la funzione apposita."
+    ],
+    [
+      "h",
+      "7. Disponibilità e aggiornamenti",
+      "disponibilita"
+    ],
+    [
+      "p",
+      "L'app si aggiorna da sola. Lo sviluppatore può modificarla, sospenderla o interromperla in qualsiasi momento; non è garantito che sia sempre disponibile o compatibile con ogni dispositivo."
+    ],
+    [
+      "h",
+      "8. Esclusione di garanzie",
+      "garanzie"
+    ],
+    [
+      "p",
+      "L'app è fornita «così com'è» e «come disponibile», senza garanzie di alcun tipo, espresse o implicite, nei limiti consentiti dalla legge."
+    ],
+    [
+      "h",
+      "9. Limitazione di responsabilità",
+      "responsabilita"
+    ],
+    [
+      "p",
+      "Nei limiti massimi consentiti dalla legge, lo sviluppatore non risponde di danni diretti o indiretti derivanti dall'uso o dall'impossibilità di usare l'app, tra cui perdita di dati, errori, decisioni prese sulla base dell'app o fatti di servizi di terzi. Questa clausola non limita la responsabilità per dolo o colpa grave (art. 1229 c.c.), per danni alla persona, né i diritti che la legge riconosce inderogabilmente al consumatore."
+    ],
+    [
+      "h",
+      "10. Modifiche alle condizioni",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Le condizioni possono cambiare con nuove versioni: l'app te le mostra e puoi continuare a usarla solo accettandole; altrimenti puoi smettere ed esportare i tuoi dati."
+    ],
+    [
+      "h",
+      "11. Legge applicabile e foro",
+      "legge"
+    ],
+    [
+      "p",
+      "Si applica la legge italiana. Se sei un consumatore restano salve le norme inderogabili del paese in cui risiedi e la competenza del giudice del luogo della tua residenza o del tuo domicilio (art. 66-bis D.Lgs. 206/2005)."
+    ],
+    [
+      "h",
+      "12. Contatti",
+      "contatti"
+    ],
+    [
+      "p",
+      "Segnalazioni e reclami: github.com/Marketto/scattotto/issues."
+    ]
+  ]
+}

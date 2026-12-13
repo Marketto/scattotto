@@ -1,0 +1,31 @@
+{
+  "name": "scattotto",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Pianifica la giornata: calendari, attività, pause e imprevisti.",
+  "scripts": {
+    "test": "node --test --test-reporter=./tools/test-reporter.mjs tests/*.test.mjs && node tools/i18n-check.mjs && node tools/legal-check.mjs && node tools/privacy-check.mjs && node tools/docs-check.mjs && node tools/mappa.mjs --check",
+    "check": "node tools/i18n-check.mjs --tutte && node tools/legal-check.mjs --tutte && npm run ui && npm run audio",
+    "ui": "node tools/ui-audit.mjs",
+    "icons": "node tools/icons.mjs",
+    "font": "node tools/build-font.mjs",
+    "serve": "python3 -m http.server 8000",
+    "prepare": "git config core.hooksPath .githooks 2>/dev/null || true",
+    "mappa": "node tools/mappa.mjs",
+    "audio": "node tools/audio-check.mjs",
+    "mascotte": "node tools/mascotte-anteprima.mjs",
+    "versione": "node tools/versione.mjs",
+    "verifica": "node tools/verifica.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "playwright": "^1.49.0",
+    "potrace": "^2.1.8",
+    "sharp": "^0.35.5",
+    "svg2ttf": "^6.1.0",
+    "svgicons2svgfont": "^15.0.1",
+    "ttf2woff2": "^8.0.1"
+  },
+  "license": "PolyForm-Noncommercial-1.0.0"
+}

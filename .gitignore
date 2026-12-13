@@ -1,0 +1,22 @@
+node_modules/
+_site/
+.env*
+config.local.js
+# file d'esempio del proprietario: mai nel repo (le icone in icons/ sì)
+*.pdf
+*.jpg
+*.jpeg
+*.mp4
+*.mov
+*.docx
+*.xlsx
+!icons/**
+
+# Chiavi di firma (Android) e certificati: mai nel repo
+*.jks
+*.keystore
+*.p12
+*.pem
+key.properties
+*.key
+*.pfx
