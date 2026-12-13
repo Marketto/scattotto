@@ -1,6 +1,6 @@
 {
   "name": "scattotto",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "description": "Pianifica la giornata: calendari, attività, pause e imprevisti.",

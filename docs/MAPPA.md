@@ -23,6 +23,7 @@ poi `grep -n` sul file giusto e leggi solo le righe utili. Non leggere `vendor/`
 | `js/logic/backup.js` | R18: esporta e importa i dati da file (copia di sicurezza, passaggio a un altro dispositivo). Logica pura. | `makeBackup`, `readBackup` |
 | `js/logic/day.js` | La giornata (logica pura): blocchi fissi (pasti, sonno), bozza delle attività, adesso/dopo, finestre chieste da altre app. | `localDate`, `minuteOf`, `fixedBlocks`, `proposeDay`, `recurringBlocks`, `dayView`, `nowAndNext`, `windowProposal` |
 | `js/logic/estimate.js` | Stime dei tempi (logica pura): storico personale, valori tipici, spesa da Mochi Spesa. | `TYPICAL`, `median`, `suggestEstimate`, `countMochiList`, `shoppingMinutes` |
+| `js/logic/info.js` | R07: dove si mostrano versione e Condividi (scelta fatta alla creazione, CONFIG.version e CONFIG.share). | `POSTI`, `infoPlaces` |
 | `js/logic/planner.js` | Logica pura del pianificatore (niente DOM). Tempi in minuti dalla mezzanotte del giorno pianificato. | `PRIORITY`, `DEFAULT_PREFS`, `breakAfter`, `orderTasks`, `freeIntervals`, `planDay`, `toMinutes`, `toHHMM` |
 | `js/logic/recurrence.js` | Ricorrenze con eccezioni (logica pura). Date "AAAA-MM-GG", orari in minuti dalla mezzanotte. | `addDays`, `weekday`, `matches`, `occurrencesOn`, `cancelRange`, `moveOccurrence`, `restoreOccurrence`, `nextOccurrences`, `makeRule` |
 | `js/logic/sleep.js` | Sonno (logica pura). Orari in minuti dalla mezzanotte; la sveglia può essere il giorno dopo. | `TARGET`, `WEEK_MIN`, `sleepMinutes`, `sleepWarnings` |
@@ -65,7 +66,7 @@ poi `grep -n` sul file giusto e leggi solo le righe utili. Non leggere `vendor/`
 | `tools/privacy-check.mjs` | Blocca commit e pubblicazione se nei file finiscono dati sensibili (R20). Identico in app-forge e nel modello. | `MAX_BYTES`, `RULES`, `norm`, `hash`, `scanText` |
 | `tools/test-reporter.mjs` | Reporter compatto per node --test: costa pochi token agli agenti che leggono l'output di npm test. |  |
 | `tools/ui-audit.mjs` | R09–R11: controllo dell'interfaccia con Playwright + axe-core (WCAG 2.2 AA). |  |
-| `tools/ui-geometria.mjs` | Geometria del controllo del wizard (tools/ui-audit.mjs): funzioni pure, provate in tests/ui-geometria.test.mjs. | `scarto`, `bersaglio` |
+| `tools/ui-geometria.mjs` | Geometria del controllo del wizard (tools/ui-audit.mjs): funzioni pure, provate in tests/ui-geometria.test.mjs. | `scarto`, `bersaglio`, `eBarraInBasso`, `problemiBarra` |
 | `tools/verifica.mjs` | Skill verifica: tutti i controlli automatici in fila, senza fermarsi al primo errore, con una riga per controllo. | `STEPS`, `esito` |
 | `tools/versione.mjs` | R06, R13, R14: nuova versione in un colpo solo, senza dimenticare nessun posto (skill rilascio). | `next`, `changelog`, `addStep` |
 | `tests/ads.test.mjs` | js/ads.js (skill pubblicita): codice AdSense standard a misura fissa, niente impressioni da bot o in locale. |  |
@@ -77,6 +78,7 @@ poi `grep -n` sul file giusto e leggi solo le righe utili. Non leggere `vendor/`
 | `tests/finestra.test.mjs` | R22: finestre dell'app al posto di alert/confirm/prompt; esito della finestra e nessun alert nel modello. |  |
 | `tests/i18n.test.mjs` |  |  |
 | `tests/icona-app.test.mjs` | R04: proporzioni dell'icona (tools/icona-app.mjs). |  |
+| `tests/info.test.mjs` | R07 e R11: versione e Condividi dove li ha scelti il proprietario; niente sotto la barra in basso. |  |
 | `tests/lista.test.mjs` | R21: aggiornaLista riusa i nodi esistenti (niente lista ricostruita) e mette i nuovi al posto giusto. |  |
 | `tests/loudness.test.mjs` |  |  |
 | `tests/mascot.test.mjs` | ogni rosetta = un centro + 5 macchie; il ghepardo ha solo macchie piene |  |

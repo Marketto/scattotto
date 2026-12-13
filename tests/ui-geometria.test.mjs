@@ -25,3 +25,17 @@ test("riquadro davvero sfalsato: lo scarto si vede ancora", () => {
 test("nessun elemento abbastanza grande dentro il riquadro: -1", () => {
   assert.equal(bersaglio([R(150, 150, 160, 160)], R(100, 100, 300, 300)), -1);
 });
+
+test("barra in basso: riconosciuta, attaccata al bordo, niente sotto", async () => {
+  const { eBarraInBasso, problemiBarra } = await import("../tools/ui-geometria.mjs");
+  const vh = 780, bar = R(0, 708, 390, 780);
+  assert.equal(eBarraInBasso(bar, "sticky", 390, vh), true);
+  assert.equal(eBarraInBasso(bar, "static", 390, vh), false, "una barra nel flusso non è fissa");
+  assert.equal(eBarraInBasso(R(0, 0, 390, 60), "sticky", 390, vh), false, "la barra in alto non conta");
+  assert.deepEqual(problemiBarra(bar, [{ ...R(10, 300, 200, 330), name: "p" }], vh), []);
+  // il caso della schermata: barra in mezzo, versione e link sotto
+  const giu = problemiBarra(R(0, 560, 390, 640), [{ ...R(60, 660, 160, 690), name: "#ver «Versione 0.1.0»" }, { ...R(170, 660, 330, 690), name: "button «Privacy»" }], vh);
+  assert.equal(giu.length, 2);
+  assert.match(giu[0], /staccata dal bordo inferiore di 140 px/);
+  assert.match(giu[1], /2 elementi sotto la barra in basso \(#ver/);
+});

@@ -3,6 +3,8 @@ export const CONFIG = {
   "id": "scattotto",
   "mascot": true,
   "music": false,
+  "version": "alto",
+  "share": "alto",
   "background": false,
   "goatcounter": "",
   "sync": [

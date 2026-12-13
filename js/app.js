@@ -7,6 +7,7 @@ import { mascotSVG } from "./mascot.js";
 import { mountMascot, REACT } from "./mascot-live.js";
 import { toast } from "./ui.js";
 import { share } from "./share.js";
+import { infoPlaces } from "./logic/info.js";
 import { setupInstall } from "./install.js";
 import { setupUpdates } from "./update.js";
 import { STEPS, pick, seen, markSeen, runTour } from "./tour.js";
@@ -33,7 +34,7 @@ function render() {
   today.render();
   tasks.render();
   rec.render();
-  $("#ver").textContent = t("ui.version", { v: APP_VERSION });
+  for (const id of ["ver", "verSet", "verInfo"]) $("#" + id).textContent = t("ui.version", { v: APP_VERSION });
   ads(); // pubblicità solo con contenuto (vedi ADS_MIN)
 }
 
@@ -99,6 +100,28 @@ const ads = () => {
 };
 const tour = steps => runTour(steps, { mascotSvg: CONFIG.mascot ? mascotSVG({ size: 64 }) : "", onEnd: () => { markSeen(APP_VERSION); ads(); } });
 
+/** Pressione lunga (≈0,55 s senza spostare il dito) o menu contestuale (tasto destro, Maiusc+F10): apre `fn`.
+ *  Il tocco breve resta quello di prima: dopo una pressione lunga il clic che segue viene ignorato. */
+function longPress(el, fn) {
+  let timer, start, fired = false;
+  const fire = () => { if (!fired) { fired = true; fn(); } };
+  el.addEventListener("pointerdown", e => { fired = false; start = [e.clientX, e.clientY]; clearTimeout(timer); timer = setTimeout(fire, 550); });
+  el.addEventListener("pointermove", e => { if (start && Math.hypot(e.clientX - start[0], e.clientY - start[1]) > 10) clearTimeout(timer); });
+  for (const ev of ["pointerup", "pointercancel", "pointerleave"]) el.addEventListener(ev, () => clearTimeout(timer));
+  el.addEventListener("click", e => { if (fired) { e.stopImmediatePropagation(); e.preventDefault(); fired = false; } }, true);
+  el.addEventListener("contextmenu", e => { e.preventDefault(); fire(); setTimeout(() => { fired = false; }, 400); });
+}
+
+/** R07: versione e Condividi dove li ha scelti il proprietario (CONFIG.version, CONFIG.share). */
+function setupInfo() {
+  const p = infoPlaces(CONFIG), doShare = async () => { if ((await share()) === "shared") usage.track("share"); };
+  $("#ver").hidden = !p.verTop; $("#verSet").hidden = !p.verSettings; $("#verInfo").hidden = !p.verInfo;
+  $("#share").hidden = !p.shareTop; $("#shareSet").hidden = !p.shareSettings; $("#shareInfo").hidden = !p.shareInfo;
+  for (const id of ["share", "shareSet", "shareInfo"]) $("#" + id).onclick = doShare;
+  // solo la mascotte della barra in alto: tenere premuta quella grande è già l'abbraccio (js/mascot-live.js)
+  if (p.longPress) longPress($("#logo"), () => { if (!$("#info").open) $("#info").showModal(); });
+}
+
 async function start() {
   await setLang(preferred());
   setTheme(getTheme());
@@ -112,7 +135,7 @@ async function start() {
   }
 
   setupSettings();
-  $("#share").onclick = async () => { if ((await share()) === "shared") usage.track("share"); };
+  setupInfo();
   $("#help").onclick = () => tour(STEPS);
   $("#legalBtn").onclick = showLegal;
   setupInstall($("#install"), () => mascot.say("installed", "wow"));

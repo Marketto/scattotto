@@ -24,10 +24,10 @@
 <a class="skip" href="#main" data-i18n="ui.skip"></a>
 <header class="bar">
   <button class="logo" id="logo" type="button" data-i18n-aria="mascot.label"></button>
-  <h1 class="title">Scattotto</h1>
+  <div class="ttl"><h1 class="title">Scattotto</h1><span class="ver" id="ver" hidden></span></div>
   <nav class="tools" data-i18n-aria="ui.tools">
     <button class="icon-btn" id="install" type="button" data-i18n-aria="ui.install" hidden><i class="ic ic-install" aria-hidden="true"></i></button>
-    <button class="icon-btn" id="share" type="button" data-i18n-aria="ui.share"><i class="ic ic-share" aria-hidden="true"></i></button>
+    <button class="icon-btn" id="share" type="button" data-i18n-aria="ui.share" hidden><i class="ic ic-share" aria-hidden="true"></i></button>
     <button class="icon-btn" id="music" type="button" data-i18n-aria="ui.music" aria-pressed="false" hidden><i class="ic ic-music-off" aria-hidden="true"></i></button>
     <button class="icon-btn" id="help" type="button" data-i18n-aria="ui.help"><i class="ic ic-help" aria-hidden="true"></i></button>
     <button class="icon-btn" id="settingsBtn" type="button" data-i18n-aria="ui.settings" aria-haspopup="dialog"><i class="ic ic-settings" aria-hidden="true"></i></button>
@@ -84,12 +84,19 @@
   <button type="button" data-view="vRec"><i class="ic ic-repeat" aria-hidden="true"></i><span data-i18n="tabs.rec"></span></button>
 </nav>
 
-<footer class="foot">
-  <span class="ver" id="ver"></span>
-  <button class="link" id="legalBtn" type="button" data-i18n="legal.open"></button>
-  <span data-i18n="ui.privacy"></span>
-  <button class="link" id="adsPrivacy" type="button" data-i18n="ads.settings" hidden></button>
-</footer>
+<!-- R11: le schede in basso sono l'ultima cosa della pagina, attaccate al bordo inferiore: sotto non va niente.
+     Versione e Condividi: R07 (CONFIG.version, CONFIG.share); privacy e frase sui dati nelle Impostazioni. -->
+
+<dialog id="info" aria-labelledby="infoT">
+  <form method="dialog" class="sheet">
+    <div class="sheet-head">
+      <h2 id="infoT">Scattotto</h2>
+      <button class="icon-btn" value="close" data-i18n-aria="ui.close"><i class="ic ic-close" aria-hidden="true"></i></button>
+    </div>
+    <p class="ver" id="verInfo" hidden></p>
+    <button class="btn soft" type="button" id="shareInfo" hidden><i class="ic ic-share" aria-hidden="true"></i><span data-i18n="ui.share"></span></button>
+  </form>
+</dialog>
 
 <dialog id="settings" aria-labelledby="settingsT">
   <form method="dialog" class="sheet">
@@ -126,6 +133,13 @@
     <div class="btns">
       <button class="btn soft" type="button" id="tourAgain"><i class="ic ic-help" aria-hidden="true"></i><span data-i18n="tour.again"></span></button>
       <a class="btn soft" id="supportLink" target="_blank" rel="noopener" hidden data-i18n="support.link"></a>
+      <button class="btn soft" type="button" id="shareSet" hidden><i class="ic ic-share" aria-hidden="true"></i><span data-i18n="ui.share"></span></button>
+    </div>
+    <div class="about">
+      <span class="ver" id="verSet" hidden></span>
+      <button class="link" id="legalBtn" type="button" data-i18n="legal.open"></button>
+      <span data-i18n="ui.privacy"></span>
+      <button class="link" id="adsPrivacy" type="button" data-i18n="ads.settings" hidden></button>
     </div>
   </form>
 </dialog>

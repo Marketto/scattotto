@@ -3,7 +3,7 @@
 // tema automatico (sistema scuro e «contrasto alto») e arabo da destra a sinistra.
 // Per ogni stato: scorrimento orizzontale, controlli fuori schermo, controlli sovrapposti, bersagli < 44 px, regole axe.
 //   node tools/ui-audit.mjs [--shots cartella] [--quick]     → «UI OK» oppure un problema per riga (uscita 1)
-import { scarto, bersaglio } from "./ui-geometria.mjs";
+import { scarto, bersaglio, eBarraInBasso, problemiBarra } from "./ui-geometria.mjs";
 import { chromium } from "playwright";
 import { createServer } from "node:http";
 import { readFile, mkdir } from "node:fs/promises";
@@ -69,7 +69,31 @@ const layout = () => {
 };
 
 // Funzioni pure della geometria del wizard, portate nella pagina così come sono (stesso codice dei test).
-const GEO = `(() => { const scarto = ${scarto}; const bersaglio = ${bersaglio}; window.__geo = { scarto, bersaglio }; })()`;
+const GEO = `(() => { const scarto = ${scarto}; const bersaglio = ${bersaglio}; const eBarraInBasso = ${eBarraInBasso}; const problemiBarra = ${problemiBarra};
+  window.__geo = { scarto, bersaglio, eBarraInBasso, problemiBarra }; })()`;
+
+// R11/R07: una barra di navigazione in basso resta attaccata al bordo inferiore e sotto non c'è niente
+// (né versione, né link, né note). Si controlla con la pagina scorsa fino in fondo.
+const barraCheck = () => {
+  scrollTo({ top: document.documentElement.scrollHeight, behavior: "instant" });
+  const vw = innerWidth, vh = innerHeight, g = window.__geo, out = [];
+  const fuori = el => el.closest("dialog, .tour, .toast, [hidden]") || getComputedStyle(el).visibility === "hidden";
+  // nascosto da un contenitore che scorre da solo (main con overflow): non si vede, non conta
+  const tagliato = el => { const r = el.getBoundingClientRect();
+    for (let a = el.parentElement; a && a !== document.body; a = a.parentElement) {
+      if (!/(auto|scroll|hidden|clip)/.test(getComputedStyle(a).overflowY)) continue;
+      const q = a.getBoundingClientRect(); if (r.top >= q.bottom - 1 || r.bottom <= q.top + 1) return true; }
+    return false; };
+  const bars = [...document.querySelectorAll("body *")].filter(el => !fuori(el) && g.eBarraInBasso(el.getBoundingClientRect(), getComputedStyle(el).position, vw, vh));
+  for (const bar of bars.filter(b => !bars.some(o => o !== b && o.contains(b)))) {
+    const sotto = [...document.querySelectorAll("body *")].filter(el => !bar.contains(el) && !el.contains(bar) && !fuori(el) && !el.closest("svg *")
+      && (el.matches("img, svg, input, select, textarea, button, a") || (el.childElementCount === 0 && el.textContent.trim())) && !tagliato(el))
+      .map(el => { const r = el.getBoundingClientRect(); return { top: r.top, bottom: r.bottom, width: r.width, height: r.height, name: (el.id ? "#" + el.id : el.tagName.toLowerCase()) + (el.textContent.trim() ? ` «${el.textContent.trim().slice(0, 20)}»` : "") }; });
+    out.push(...g.problemiBarra(bar.getBoundingClientRect(), sotto, vh));
+  }
+  scrollTo({ top: 0, behavior: "instant" });
+  return out;
+};
 
 // Eseguito nella pagina durante un passo del wizard.
 const wizardCheck = () => {
@@ -172,6 +196,8 @@ for (const run of RUNS) {
   await addTask(page, "Seconda attività");
   if (w === 390 && run.theme === "light" && !run.lang && !run.colorScheme) for (const p of await r21(page)) add(`R21 ${p}`, `R21 aggiornamenti in pagina@${w}: ${p}`);
   await audit(page, `attività ${theme}@${w}`);
+  await page.evaluate(GEO);
+  for (const p of await page.evaluate(barraCheck)) add(`barra ${p.split(" (")[0]}`, `barra in basso ${theme}@${w}: ${p}`);
   await page.click('#tabs button[data-view="vRec"]');
   await page.click("#newRule"); await page.fill("#rTitle", "Lavoro"); await page.waitForTimeout(100);
   await audit(page, `nuova ricorrenza ${theme}@${w}`);

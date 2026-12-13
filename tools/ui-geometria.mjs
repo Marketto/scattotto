@@ -17,3 +17,18 @@ export function bersaglio(rects, h) {
   });
   return best;
 }
+
+// R11: barra di navigazione in basso. Si guarda la pagina scorsa fino in fondo.
+/** È una barra in basso: fissa o appiccicata, larga (> 60% dello schermo), bassa (< 25%), nel quarto inferiore. */
+export const eBarraInBasso = (r, pos, vw, vh) =>
+  (pos === "fixed" || pos === "sticky") && r.width > 0.6 * vw && r.height > 0 && r.height < 0.25 * vh && r.bottom > 0.75 * vh;
+
+/** Problemi di una barra in basso: staccata dal bordo inferiore, oppure qualcosa di visibile sotto di lei.
+ *  `sotto` = rettangoli degli altri elementi visibili (fuori dalla barra, da dialoghi e avvisi). */
+export function problemiBarra(bar, sotto, vh) {
+  const out = [], gap = Math.round(vh - bar.bottom);
+  if (Math.abs(gap) > 1) out.push(`barra in basso staccata dal bordo inferiore di ${gap} px`);
+  const giu = sotto.filter(r => r.height > 0 && r.width > 0 && r.top >= bar.bottom - 1 && r.top < vh); // solo ciò che si vede
+  if (giu.length) out.push(`${giu.length} elementi sotto la barra in basso (${giu.slice(0, 3).map(r => r.name || "?").join(", ")})`);
+  return out;
+}
