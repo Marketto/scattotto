@@ -7,6 +7,7 @@ export function readBackup(text, appId) {
   let b;
   try { b = JSON.parse(text); } catch { throw new Error("bad-json"); }
   if (!b || b.app !== appId || typeof b.data !== "object" || b.data === null) throw new Error("bad-app");
-  if (!Array.isArray(b.data.items) || !b.data.items.every(i => i && typeof i.id === "string" && typeof i.text === "string")) throw new Error("bad-data");
+  const okTask = x => x && typeof x.id === "string" && typeof x.title === "string" && Number.isFinite(x.minutes);
+  if (!Array.isArray(b.data.tasks) || !b.data.tasks.every(okTask)) throw new Error("bad-data");
   return b.data;
 }

@@ -21,3 +21,11 @@
 .ic-info::before { content: "\e012"; }
 .ic-upload::before { content: "\e013"; }
 .ic-cloud::before { content: "\e014"; }
+.ic-today::before { content: "\e015"; }
+.ic-tasks::before { content: "\e016"; }
+.ic-spark::before { content: "\e017"; }
+.ic-pause::before { content: "\e018"; }
+.ic-meal::before { content: "\e019"; }
+.ic-clock::before { content: "\e01a"; }
+.ic-heart::before { content: "\e01b"; }
+.ic-later::before { content: "\e01c"; }

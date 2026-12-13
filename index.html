@@ -40,18 +40,38 @@
     <p class="bubble" id="bubble" aria-live="polite"></p>
   </section>
 
-  <section class="card" id="listCard">
-    <h2 data-i18n="home.title"></h2>
-    <p class="muted" data-i18n="home.text"></p>
-    <form id="add" class="row">
-      <label class="sr" for="item" data-i18n="home.placeholder"></label>
-      <input id="item" autocomplete="off" data-i18n-placeholder="home.placeholder">
-      <button class="btn" type="submit"><i class="ic ic-plus" aria-hidden="true"></i><span data-i18n="home.add"></span></button>
-    </form>
-    <ul id="list" class="list"></ul>
-    <p class="muted" id="count"></p>
+  <!-- Oggi: linea del tempo o «adesso e dopo» (proposte 2026-12-13-schermate, P1 con P2 come seconda vista) -->
+  <section class="view" id="vToday" aria-labelledby="todayT">
+    <div class="view-head">
+      <h2 id="todayT"></h2>
+      <div class="toggle" role="group" data-i18n-aria="today.view">
+        <button type="button" id="vTimeline" aria-pressed="true"><i class="ic ic-today" aria-hidden="true"></i><span data-i18n="today.timeline"></span></button>
+        <button type="button" id="vFocus" aria-pressed="false"><i class="ic ic-clock" aria-hidden="true"></i><span data-i18n="today.focus"></span></button>
+      </div>
+    </div>
+    <ol class="tl" id="tl"></ol>
+    <div id="focusView" hidden>
+      <article class="now" id="now"></article>
+      <h3 class="sub" data-i18n="today.next"></h3>
+      <ol class="next" id="next"></ol>
+    </div>
+    <p class="muted" id="todayHint"></p>
+    <button class="btn wide" type="button" id="organize"><i class="ic ic-spark" aria-hidden="true"></i><span data-i18n="today.organize"></span></button>
+  </section>
+
+  <!-- Attività senza data -->
+  <section class="view" id="vTasks" aria-labelledby="tasksT" hidden>
+    <div class="view-head"><h2 id="tasksT" data-i18n="tasks.title"></h2></div>
+    <ul class="tasks" id="tasks"></ul>
+    <p class="muted" id="tasksEmpty" data-i18n="tasks.empty"></p>
+    <button class="btn wide" type="button" id="newTask"><i class="ic ic-plus" aria-hidden="true"></i><span data-i18n="tasks.new"></span></button>
   </section>
 </main>
+
+<nav class="tabs" id="tabs" data-i18n-aria="tabs.label">
+  <button type="button" data-view="vToday" aria-current="page"><i class="ic ic-today" aria-hidden="true"></i><span data-i18n="tabs.today"></span></button>
+  <button type="button" data-view="vTasks"><i class="ic ic-tasks" aria-hidden="true"></i><span data-i18n="tabs.tasks"></span></button>
+</nav>
 
 <footer class="foot">
   <span class="ver" id="ver"></span>
@@ -89,11 +109,67 @@
       <span data-i18n="bg.row"></span>
       <div class="row"><p class="muted" id="bgState" style="flex:1;margin:0"></p><button class="btn soft" type="button" id="bgChange" data-i18n="bg.change"></button></div>
     </div>
+    <label class="check"><input type="checkbox" id="morning"><span data-i18n="set.morning"></span></label>
+    <label class="check"><input type="checkbox" id="lunibu"><span data-i18n="set.lunibu"></span></label>
     <label class="check" id="statsRow"><input type="checkbox" id="stats"><span data-i18n="usage.toggle"></span></label>
     <div class="btns">
       <button class="btn soft" type="button" id="tourAgain"><i class="ic ic-help" aria-hidden="true"></i><span data-i18n="tour.again"></span></button>
       <a class="btn soft" id="supportLink" target="_blank" rel="noopener" hidden data-i18n="support.link"></a>
     </div>
+  </form>
+</dialog>
+
+<!-- Nuova attività con aiuto alla stima (P5) -->
+<dialog id="taskDlg" aria-labelledby="taskDlgT">
+  <form method="dialog" class="sheet" id="taskForm">
+    <div class="sheet-head"><h2 id="taskDlgT" data-i18n="tasks.new"></h2>
+      <button class="icon-btn" value="cancel" formnovalidate data-i18n-aria="ui.close"><i class="ic ic-close" aria-hidden="true"></i></button></div>
+    <label class="field"><span data-i18n="task.what"></span><input id="tTitle" name="title" autocomplete="off" maxlength="120" required></label>
+    <fieldset class="field"><legend data-i18n="task.priority"></legend>
+      <div class="seg three">
+        <label><input type="radio" name="priority" value="alta"><span data-i18n="pri.alta"></span></label>
+        <label><input type="radio" name="priority" value="media" checked><span data-i18n="pri.media"></span></label>
+        <label><input type="radio" name="priority" value="bassa"><span data-i18n="pri.bassa"></span></label>
+      </div></fieldset>
+    <label class="field"><span data-i18n="task.category"></span><select id="tCat" name="category"></select></label>
+    <fieldset class="field"><legend data-i18n="task.time"></legend>
+      <div class="seg four">
+        <label><input type="radio" name="quick" value="15"><span>15′</span></label>
+        <label><input type="radio" name="quick" value="30" checked><span>30′</span></label>
+        <label><input type="radio" name="quick" value="60"><span data-i18n="task.1h"></span></label>
+        <label><input type="radio" name="quick" value="other"><span data-i18n="task.other"></span></label>
+      </div>
+      <label class="field" id="tMinRow" hidden><span data-i18n="task.minutes"></span><input id="tMin" type="number" inputmode="numeric" min="5" max="720" step="5" value="45"></label>
+    </fieldset>
+    <div class="hint" id="tHint" hidden><div class="mini-m" id="tHintM"></div><p><span id="tHintText"></span> <button type="button" class="btn soft small" id="tHintUse"></button></p></div>
+    <label class="field"><span data-i18n="task.deadline"></span><input id="tDeadline" name="deadline" type="date"></label>
+    <div class="btns"><button class="btn" value="ok" id="tSave"><i class="ic ic-check" aria-hidden="true"></i><span data-i18n="ui.save"></span></button></div>
+  </form>
+</dialog>
+
+<!-- Proposta della giornata e del mattino (P7): righe da togliere scorrendo di lato -->
+<dialog id="propDlg" aria-labelledby="propT" aria-describedby="propText">
+  <form method="dialog" class="sheet">
+    <div class="sheet-head"><h2 id="propT"></h2>
+      <button class="icon-btn" value="cancel" data-i18n-aria="ui.close"><i class="ic ic-close" aria-hidden="true"></i></button></div>
+    <div class="hint"><div class="mini-m" id="propM"></div><p id="propText"></p></div>
+    <p class="muted small" data-i18n="prop.swipe"></p>
+    <ul class="prop" id="propList"></ul>
+    <p class="muted small" id="propNote"></p>
+    <div class="btns"><button class="btn ghost" value="cancel" data-i18n="prop.later"></button><button class="btn" value="ok" id="propOk" data-i18n="prop.ok"></button></div>
+  </form>
+</dialog>
+
+<!-- Finestra chiesta da un'altra app (P8): cosa rimandare -->
+<dialog id="winDlg" aria-labelledby="winT" aria-describedby="winText">
+  <form method="dialog" class="sheet">
+    <div class="sheet-head"><h2 id="winT"></h2></div>
+    <div class="hint"><div class="mini-m" id="winM"></div><p id="winText"></p></div>
+    <div class="blk window" id="winBlock"></div>
+    <h3 class="sub" id="winMovesT" data-i18n="win.postpone"></h3>
+    <ul class="moves" id="winMoves"></ul>
+    <p class="muted small" id="winNone" data-i18n="win.none" hidden></p>
+    <div class="btns"><button class="btn ghost" value="cancel" data-i18n="win.notnow"></button><button class="btn" value="ok" id="winOk" data-i18n="win.ok"></button></div>
   </form>
 </dialog>
 

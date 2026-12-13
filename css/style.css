@@ -1,25 +1,33 @@
 /* Token di design: colori SOLO da variabili. Temi: chiaro, scuro, alto contrasto, daltonici (Okabe-Ito).
    «auto» non ha CSS proprio: js/theme.js (e lo script in index.html) lo traduce nel tema del sistema. */
 :root {
-  --bg: #fff8fb; --surface: #ffffff; --ink: #3a2e4a; --muted: #6a5d7a; --line: #f0dce6;
-  --accent: #c2416b; --accent-ink: #ffffff; --soft: #fde7ef; --soft-ink: #6b2440;
-  --ok: #2f7d4f; --warn: #9a5b00; --danger: #b3261e; --focus: #c2416b;
-  --shadow: 0 6px 18px rgb(120 60 100 / .12); --veil: rgb(30 20 40 / .55);
+  /* Palette «terracotta e menta» (proposte 2026-12-13-schermate, P4 B) */
+  --bg: #fff7f2; --surface: #ffffff; --ink: #3b2a22; --muted: #6b5549; --line: #f0dccf;
+  --accent: #b3472a; --accent-ink: #ffffff; --soft: #e3f4ea; --soft-ink: #1f5a40; --accent2: #2f7a5a;
+  --ok: #2f7a5a; --warn: #8f5600; --danger: #b3261e; --focus: #b3472a;
+  --shadow: 0 6px 18px rgb(120 60 40 / .12); --veil: rgb(40 22 14 / .55);
+  /* Blocchi della giornata: sfondo e riga laterale */
+  --task: #fff0e8; --task-l: #b3472a; --brk: #e3f4ea; --brk-l: #2f7a5a; --meal: #fff6d9; --meal-l: #a8780a;
+  --sleep: #efeafd; --sleep-l: #6c5bb3; --event: #eaf0ff; --event-l: #4a6fc9; --win: #ffe6ef; --win-l: #c23a6e;
   --radius: 24px; --radius-s: 14px; --tap: 44px; --border: 2px;
   --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px;
   --max: 720px;
   color-scheme: light;
 }
 :root[data-theme="dark"] {
-  --bg: #1d1a2b; --surface: #2b2540; --ink: #f6eefc; --muted: #c9bddc; --line: #3d3456;
-  --accent: #ff9cbd; --accent-ink: #2b1530; --soft: #3b2f52; --soft-ink: #ffd3e2;
-  --ok: #7ad3a0; --warn: #f3c46b; --danger: #ff9b8f; --focus: #ff9cbd;
+  --bg: #1f1716; --surface: #2d2220; --ink: #fbeee8; --muted: #d9c3b8; --line: #47352f;
+  --accent: #ff9a7a; --accent-ink: #2a1208; --soft: #1f3a2e; --soft-ink: #bfe9d1; --accent2: #8fd9b4;
+  --ok: #8fd9b4; --warn: #f3c46b; --danger: #ff9b8f; --focus: #ff9a7a;
+  --task: #3a2620; --task-l: #ff9a7a; --brk: #1f3a2e; --brk-l: #8fd9b4; --meal: #3a3120; --meal-l: #f3c46b;
+  --sleep: #2b2745; --sleep-l: #b9adf5; --event: #232f4a; --event-l: #9db7ff; --win: #45202f; --win-l: #ff9cc0;
   --shadow: 0 6px 18px rgb(0 0 0 / .35); --veil: rgb(0 0 0 / .65);
   color-scheme: dark;
 }
 :root[data-theme="contrast"] {
   --bg: #000000; --surface: #000000; --ink: #ffffff; --muted: #ffffff; --line: #ffffff;
-  --accent: #ffe500; --accent-ink: #000000; --soft: #000000; --soft-ink: #ffe500;
+  --accent: #ffe500; --accent-ink: #000000; --soft: #000000; --soft-ink: #ffe500; --accent2: #7dff9b;
+  --task: #000; --task-l: #ffe500; --brk: #000; --brk-l: #7dff9b; --meal: #000; --meal-l: #ffffff;
+  --sleep: #000; --sleep-l: #b9adf5; --event: #000; --event-l: #7fd4ff; --win: #000; --win-l: #ff8ad0;
   --ok: #7dff9b; --warn: #ffe500; --danger: #ff8a80; --focus: #ffe500;
   --shadow: none; --veil: rgb(0 0 0 / .85); --border: 3px;
   color-scheme: dark;
@@ -27,7 +35,9 @@
 /* Daltonici: palette Okabe-Ito, distinguibile con deuteranopia, protanopia e tritanopia. */
 :root[data-theme="cb"] {
   --bg: #f7f9fc; --surface: #ffffff; --ink: #1d2733; --muted: #4a5563; --line: #d6dee8;
-  --accent: #0072b2; --accent-ink: #ffffff; --soft: #e3f1fa; --soft-ink: #00466e;
+  --accent: #0072b2; --accent-ink: #ffffff; --soft: #e3f1fa; --soft-ink: #00466e; --accent2: #007a58;
+  --task: #fdf0e0; --task-l: #d55e00; --brk: #e3f5ef; --brk-l: #009e73; --meal: #fff8d6; --meal-l: #8a6d00;
+  --sleep: #eee8f6; --sleep-l: #6a3d9a; --event: #e3f1fa; --event-l: #0072b2; --win: #fbe6f0; --win-l: #cc79a7;
   --ok: #007a58; --warn: #8a5a00; --danger: #b34700; --focus: #0072b2;
   color-scheme: light;
 }
@@ -152,6 +162,80 @@ details summary { cursor: pointer; min-height: var(--tap); display: flex; align-
 @keyframes pop { from { transform: scale(.94); opacity: .4; } to { transform: none; opacity: 1; } }
 .tour .pop { animation: none; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* Scattotto: mascotte accanto alla nuvoletta */
+.hero { grid-template-columns: auto minmax(0, 1fr); align-items: center; justify-items: start; gap: var(--s3); padding-top: 0; }
+.hero .mascot { width: 96px; height: 96px; }
+.hero .bubble { text-align: start; max-width: none; }
+.hero .bubble::before { top: calc(50% - 7px); left: -9px; transform: rotate(-45deg); }
+
+/* Viste e schede */
+.view { display: grid; gap: var(--s3); }
+.view-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s2); }
+.view-head h2 { margin: 0; font-size: 1.3rem; }
+.sub { margin: var(--s2) 0 0; font-size: 1rem; }
+.small { font-size: .88rem; }
+.btn.wide { width: 100%; }
+.btn.small { min-height: 36px; padding: 0 var(--s3); font-size: .9rem; }
+.btn.small::after { content: ""; position: absolute; inset: -4px 0; } /* bersaglio ≥ 44 px */
+.btn.small { position: relative; }
+.toggle { display: inline-flex; border: var(--border) solid var(--line); border-radius: 999px; padding: 2px; background: var(--surface); }
+.toggle button { display: inline-flex; align-items: center; gap: var(--s1); min-height: var(--tap); padding: 0 var(--s3); border: 0; border-radius: 999px;
+  background: none; color: var(--muted); font: inherit; font-weight: 700; cursor: pointer; }
+.toggle button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+.tabs { position: sticky; bottom: 0; z-index: 9; display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); background: var(--surface);
+  border-top: var(--border) solid var(--line); padding: 0 var(--s3) env(safe-area-inset-bottom); }
+.tabs button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 56px; border: 0; background: none;
+  color: var(--muted); font: inherit; font-size: .8rem; cursor: pointer; }
+.tabs button .ic { font-size: 1.4rem; }
+.tabs button[aria-current="page"] { color: var(--accent); font-weight: 800; }
+
+/* Linea del tempo */
+.tl, .next, .prop, .moves, .tasks { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s2); }
+.tl li { display: grid; grid-template-columns: 3.2rem minmax(0, 1fr); gap: var(--s2); align-items: start; }
+.tl time { color: var(--muted); font-size: .85rem; text-align: end; padding-top: var(--s2); font-variant-numeric: tabular-nums; }
+.blk { border-radius: var(--radius-s); padding: var(--s2) var(--s3); background: var(--bg-b, var(--surface)); border: 1px solid var(--line);
+  border-inline-start: 5px solid var(--l, var(--line)); display: grid; gap: 2px; }
+.blk b { font-weight: 700; display: flex; align-items: center; gap: var(--s2); }
+.blk small { color: var(--muted); }
+.blk.task { --bg-b: var(--task); --l: var(--task-l); } .blk.break { --bg-b: var(--brk); --l: var(--brk-l); }
+.blk.meal { --bg-b: var(--meal); --l: var(--meal-l); } .blk.sleep { --bg-b: var(--sleep); --l: var(--sleep-l); }
+.blk.event { --bg-b: var(--event); --l: var(--event-l); } .blk.window { --bg-b: var(--win); --l: var(--win-l); }
+.blk.past { border-inline-start-style: dotted; background: var(--surface); }
+.chip { display: inline-block; font-size: .75rem; font-weight: 800; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor; }
+.chip.alta { color: var(--danger); } .chip.media { color: var(--warn); } .chip.bassa { color: var(--ok); }
+
+/* Adesso e dopo */
+.now { border-radius: var(--radius); padding: var(--s4); background: var(--task); border: var(--border) solid var(--task-l); display: grid; gap: var(--s2); }
+.now h3 { margin: 0; font-size: 1.3rem; }
+.now .row { align-items: center; justify-content: space-between; }
+.progress { height: 10px; border-radius: 10px; background: var(--surface); overflow: hidden; border: 1px solid var(--line); }
+.progress i { display: block; height: 100%; background: var(--accent2); }
+.next li .blk { grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; }
+
+/* Attività */
+.tasks li { display: flex; align-items: center; gap: var(--s2); padding: var(--s2) var(--s2) var(--s2) var(--s3); border-radius: var(--radius-s); background: var(--surface); border: 1px solid var(--line); }
+.tasks .t-main { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.tasks .t-main b { overflow-wrap: anywhere; }
+.tasks .done b { text-decoration: line-through; color: var(--muted); }
+.seg.three { grid-template-columns: repeat(3, minmax(0, 1fr)); } .seg.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.field input { min-height: var(--tap); border-radius: var(--radius-s); border: var(--border) solid var(--line); padding: 0 var(--s3); background: var(--bg); color: var(--ink); font: inherit; font-size: 16px; }
+.hint { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: var(--s3); align-items: center; background: var(--soft); color: var(--soft-ink); border-radius: var(--radius-s); padding: var(--s2) var(--s3); }
+.hint p { margin: 0; }
+.mini-m { width: 56px; height: 56px; } .mini-m svg { width: 100%; height: 100%; }
+
+/* Proposta: riga che scorre di lato e scopre il cestino */
+.prop li { position: relative; border-radius: var(--radius-s); overflow: hidden; }
+.prop .trash { position: absolute; inset: 0 0 0 auto; width: 88px; display: flex; align-items: center; justify-content: center; gap: var(--s1);
+  border: 0; background: var(--danger); color: var(--bg); font: inherit; font-weight: 700; cursor: pointer; flex-direction: column; font-size: .8rem; }
+.prop .trash .ic { font-size: 1.3rem; }
+.prop .slide { position: relative; z-index: 1; display: grid; grid-template-columns: 3.2rem minmax(0, 1fr); gap: var(--s2); align-items: center;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-s); padding: var(--s1) var(--s2); touch-action: pan-y; transition: transform .2s ease-out; }
+.prop .slide.dragging { transition: none; }
+.prop .slide:focus-visible { outline-offset: -3px; }
+.prop .slide .blk { border: 0; padding: var(--s1) var(--s2); }
+.moves li { display: flex; align-items: center; gap: var(--s2); }
+.moves label { flex: 1; min-width: 0; }
 
 @media (max-width: 359px) { .title { font-size: .95rem; } .tools { gap: 0; } .bar { gap: var(--s1); padding-inline: var(--s2); } }
 @media (min-width: 900px) {

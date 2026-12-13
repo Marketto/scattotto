@@ -33,12 +33,24 @@ const EXTRA = QUICK ? [] : [{ theme: "auto", colorScheme: "dark", w: 390 }, { th
 const issues = new Map();
 const add = (k, v) => { if (!issues.has(k)) issues.set(k, v); };
 
+// Eseguito nella pagina: segna i controlli coperti in quel momento da una barra fissa o «sticky» (in alto o le schede in basso):
+// il contenuto che scorre sotto una barra non è un controllo sovrapposto, basta scorrere per raggiungerlo.
+const covered = () => {
+  document.querySelectorAll("[data-covered]").forEach(e => e.removeAttribute("data-covered"));
+  const bars = [...document.querySelectorAll("body *")].filter(e => /^(sticky|fixed)$/.test(getComputedStyle(e).position) && !e.closest("dialog, .tour, .toast"));
+  for (const el of document.querySelectorAll("button, a[href], input, select, textarea, [role=button]")) {
+    if (bars.some(b => b.contains(el))) continue;
+    const r = el.getBoundingClientRect();
+    const under = bars.some(b => { const q = b.getBoundingClientRect(); return Math.min(r.bottom, q.bottom) - Math.max(r.top, q.top) > 2 && Math.min(r.right, q.right) - Math.max(r.left, q.left) > 2; });
+    if (under) el.setAttribute("data-covered", ""); // anche solo in parte sotto la barra
+  }
+};
 // Eseguito nella pagina: problemi di layout.
 const layout = () => {
   const out = [], W = innerWidth, name = el => (el.getAttribute("aria-label") || el.textContent || el.id || el.tagName).trim().slice(0, 30);
   if (document.documentElement.scrollWidth > W + 1) out.push(`scorrimento orizzontale (${document.documentElement.scrollWidth}px > ${W}px)`);
   const ctl = [...document.querySelectorAll("button, a[href], input:not([type=hidden]), select, textarea, [role=button]")]
-    .filter(el => { const r = el.getBoundingClientRect(), cs = getComputedStyle(el); return r.width && r.height && cs.visibility !== "hidden" && !el.closest(".skip,[hidden]"); });
+    .filter(el => { const r = el.getBoundingClientRect(), cs = getComputedStyle(el); return r.width && r.height && cs.visibility !== "hidden" && !el.closest(".skip,[hidden],[data-covered]"); });
   const top = [...document.querySelectorAll("dialog[open], .tour")].pop(); // la finestra aperta più in alto (anche annidata)
   const scope = top ? ctl.filter(el => top.contains(el)) : ctl;
   for (const el of scope) {
@@ -82,26 +94,32 @@ const wizardCheck = () => {
 };
 
 async function audit(page, where) {
+  await page.evaluate(covered);
   for (const p of await page.evaluate(layout)) add(`${where}: ${p}`.replace(/@\d+px/, ""), `${where} · ${p}`);
   await page.addScriptTag({ content: AXE });
-  const res = await page.evaluate(async () => (await axe.run(document, { runOnly: { type: "tag", values: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"] } })).violations
+  const res = await page.evaluate(async () => (await axe.run({ include: [["body"]], exclude: [["[data-covered]"]] }, { runOnly: { type: "tag", values: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"] } })).violations
     .map(v => ({ id: v.id, n: v.nodes.length, t: v.nodes[0]?.target?.join(" ") })));
   for (const v of res) add(`axe ${v.id} ${where.split("@")[0]}`, `${where} · axe ${v.id} (${v.n}): ${v.t}`);
 }
 
 // R21: inserire ed eliminare dati non ricarica la pagina, non sposta la visuale e non perde il focus.
 // Adatta le azioni a ogni app (qui: lista del modello); la prova è la stessa: segno nella pagina, scorrimento, focus.
+// Scattotto: si aggiunge un'attività dal foglio «Nuova attività» (Salva chiude il foglio, il focus torna su «Nuova attività»).
+async function addTask(page, title) {
+  await page.click("#newTask"); await page.fill("#tTitle", title); await page.click("#tSave"); await page.waitForTimeout(60);
+}
 async function r21(page) {
   const out = [];
-  for (let k = 0; k < 14; k++) { await page.fill("#item", `Voce ${k} per riempire la pagina`); await page.press("#item", "Enter"); }
+  for (let k = 0; k < 14; k++) await addTask(page, `Voce ${k} per riempire la pagina`);
   await page.waitForTimeout(200);
-  if (await page.evaluate(() => document.activeElement?.id) !== "item") out.push("dopo l'inserimento il focus non è più nel campo");
+  if (await page.evaluate(() => document.activeElement?.id) !== "newTask") out.push("dopo l'inserimento il focus non torna su «Nuova attività»");
   await page.evaluate(() => { window.__r21 = 1; document.querySelector("header, main").__r21 = 1; scrollTo(0, Math.min(400, document.documentElement.scrollHeight - innerHeight - 200)); });
   await page.waitForTimeout(150);
   const y0 = await page.evaluate(() => scrollY);
-  const btn = await page.evaluateHandle(() => [...document.querySelectorAll("#list .icon-btn")].find(b => { const r = b.getBoundingClientRect(); return r.top > 120 && r.bottom < innerHeight - 120; }));
+  const btn = await page.evaluateHandle(() => [...document.querySelectorAll("#tasks .del")].find(b => { const r = b.getBoundingClientRect(); return r.top > 120 && r.bottom < innerHeight - 120; }));
   if (!(await btn.evaluate(b => !!b))) return ["nessun pulsante di eliminazione visibile a metà pagina"];
   await btn.focus(); await page.keyboard.press("Enter"); await page.waitForTimeout(250);
+  await page.click("dialog.finestra button[value=ok]"); await page.waitForTimeout(250); // R22: conferma con la finestra dell'app
   const r = await page.evaluate(() => ({ y: scrollY, stessa: window.__r21 === 1 && document.querySelector("header, main").__r21 === 1,
     focus: document.activeElement === document.body ? "body" : document.activeElement?.className || document.activeElement?.tagName }));
   if (!r.stessa) out.push("la pagina è stata ricaricata o ricostruita (segno perso)");
@@ -148,10 +166,23 @@ for (const run of RUNS) {
   }
   while (await page.locator("dialog#gate[open]").count()) { await page.check("#gateOk"); await page.check("#gateDisc"); await page.click("#gateGo"); await page.waitForTimeout(300); }
   while (await page.locator(".tour").count()) { await page.keyboard.press("Escape"); await page.waitForTimeout(150); }
-  await page.fill("#item", "Elemento di prova con un nome abbastanza lungo da andare a capo"); await page.click("#add button[type=submit]"); await page.waitForTimeout(200);
+  // Attività, proposta della giornata (con il cestino scoperto), Oggi nelle due viste
+  await page.click('#tabs button[data-view="vTasks"]');
+  await addTask(page, "Attività di prova con un nome abbastanza lungo da andare a capo");
+  await addTask(page, "Seconda attività");
   if (w === 390 && run.theme === "light" && !run.lang && !run.colorScheme) for (const p of await r21(page)) add(`R21 ${p}`, `R21 aggiornamenti in pagina@${w}: ${p}`);
+  await audit(page, `attività ${theme}@${w}`);
+  await page.click('#tabs button[data-view="vToday"]');
+  await page.click("#organize"); await page.waitForTimeout(250);
+  await page.focus("#propList .slide"); await page.keyboard.press("Delete"); await page.waitForTimeout(250);
+  await audit(page, `proposta ${theme}@${w}`);
+  if (SHOTS) await page.screenshot({ path: `${SHOTS}/proposta-${theme}-${w}.png` });
+  await page.click("#propOk"); await page.waitForTimeout(250);
   await audit(page, `principale ${theme}@${w}`);
   if (SHOTS) await page.screenshot({ path: `${SHOTS}/principale-${theme}-${w}.png`, fullPage: true });
+  await page.click("#vFocus"); await page.waitForTimeout(150);
+  await audit(page, `adesso ${theme}@${w}`);
+  await page.click("#vTimeline");
   await page.click("#settingsBtn"); await page.waitForTimeout(200);
   await audit(page, `impostazioni ${theme}@${w}`);
   if (SHOTS && w === 390) await page.screenshot({ path: `${SHOTS}/impostazioni-${theme}-${w}.png` });

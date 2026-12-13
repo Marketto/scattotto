@@ -16,8 +16,8 @@ import * as usage from "./usage.js";
 import * as bg from "./background.js";
 import { setMusic, wanted, playing } from "./music.js";
 import { load, save } from "./store.js";
-import { addItem, removeItem } from "./logic/items.js";
-import { aggiornaLista, focusDopo } from "./lista.js";
+import * as today from "./giornata.js";
+import * as tasks from "./attivita.js";
 import { makeBackup, readBackup } from "./logic/backup.js";
 
 const $ = s => document.querySelector(s);
@@ -25,35 +25,23 @@ let state = load();
 const notice = ev => toast(t(`mascot.ev.${ev}`));
 let mascot = { say: notice, react: ev => notice(REACT[ev] ? ev : "good"), draw: () => {}, destroy: () => {} }; // senza mascotte i messaggi diventano avvisi
 
-// R21: si aggiorna solo ciò che cambia (elementi per chiave, contatore); la pagina non si ricarica mai
-// per un'azione sui dati, così scorrimento, focus e campi restano dove sono.
-const crea = i => {
-  const li = document.createElement("li");
-  const span = document.createElement("span");
-  const del = document.createElement("button");
-  del.type = "button"; del.className = "icon-btn";
-  del.innerHTML = '<i class="ic ic-trash" aria-hidden="true"></i>';
-  del.onclick = () => {
-    const k = [...$("#list").children].indexOf(li);
-    state = removeItem(state, state.items.find(x => String(x.id) === li.dataset.key)?.id); save(state); render();
-    focusDopo($("#list"), k, ".icon-btn", $("#item")); // il focus non cade su <body>
-    mascot.say("removed", "think");
-  };
-  li.append(span, del);
-  aggiornaVoce(li, i);
-  return li;
-};
-const aggiornaVoce = (li, i) => {
-  const [span, del] = li.children;
-  if (span.textContent !== i.text) span.textContent = i.text;
-  del.setAttribute("aria-label", t("home.remove", { item: i.text }));
-};
+// R21: ogni vista aggiorna solo ciò che cambia (liste per chiave in js/lista.js); la pagina non si ricarica mai.
+const ctx = { get: () => state, set: s => { state = s; save(state); }, say: (ev, mood) => mascot.say(ev, mood), refresh: () => render() };
 
 function render() {
-  aggiornaLista($("#list"), state.items, { crea, aggiorna: aggiornaVoce });
-  $("#count").textContent = t("home.count", { n: state.items.length });
+  today.render();
+  tasks.render();
   $("#ver").textContent = t("ui.version", { v: APP_VERSION });
   ads(); // pubblicità solo con contenuto (vedi ADS_MIN)
+}
+
+// Schede (al massimo 5, R12): per ora Oggi e Attività
+function setupTabs() {
+  const tabs = [...document.querySelectorAll("#tabs button")];
+  for (const b of tabs) b.onclick = () => {
+    for (const x of tabs) { const on = x === b; on ? x.setAttribute("aria-current", "page") : x.removeAttribute("aria-current"); $(`#${x.dataset.view}`).hidden = !on; }
+    render(); $("#main").focus({ preventScroll: true });
+  };
 }
 
 function setupSettings() {
@@ -69,6 +57,11 @@ function setupSettings() {
   $("#bgChange").onclick = async () => { await bg.ask({ again: true }); setTimeout(bgShow, 800); };
   dlg.addEventListener("toggle", bgShow); bgShow();
   $("#stats").checked = usage.consent() === true;
+  // Proposta del mattino e richieste da Lunibù (R-PIA-03, R-FIN-04)
+  $("#morning").checked = !state.morningOff;
+  $("#morning").onchange = e => ctx.set({ ...state, morningOff: !e.target.checked });
+  $("#lunibu").checked = (state.senders || []).includes("lunibu");
+  $("#lunibu").onchange = e => ctx.set({ ...state, senders: e.target.checked ? [...new Set([...(state.senders || []), "lunibu"])] : (state.senders || []).filter(x => x !== "lunibu") });
   $("#stats").onchange = e => usage.setConsent(e.target.checked);
   $("#settingsBtn").onclick = () => dlg.showModal();
   // Link «sostieni il progetto» (scelto alla creazione, CONFIG.support): niente pubblicità, nessun dato inviato.
@@ -98,7 +91,7 @@ function setupSettings() {
 const ADS_MIN = 3;
 let adsOn = false; // diventa vero dopo il consenso iniziale dell'app (gate)
 const ads = () => {
-  const pieno = state.items.length >= ADS_MIN;
+  const pieno = state.tasks.length >= ADS_MIN;
   document.querySelectorAll(".ad-slot").forEach(e => { e.hidden = !pieno; }); // lista svuotata: via anche l'annuncio già mostrato
   if (adsOn && pieno && !document.querySelector(".tour, dialog[open]")) showAds();
 };
@@ -129,13 +122,9 @@ async function start() {
     if (wanted()) addEventListener("pointerdown", e => { if (!btn.contains(e.target) && !playing()) { setMusic(true); paint(); } }, { once: true });
   }
 
-  $("#add").onsubmit = e => {
-    e.preventDefault();
-    const before = state.items.length;
-    state = addItem(state, $("#item").value);
-    if (state.items.length > before) { save(state); $("#item").value = ""; render(); mascot.say("added"); usage.track("add"); }
-    else mascot.say("empty", "think");
-  };
+  setupTabs();
+  today.setupToday(ctx);
+  tasks.setupTasks(ctx);
   render();
 
   const ok = await gate({ mascotSvg: CONFIG.mascot ? mascotSVG({ size: 72 }) : "", askStats: usage.available() && usage.consent() === null });
@@ -143,6 +132,8 @@ async function start() {
   usage.track("open");
   tour(pick(seen(), APP_VERSION));
   mascot.say("hello");
+  await today.windowFromLink(); // richiesta di finestra arrivata con il link (es. da Lunibù)
+  if (!document.querySelector(".tour, dialog[open]")) today.morningCheck();
   adsOn = true; ads(); addEventListener("online", ads);
   setupUpdates();
 }

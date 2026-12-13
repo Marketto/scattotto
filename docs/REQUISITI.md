@@ -23,13 +23,14 @@ Scopo: rendere le giornate più produttive senza rinunciare a sonno, pasti e pau
 - R-PIA-01 Pulsante «Organizza la giornata»: riempie le ore libere con le attività, in ordine di priorità e scadenza, rispettando impegni, sonno e pasti.
 - R-PIA-02 Pause brevi automatiche tra le attività: 5 min dopo 25 min di lavoro, 10 dopo 50, 15 dopo 90 di fila (valori modificabili).
 - R-PIA-03 Proposta automatica al mattino (facoltativa): alla prima apertura dopo la sveglia; su Android con app installata anche in background (Periodic Background Sync), su iPhone solo all'apertura.
-- R-PIA-04 La proposta è una bozza: si accetta tutta, si tolgono voci o si spostano; nulla finisce nel calendario senza conferma.
+- R-PIA-04 La proposta è una bozza: si accetta tutta o si tolgono voci scorrendole verso sinistra e toccando il cestino che compare (da tastiera: Canc); nulla finisce nel calendario senza conferma.
 - R-PIA-05 Se un'attività non entra oggi lo dice e propone il primo giorno utile.
+- R-PIA-06 «Oggi» ha due viste con un interruttore: «Giornata» (linea del tempo ora per ora con impegni, attività, pause, pasti e sonno) e «Adesso» (attività in corso con il tempo che manca e «Fatto», poi le prossime). La scelta si ricorda.
 
 ## FIN — Finestre richieste da altre app
 - R-FIN-01 Un'altra app (prima di tutte Lunibù, solo se l'utente la collega di proposito) può chiedere una finestra di tempo con **inizio, durata e motivo**. Nessun altro dato: niente nomi, valori o dati sanitari (formato in `docs/finestre.md`).
 - R-FIN-02 Due canali: link che apre Scattotto con la richiesta, e «casella» sul cloud dell'utente (Dropbox o Google Drive) letta all'apertura o in background.
-- R-FIN-03 Ricevuta una richiesta, propone subito la finestra e cosa spostare o posticipare (attività e occorrenze ricorrenti in conflitto), con conferma unica o voce per voce.
+- R-FIN-03 Ricevuta una richiesta, propone subito la finestra e dice chiaramente cosa **rimanda** e a che ora (o a domani), con una casella per voce; «Tieni libero e rimanda» conferma.
 - R-FIN-04 Le app mittenti ammesse si scelgono in Impostazioni; richieste da mittenti sconosciuti si ignorano.
 
 ## SPE — Spesa con Mochi Spesa
@@ -55,7 +56,8 @@ Scopo: rendere le giornate più produttive senza rinunciare a sonno, pasti e pau
 - R-APP-03 Guscio nativo (Capacitor) solo in un secondo momento, per calendari del telefono e notifiche puntuali (decisione 0001).
 
 ## UI
-- R-UI-01 Massimo 5 schede: Oggi, Attività, Ricorrenze, Calendari, Impostazioni (R12).
+- R-UI-01 Massimo 5 schede in basso: per ora Oggi e Attività; Ricorrenze e Calendari quando saranno pronte. Impostazioni dall'ingranaggio in alto (R12).
+- R-UI-04 Palette «terracotta e menta» (proposte 2026-12-13-schermate, P4 B).
 - R-UI-02 Temi chiaro, scuro, alto contrasto, daltonici; bersagli ≥ 44 px; «riduci movimento» (R09, R10).
 - R-UI-03 La mascotte Rosetta (giaguaro) commenta progressi, pause e imprevisti con frasi brevi e mai giudicanti (R01, R02).
 
