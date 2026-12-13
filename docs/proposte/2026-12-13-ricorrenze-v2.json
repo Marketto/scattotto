@@ -1,0 +1,81 @@
+{
+ "id": "scattotto-2026-12-13-ricorrenze-v2",
+ "titolo": "Scattotto — ricorrenze (v2)",
+ "app": "Scattotto",
+ "contesto": "Rifatta dopo il tuo «i rettangolini con i giorni sono troppo piccoli». Tre modi di vedere le prossime occorrenze con giorni grandi (almeno 44 px, facili da toccare): annullate barrate, spostate con il nuovo orario. Toccando un giorno: annulla, sposta o ripristina. La regola non cambia mai.",
+ "css": "\n.zph{--a:#b3472a;--a2:#2f7a5a;--bg:#fff7f2;--sf:#fff;--ink:#3b2a1d;--mu:#7a6555;--ln:#f1e2cf;--soft:#e3f4ea;--teal:#e3f4ea;\n width:100%;max-width:380px;margin:auto;background:var(--bg);color:var(--ink);font:15px/1.4 Nunito,system-ui,sans-serif;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;min-height:640px;border:1px solid var(--ln)}\n.ztop{display:flex;align-items:center;gap:8px;padding:12px 14px}.ztop b{font-size:20px}.zver{font-size:12px;color:var(--mu);margin-inline-start:auto}\n.zwrap{padding:0 14px 14px;flex:1;display:flex;flex-direction:column;gap:10px}\n.ztabs{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--ln);background:var(--sf)}\n.ztabs a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 0 10px;font-size:11px;color:var(--mu);min-height:52px}.ztabs a.zon{color:var(--a);font-weight:800}\n.zbtn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--a);color:var(--a);background:var(--sf);font-weight:800}\n.zbtn.zpri{background:var(--a);color:#fff}.zbtn.zfull{width:100%}\n.zcard{background:var(--sf);border:1px solid var(--ln);border-radius:16px;padding:12px}\n.zchip{display:inline-block;font-size:12px;font-weight:800;padding:2px 8px;border-radius:999px;background:var(--soft);color:#7a4310}\n.zchip.zp1{background:#ffe0e0;color:#9b1c1c}.zchip.zp2{background:#fff0c9;color:#7a5200}.zchip.zp3{background:#e6f2e8;color:#2c6b3a}\n.zmu{color:var(--mu);font-size:13px}\n.ztl{display:grid;grid-template-columns:44px 1fr;gap:6px 8px}.ztl .zh{font-size:12px;color:var(--mu);text-align:right;padding-top:6px}\n.zblk{border-radius:12px;padding:8px 10px;border-inline-start:5px solid var(--c,#999);background:var(--b,#f6f6f6)}\n.zblk small{display:block;color:var(--mu)}\n.zev{--c:#5b7fd6;--b:#eaf0ff}.zta{--c:#a85a14;--b:#fff1de}.zbr{--c:#2f8f86;--b:#e3f5f1}.zml{--c:#c9a23a;--b:#fff8db}.zsl{--c:#6c5bb3;--b:#efeafd}.zrc{--c:#8a6a52;--b:#f6efe8}.zfin{--c:#d0457a;--b:#ffe6ef}\n.zbubble{display:flex;gap:8px;align-items:center}.zbubble p{margin:0;background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:8px 10px;font-size:14px}\n.zrow{display:flex;align-items:center;gap:8px}.zsp{margin-inline-start:auto}\n.zsheet{background:var(--sf);border-radius:20px 20px 0 0;padding:14px;box-shadow:0 -6px 20px rgb(0 0 0/.12);display:flex;flex-direction:column;gap:10px}\n.zfld{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--mu)}.zinp{min-height:44px;border:2px solid var(--ln);border-radius:12px;padding:10px;color:var(--ink);font-size:16px;background:var(--bg)}\n.zseg{display:grid;grid-auto-flow:column;gap:6px}.zseg span{min-height:44px;display:flex;align-items:center;justify-content:center;border:2px solid var(--ln);border-radius:12px;font-weight:800}.zseg .zon{border-color:var(--a);background:var(--soft)}\n.zveil{background:rgb(40 25 10/.45);flex:1;display:flex;flex-direction:column;justify-content:flex-end}\n.zdlg{background:var(--sf);border-radius:20px;margin:14px;padding:14px;display:flex;flex-direction:column;gap:10px}\n.znow{background:linear-gradient(135deg,#fff1de,#ffe3bd);border:2px solid #f2c38a;border-radius:20px;padding:14px}\n.zbar{height:8px;border-radius:9px;background:var(--ln);overflow:hidden}.zbar i{display:block;height:100%;background:var(--a2)}\n.zcol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.zcol h4{margin:0 0 4px;font-size:13px}\n.zwk{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;font-size:12px}.zwk div{border-radius:10px;padding:6px 0;background:var(--sf);border:1px solid var(--ln)}\n.zwk .zx{background:#ffe6e6;text-decoration:line-through;color:#9b1c1c}.zwk .zmv{background:#fff1de;color:#8a4b10;font-weight:800}\n.zico{flex:none}\n\n.zocc{display:grid;grid-template-columns:4.2rem minmax(0,1fr) auto;align-items:center;gap:8px;min-height:56px;padding:6px 10px;border-radius:14px;background:var(--sf);border:1px solid var(--ln)}\n.zocc b{font-size:16px}.zocc .zd{font-weight:800;line-height:1.1}.zocc .zd small{display:block;font-weight:600;color:var(--mu)}\n.zocc.zx{background:#fdeceb}.zocc.zx b{text-decoration:line-through;color:#8a3a2c}.zocc.zmv{background:#fff1e6;border-color:#f0c4a8}\n.ztag{font-size:12px;font-weight:800;border-radius:999px;padding:2px 8px;border:1px solid currentColor}\n.zmonth{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}\n.zmonth div{min-height:48px;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;background:var(--sf);border:1px solid var(--ln)}\n.zmonth .zh2{min-height:0;border:0;background:none;color:var(--mu);font-size:12px}\n.zmonth .zon{background:#f6e3da}.zmonth .zx{background:#fdeceb;color:#8a3a2c;text-decoration:line-through}.zmonth .zmv{background:#e3f4ea;color:#1f5a40}\n.zmonth i{font-style:normal;font-size:11px;font-weight:600}\n.zwd{display:grid;grid-template-columns:5.5rem minmax(0,1fr);gap:8px;align-items:center;min-height:52px;border-bottom:1px solid var(--ln)}\n.zwd .zch{display:flex;flex-wrap:wrap;gap:6px}.zwd .zch span{min-height:44px;display:inline-flex;align-items:center;padding:0 12px;border-radius:12px;background:#f6e3da;font-weight:700}\n.zwd .zch .zx{background:#fdeceb;text-decoration:line-through;color:#8a3a2c}.zwd .zch .zmv{background:#e3f4ea;color:#1f5a40}\n.zlegend{display:flex;flex-wrap:wrap;gap:10px;font-size:13px;color:var(--mu)}\n",
+ "gruppi": {
+  "ric": "Come mostrare le ricorrenze?"
+ },
+ "proposte": [
+  {
+   "dispositivo": "phone",
+   "lavoro": "medio",
+   "gruppo": "ric",
+   "regole": [
+    "R12",
+    "R09"
+   ],
+   "id": "P1",
+   "titolo": "Elenco dei prossimi giorni",
+   "descrizione": "Un giorno per riga, con orario ed etichetta «annullata» o «spostata». Il più chiaro da leggere.",
+   "pro": [
+    "Righe grandi, testo completo",
+    "Si capisce subito cosa cambia"
+   ],
+   "contro": [
+    "Si vede meno in avanti senza scorrere"
+   ],
+   "dopo": {
+    "html": "<div class=\"zph\"><header class=\"ztop\"><b>Ricorrenze</b><span class=\"zver\">0.1.0</span></header><div class=\"zwrap\"><div class=\"zrow\"><b style=\"font-size:18px\">Lavoro</b><span class=\"zmu zsp\">lun–ven · 9–17</span></div>\n<div class=\"zocc \"><span class=\"zd\">Lun 14<small>dicembre</small></span><b>9:00 – 17:00</b><span></span></div>\n<div class=\"zocc zx\"><span class=\"zd\">Mar 15<small>dicembre</small></span><b>9:00 – 17:00</b><span class=\"ztag\">annullata</span></div>\n<div class=\"zocc zx\"><span class=\"zd\">Mer 16<small>dicembre</small></span><b>9:00 – 17:00</b><span class=\"ztag\">annullata</span></div>\n<div class=\"zocc \"><span class=\"zd\">Gio 17<small>dicembre</small></span><b>9:00 – 17:00</b><span></span></div>\n<div class=\"zocc zmv\"><span class=\"zd\">Ven 18<small>dicembre</small></span><b>10:00 – 18:00</b><span class=\"ztag\">spostata</span></div>\n<span class=\"zmu\">Tocca un giorno per annullarlo, spostarlo o ripristinarlo.</span><div class=\"zrow\" style=\"gap:8px\"><span class=\"zbtn\" style=\"flex:1\">Annulla giorni</span><span class=\"zbtn\" style=\"flex:1\">Sposta un giorno</span></div><span class=\"zbtn zpri zfull\">+ Nuova ricorrenza</span></div><nav class=\"ztabs\" style=\"grid-template-columns:repeat(3,1fr)\"><a>Oggi</a><a>Attività</a><a class=\"zon\">Ricorrenze</a></nav></div>",
+    "altezza": 720
+   }
+  },
+  {
+   "dispositivo": "phone",
+   "lavoro": "medio",
+   "gruppo": "ric",
+   "regole": [
+    "R12",
+    "R09"
+   ],
+   "id": "P2",
+   "titolo": "Calendario del mese",
+   "descrizione": "Il mese intero con caselle grandi: colorate quando c'è, barrate se annullate, verdi con l'orario se spostate.",
+   "pro": [
+    "Visione del mese a colpo d'occhio",
+    "Annulli più giorni toccandoli uno dopo l'altro"
+   ],
+   "contro": [
+    "Orari solo abbreviati"
+   ],
+   "dopo": {
+    "html": "<div class=\"zph\"><header class=\"ztop\"><b>Ricorrenze</b><span class=\"zver\">0.1.0</span></header><div class=\"zwrap\"><div class=\"zrow\"><b style=\"font-size:18px\">Lavoro</b><span class=\"zmu zsp\">lun–ven · 9–17</span></div><b style=\"font-size:15px\">Dicembre 2026</b><div class=\"zmonth\"><div class=\"zh2\">L</div><div class=\"zh2\">M</div><div class=\"zh2\">M</div><div class=\"zh2\">G</div><div class=\"zh2\">V</div><div class=\"zh2\">S</div><div class=\"zh2\">D</div><div style=\"opacity:0;border:0\"></div><div class=\"zon\">1<i>9–17</i></div><div class=\"zon\">2<i>9–17</i></div><div class=\"zon\">3<i>9–17</i></div><div class=\"zon\">4<i>9–17</i></div><div class=\"\">5</div><div class=\"\">6</div><div class=\"zon\">7<i>9–17</i></div><div class=\"zon\">8<i>9–17</i></div><div class=\"zon\">9<i>9–17</i></div><div class=\"zon\">10<i>9–17</i></div><div class=\"zon\">11<i>9–17</i></div><div class=\"\">12</div><div class=\"\">13</div><div class=\"zon\">14<i>9–17</i></div><div class=\"zx\">15</div><div class=\"zx\">16</div><div class=\"zon\">17<i>9–17</i></div><div class=\"zmv\">18<i>10–18</i></div><div class=\"\">19</div><div class=\"\">20</div><div class=\"zon\">21<i>9–17</i></div><div class=\"zon\">22<i>9–17</i></div><div class=\"zon\">23<i>9–17</i></div><div class=\"zon\">24<i>9–17</i></div><div class=\"zon\">25<i>9–17</i></div><div class=\"\">26</div><div class=\"\">27</div><div class=\"zon\">28<i>9–17</i></div></div>\n<div class=\"zlegend\"><span>▮ c'è</span><span style=\"color:#8a3a2c\"><s>15</s> annullata</span><span style=\"color:#1f5a40\">18 spostata</span></div><div class=\"zrow\" style=\"gap:8px\"><span class=\"zbtn\" style=\"flex:1\">Annulla giorni</span><span class=\"zbtn\" style=\"flex:1\">Sposta un giorno</span></div><span class=\"zbtn zpri zfull\">+ Nuova ricorrenza</span></div><nav class=\"ztabs\" style=\"grid-template-columns:repeat(3,1fr)\"><a>Oggi</a><a>Attività</a><a class=\"zon\">Ricorrenze</a></nav></div>",
+    "altezza": 720
+   }
+  },
+  {
+   "dispositivo": "phone",
+   "lavoro": "medio",
+   "gruppo": "ric",
+   "regole": [
+    "R12",
+    "R09"
+   ],
+   "id": "P3",
+   "titolo": "Per giorno della settimana",
+   "descrizione": "Una riga per giorno della settimana con le prossime date come pulsanti grandi.",
+   "pro": [
+    "Comodo per le ricorrenze settimanali",
+    "Pulsanti grandi"
+   ],
+   "contro": [
+    "Meno adatto alle ricorrenze mensili"
+   ],
+   "dopo": {
+    "html": "<div class=\"zph\"><header class=\"ztop\"><b>Ricorrenze</b><span class=\"zver\">0.1.0</span></header><div class=\"zwrap\"><div class=\"zrow\"><b style=\"font-size:18px\">Lavoro</b><span class=\"zmu zsp\">9–17 · prossime 2 settimane</span></div>\n<div class=\"zwd\"><b>Lunedì</b><div class=\"zch\"><span>14</span><span>21</span></div></div>\n<div class=\"zwd\"><b>Martedì</b><div class=\"zch\"><span class=\"zx\">15</span><span>22</span></div></div>\n<div class=\"zwd\"><b>Mercoledì</b><div class=\"zch\"><span class=\"zx\">16</span><span>23</span></div></div>\n<div class=\"zwd\"><b>Giovedì</b><div class=\"zch\"><span>17</span><span>24</span></div></div>\n<div class=\"zwd\"><b>Venerdì</b><div class=\"zch\"><span class=\"zmv\">18 · 10–18</span><span>25</span></div></div>\n<div class=\"zrow\" style=\"gap:8px\"><span class=\"zbtn\" style=\"flex:1\">Annulla giorni</span><span class=\"zbtn\" style=\"flex:1\">Sposta un giorno</span></div><span class=\"zbtn zpri zfull\">+ Nuova ricorrenza</span></div><nav class=\"ztabs\" style=\"grid-template-columns:repeat(3,1fr)\"><a>Oggi</a><a>Attività</a><a class=\"zon\">Ricorrenze</a></nav></div>",
+    "altezza": 720
+   }
+  }
+ ]
+}
