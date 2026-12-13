@@ -12,7 +12,8 @@ export const GROUPS = ["m-body", "m-head", "m-look", "m-shine", "m-lids", "m-gro
 export const PARTS = ["m-ear", "m-tail", "m-crown", "m-tuft", "m-twinkle", "m-fx"];
 
 // Ingombro [x0, y0, x1, y1] della testa con orecchie e corona (viewBox 120), per la mini. Misurato con getBBox.
-const EARS_BOX = { round: [15.5, 15.5, 104.5, 83], pointy: [19, 7.7, 101, 83], long: [20, 3.5, 100, 83] };
+const EARS_BOX = { round: [15.5, 15.5, 104.5, 83], pointy: [19, 7.7, 101, 83], long: [20, 3.5, 100, 83], feline: [18, 11.9, 102, 83] };
+const CHEEKS_BOX = { ruff: [16, 17, 104, 83] };
 const CROWN_BOX = { mane: [8.5, 7.4, 110, 96.6], spikes: [6.6, 3.4, 113.1, 83], tuft: [20, 11.1, 100, 83] };
 
 /** Colore valido per il kit: #rgb o #rrggbb. */
@@ -41,9 +42,38 @@ function spike(cx, cy, rx, ry, deg, len, w) {
   return `M${P(0, -w / 2)}Q${P(len * 0.55, -w * 0.42)} ${P(len - 1.6, -1.2)}Q${P(len + 1, 0)} ${P(len - 1.6, 1.2)}Q${P(len * 0.55, w * 0.42)} ${P(0, w / 2)}Z`;
 }
 
+// Manti dei felini, posizioni fisse (viewBox 120). Testa: lontano da occhi (44/76, 54) e muso (60, 65).
+export const COATS = {
+  cheetah: {
+    head: [[30,38,2.1],[37,30,1.8],[45,25,1.7],[53,21,1.5],[61,20,1.6],[69,22,1.5],[77,26,1.7],[85,31,1.8],[91,39,2],[24,49,1.6],[96,49,1.7],[50,31,1.2],[60,28,1.3],[70,32,1.2],[41,38,1.1],[79,38,1.1],[26,61,1.3],[94,61,1.3]],
+    body: [[39,85,2],[35,94,1.8],[38,103,1.7],[81,85,2],[85,94,1.8],[82,103,1.7],[45,80,1.4],[75,80,1.4]],
+  },
+  rosettes: {
+    head: [[47,26,.78],[63,22,.82],[78,28,.78],[33,37,.74],[89,38,.74],[25,53,.66],[95,53,.66]],
+    dots: [[55,32,1.1],[67,33,1.1],[52,44.5,.9],[68,44.5,.9],[60,40,.9],[48,38,.9],[72,39,.9]],
+    body: [[39,86,1],[81,85,1],[36,100,.95],[85,99,.95],[46,79,.7],[74,78,.7]],
+  },
+};
+const rosetteAt = (x, y, k, c) => {
+  let o = `<circle cx="${f(x)}" cy="${f(y)}" r="${f(2.7 * k)}" fill="${c.rosette}"/>`;
+  for (let i = 0; i < 5; i++) {
+    const a = i * 1.2566 + 0.4, px = x + Math.cos(a) * 3.5 * k, py = y + Math.sin(a) * 3.5 * k;
+    o += `<ellipse cx="${f(px)}" cy="${f(py)}" rx="${f(1.6 * k)}" ry="${f(1.05 * k)}" transform="rotate(${Math.round(a * 57.3 + 90)} ${f(px)} ${f(py)})" fill="${c.marks}"/>`;
+  }
+  return o;
+};
+/** Macchie del manto per una zona ("head" | "body"), già pronte da ritagliare. */
+export function coat(pattern, zone, c) {
+  const C = COATS[pattern];
+  if (!C) return "";
+  if (pattern === "cheetah") return (C[zone] || []).map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c.marks}"/>`).join("");
+  const dots = zone === "head" ? C.dots.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c.marks}"/>`).join("") : "";
+  return (C[zone] || []).map(([x, y, k]) => rosetteAt(x, y, k, c)).join("") + dots;
+}
+
 const DEFAULTS = {
   style: "soft", ears: "round", tail: "puff", crown: "none", muzzle: false, whiskers: false, pattern: "none",
-  seed: 7, accessory: null,
+  cheeks: "none", depth: false, seed: 7, accessory: null,
 };
 
 /** Colori completi a partire da quelli dell'app (solo `body` è obbligatorio). */
@@ -54,6 +84,7 @@ export function palette(c) {
     light: c.light || tint(body, 0.35), cheek: c.cheek || "#ff9fb8", pad: c.pad || "#ffb0c4", eye: c.eye || "#24123f",
     iris: c.iris || "#5b3cc4", irisLight: c.irisLight || "#9fd8ff", nose: c.nose || tint(body, -0.7), accent: c.accent || "#ffd36e",
     crown: c.crown || tint(body, -0.22), // criniera, aculei: di base la tinta scura del corpo
+    marks: c.marks || tint(body, -0.8), rosette: c.rosette || tint(body, -0.2), // manto: macchie e centro delle rosette
   };
 }
 
@@ -88,6 +119,7 @@ ${grad("head", c.light, c.body)}${grad("body", c.light, c.body, ".4", ".25")}${g
     const shapes = {
       round: `<circle cx="27" cy="27" r="11.5" fill="${fill("head", c.body)}" ${L(W.out)}/><circle cx="27.5" cy="28" r="6" ${inner}/>`,
       pointy: `<path d="M19 38L22 10Q24 6 28 9L44 26Z" fill="${fill("head", c.body)}" ${L(W.out)}/><path d="M24 30L25.5 15L36 26Z" ${inner}/>`,
+      feline: `<path d="M18.5 42C17 30 19 19 23 13.5Q25.5 10.5 29 13L46 26Z" fill="${fill("head", c.body)}" ${L(W.out)}/><path d="M23.5 36C23 28 24.5 21 26.5 18L38 27.5Z" ${inner}/>${cel ? `<path d="M23 13.5Q25.5 10.5 29 13L33 16.5C29 16 26 18 24.5 22Z" fill="${c.dark}" opacity=".7"/>` : ""}`,
       long: `<path d="M34 26C28 12 30 3 35.5 3.5C41 4 43.5 13 42 26Z" fill="${fill("head", c.body)}" ${L(W.out)}/><path d="M36 23C33 13 34 7.5 36.2 7.8C38.4 8 39.8 14 39.4 23Z" ${inner}/>`,
     };
     return shapes[s.ears] ? `<g class="${cls}" style="transform-origin:${side < 0 ? "34px 30px" : "86px 30px"}"><g${m}>${shapes[s.ears]}</g></g>` : "";
@@ -109,6 +141,9 @@ ${grad("head", c.light, c.body)}${grad("body", c.light, c.body, ".4", ".25")}${g
     }
     return "";
   };
+  const ruff = s.cheeks === "ruff"
+    ? `<g fill="${fill("head", c.body)}" ${L(W.out)}><path d="M24 54l-7 3 5 3-6 4 7 1-4 5 8-1 3 4 3-5z"/><path d="M96 54l7 3-5 3 6 4-7 1 4 5-8-1-3 4-3-5z"/></g>`
+    : "";
   const tuft = s.crown === "tuft" ? `<g class="m-tuft" style="transform-origin:60px 20px"><path d="M52 21c-2-7 4-10 7-5 1-7 9-6 8 0 4-3 8 1 5 5" fill="${fill("head", c.body)}" ${L(W.part)}/></g>` : "";
 
   // --- Testa: forma, ombre (sfumata o a bande), muso, macchie
@@ -116,9 +151,12 @@ ${grad("head", c.light, c.body)}${grad("body", c.light, c.body, ".4", ".25")}${g
     const shade = cel
       ? `<g clip-path="url(#${id}-ch)"><ellipse cx="72" cy="66" rx="44" ry="34" fill="${c.dark}"/><ellipse cx="57" cy="47" rx="41" ry="31" fill="${c.body}"/><path d="M30 34c9-11 25-15 39-12-15 1-28 7-35 17z" fill="${c.light}"/></g>`
       : `<ellipse cx="44" cy="32" rx="11" ry="6" transform="rotate(-25 44 32)" fill="#fff" opacity=".45"/>`;
+    const coatHead = COATS[s.pattern] ? `<g clip-path="url(#${id}-ch)">${coat(s.pattern, "head", c)}</g>` : "";
     const spots = s.pattern === "spots" ? Array.from({ length: 5 }, () => `<circle cx="${f(30 + r() * 60)}" cy="${f(24 + r() * 14)}" r="${f(2 + r() * 2.5)}" fill="${c.dark}" opacity=".55"/>`).join("") : "";
-    const muzzle = s.muzzle ? `<ellipse cx="60" cy="65" rx="15" ry="10" fill="${fill("belly", c.belly)}"/>` : "";
-    return `<ellipse cx="60" cy="50" rx="40" ry="33" fill="${fill("head", c.body)}"/>${shade}${spots}${muzzle}<ellipse cx="60" cy="50" rx="40" ry="33" fill="none" ${L(W.out)}/>`;
+    const muzzle = s.muzzle === "feline"
+      ? `<g fill="${fill("belly", c.belly)}"><ellipse cx="54.2" cy="65.5" rx="7" ry="5.6"/><ellipse cx="65.8" cy="65.5" rx="7" ry="5.6"/><ellipse cx="60" cy="70.5" rx="4.6" ry="3"/></g>${mini ? "" : `<g fill="${c.line}" opacity=".45">${[[51,64.5],[53.5,67],[50.5,68],[69,64.5],[66.5,67],[69.5,68]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r=".75"/>`).join("")}</g>`}`
+      : s.muzzle ? `<ellipse cx="60" cy="65" rx="15" ry="10" fill="${fill("belly", c.belly)}"/>` : "";
+    return `<ellipse cx="60" cy="50" rx="40" ry="33" fill="${fill("head", c.body)}"/>${shade}${coatHead}${spots}${muzzle}<ellipse cx="60" cy="50" rx="40" ry="33" fill="none" ${L(W.out)}/>`;
   };
 
   // --- Occhi a strati: base scura, iride sfumata, pupilla, riflesso colorato, 2 riflessi bianchi + stellina, palpebra e ciglia
@@ -140,7 +178,9 @@ ${grad("head", c.light, c.body)}${grad("body", c.light, c.body, ".4", ".25")}${g
   const face = () => {
     const blush = x => `<ellipse cx="${x}" cy="64" rx="8.5" ry="5" fill="url(#${id}-blush)"/>${mini ? "" : `<path d="M${x - 4} 66l2-3.4M${x} 66l2-3.4M${x + 4} 66l2-3.4" stroke="${tint(c.cheek, -0.25)}" stroke-width="1" stroke-linecap="round" opacity=".8"/>`}`;
     const whisk = s.whiskers && !mini ? `<g stroke="${c.line}" stroke-width="1" stroke-linecap="round" opacity=".55"><path d="M30 63l-11-2M30 67l-10 3M90 63l11-2M90 67l10 3"/></g>` : "";
-    const nose = `<ellipse cx="60" cy="61.5" rx="3.3" ry="2.4" fill="${c.nose}"/>${mini ? "" : `<ellipse cx="58.8" cy="60.8" rx="1.1" ry=".6" fill="#fff" opacity=".85"/>`}`;
+    const nose = s.muzzle === "feline"
+      ? `<path d="M56.2 59.6h7.6q1.2 0 .4 1.1l-3.1 3.2q-1.1 1-2.2 0l-3.1-3.2q-.8-1.1.4-1.1z" fill="${c.nose}"/>${mini ? "" : `<ellipse cx="58.6" cy="60.5" rx="1.2" ry=".55" fill="#fff" opacity=".85"/>`}`
+      : `<ellipse cx="60" cy="61.5" rx="3.3" ry="2.4" fill="${c.nose}"/>${mini ? "" : `<ellipse cx="58.8" cy="60.8" rx="1.1" ry=".6" fill="#fff" opacity=".85"/>`}`;
     const k = c.line;
     return `${blush(33)}${blush(87)}${whisk}
 <g class="m-look"><g class="m-eyes-open m-lids" style="transform-origin:60px 54px">${eye(44, -1)}${eye(76, 1)}</g></g>
@@ -157,13 +197,27 @@ ${nose}
 <g class="m-st m-st-love m-fx"><g fill="#ff5c8a" ${L(W.det)}><path d="${heart(22, 22, 4)}"/><path d="${heart(100, 18, 3.4)}"/><path d="${heart(104, 40, 2.8)}"/></g></g>`;
   };
 
+  // --- Coda del manto: anelli e punta chiara (ghepardo) o macchie (rosette)
+  function tailCoat() {
+    if (!COATS[s.pattern]) return "";
+    const marks = s.pattern === "cheetah"
+      ? `<g stroke="${c.marks}" stroke-width="2.6"><path d="M90 98l3 9M96 96l4 8M101 91l6 5"/></g><circle cx="105.5" cy="88" r="3.4" fill="${c.belly}"/>`
+      : `${[[88, 103, 1.6], [95, 100, 1.7], [101, 95, 1.6], [105, 89, 1.4]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c.marks}"/>`).join("")}`;
+    return `<clipPath id="${id}-tl"><path d="M80 104c14 2 25-3 28-14 1-5-4-7-7-3-5 7-12 9-21 8z"/></clipPath><g clip-path="url(#${id}-tl)">${marks}</g>`;
+  }
+
   // --- Corpo seduto, pancia, coda, zampe con cuscinetti, accessorio dell'app
   const tail = { puff: `<circle cx="86" cy="100" r="8.5" fill="${fill("body", c.body)}" ${L(W.out)}/><circle cx="84" cy="97.5" r="3" fill="#fff" opacity=".35"/>`,
-    long: `<path d="M80 104c14 2 25-3 28-14 1-5-4-7-7-3-5 7-12 9-21 8z" fill="${fill("body", c.body)}" ${L(W.out)}/><path d="M92 104c8-1 13-5 15-11l-2-3c-3 6-8 9-14 10z" fill="${c.dark}" opacity=".6"/>` }[s.tail];
+    long: `<path d="M80 104c14 2 25-3 28-14 1-5-4-7-7-3-5 7-12 9-21 8z" fill="${fill("body", c.body)}"/><path d="M92 104c8-1 13-5 15-11l-2-3c-3 6-8 9-14 10z" fill="${c.dark}" opacity=".6"/>${tailCoat()}<path d="M80 104c14 2 25-3 28-14 1-5-4-7-7-3-5 7-12 9-21 8z" fill="none" ${L(W.out)}/>` }[s.tail];
   const body = () => {
     const shade = cel ? `<g clip-path="url(#${id}-cb)"><ellipse cx="74" cy="104" rx="28" ry="24" fill="${c.dark}"/></g>` : "";
     const belly = `<ellipse cx="59" cy="99" rx="17" ry="14" fill="${fill("belly", c.belly)}"/>`;
-    return `<ellipse cx="60" cy="94" rx="27" ry="21" fill="${fill("body", c.body)}"/>${shade}${belly}<ellipse cx="60" cy="94" rx="27" ry="21" fill="none" ${L(W.out)}/>`;
+    const coatBody = COATS[s.pattern] ? `<g clip-path="url(#${id}-cb)">${coat(s.pattern, "body", c)}</g>` : "";
+    // Profondità: ombra della testa sul corpo e luce sul bordo (bande nette nel cel, morbide nel soft)
+    const depth = s.depth ? `<g clip-path="url(#${id}-cb)"><ellipse cx="60" cy="75.5" rx="25" ry="7" fill="${c.line}" opacity="${cel ? ".3" : ".2"}"/>${cel
+      ? `<path d="M35 86c2-6 6-10 11-12-3 5-5 10-5 16z" fill="${c.light}" opacity=".85"/>`
+      : `<ellipse cx="39" cy="90" rx="5" ry="10" fill="#fff" opacity=".3"/>`}</g>` : "";
+    return `<ellipse cx="60" cy="94" rx="27" ry="21" fill="${fill("body", c.body)}"/>${shade}${belly}${coatBody}${depth}<ellipse cx="60" cy="94" rx="27" ry="21" fill="none" ${L(W.out)}/>`;
   };
   const foot = x => `<ellipse cx="${x}" cy="111" rx="9" ry="5.2" fill="${fill("body", c.body)}" ${L(W.part)}/><ellipse cx="${x}" cy="112" rx="3.6" ry="2.2" style="fill:var(--m-pad,${c.pad})"/>${[-4.4, 0, 4.4].map(o => `<circle cx="${x + o}" cy="${f(108.6 + Math.abs(o) / 6)}" r="1.3" style="fill:var(--m-pad,${c.pad})"/>`).join("")}`;
   const paw = (x, rot) => `<ellipse cx="${x}" cy="94" rx="6" ry="5.2" transform="rotate(${rot} ${x} 94)" fill="${fill("body", c.body)}" ${L(W.part)}/><path d="M${x - 2} 90.6v2M${x + 1.4} 90.8v2" stroke="${c.line}" stroke-width=".9" stroke-linecap="round"/>`;
@@ -174,10 +228,10 @@ ${nose}
   const svgOpen = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="${size}" height="${size}" class="m-svg m-${s.style}" data-mood="${MOODS.includes(mood) ? mood : "happy"}"${label ? ` role="img" aria-label="${label.replace(/[<>&"]/g, "")}"` : ` aria-hidden="true"`} focusable="false">`;
 
   // Mini: solo la testa, ingrandita quanto entra nel riquadro con 4 di margine (ingombri misurati in Chromium).
-  const box = [EARS_BOX[s.ears] || EARS_BOX.round, CROWN_BOX[s.crown] || EARS_BOX.round];
+  const box = [EARS_BOX[s.ears] || EARS_BOX.round, CROWN_BOX[s.crown] || EARS_BOX.round, CHEEKS_BOX[s.cheeks] || EARS_BOX.round];
   const [x0, y0, x1, y1] = [0, 1, 2, 3].map(i => (i < 2 ? Math.min : Math.max)(...box.map(b => b[i])) + (i < 2 ? -1.5 : 1.5));
   const k = Math.min(112 / (x1 - x0), 112 / (y1 - y0), 1.32), mx = (x0 + x1) / 2, my = (y0 + y1) / 2;
-  if (mini) return `${svgOpen}${state}${defs}<g transform="translate(60 60) scale(${k.toFixed(3)}) translate(${(-mx).toFixed(2)} ${(-my).toFixed(2)})">${crown()}${ear(-1)}${ear(1)}${head()}${tuft}${face()}</g></svg>`;
+  if (mini) return `${svgOpen}${state}${defs}<g transform="translate(60 60) scale(${k.toFixed(3)}) translate(${(-mx).toFixed(2)} ${(-my).toFixed(2)})">${crown()}${ear(-1)}${ear(1)}${ruff}${head()}${tuft}${face()}</g></svg>`;
   return `${svgOpen}${state}${defs}
 <ellipse class="m-ground" cx="60" cy="114.5" rx="31" ry="4.6" fill="url(#${id}-ground)"/>
 <g class="m-body">
@@ -186,7 +240,7 @@ ${body()}
 <g class="m-feet">${foot(47)}${foot(73)}</g>
 ${acc ? `<g class="m-acc">${acc}</g>` : ""}
 <g class="m-paws">${paw(48, -18)}${paw(72, 18)}</g>
-<g class="m-head" style="transform-origin:60px 80px">${crown()}${ear(-1)}${ear(1)}${head()}${tuft}${face()}</g>
+<g class="m-head" style="transform-origin:60px 80px">${crown()}${ear(-1)}${ear(1)}${ruff}${head()}${tuft}${face()}</g>
 ${fx}
 </g></svg>`;
 }

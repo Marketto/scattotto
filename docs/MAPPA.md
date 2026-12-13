@@ -26,9 +26,9 @@ poi `grep -n` sul file giusto e leggi solo le righe utili. Non leggere `vendor/`
 | `js/logic/sleep.js` | Sonno (logica pura). Orari in minuti dalla mezzanotte; la sveglia può essere il giorno dopo. | `TARGET`, `WEEK_MIN`, `sleepMinutes`, `sleepWarnings` |
 | `js/logic/windows.js` | Richieste di finestra da altre app (formato in docs/finestre.md) e proposta di riorganizzazione. Logica pura. | `parseWindowRequest`, `requestFromHash`, `planWindow` |
 | `js/mascot-fx.js` | R02: effetti della mascotte (scintille, cuori, coriandoli) in un livello sopra la pagina. Solo transform e opacity; | `burst` |
-| `js/mascot-kit.js` | Kit della mascotte (R01): parti kawaii già curate e provate. | `MOODS`, `GROUPS`, `PARTS`, `isColor`, `tint`, `star4`, `rnd`, `palette`, `buildMascot` |
+| `js/mascot-kit.js` | Kit della mascotte (R01): parti kawaii già curate e provate. | `MOODS`, `GROUPS`, `PARTS`, `isColor`, `tint`, `star4`, `rnd`, `COATS`, `coat`, `palette`, `buildMascot` |
 | `js/mascot-live.js` | R01–R02: mascotte viva e interattiva. Il disegno si crea una volta: umori e gesti cambiano | `REACT`, `mountMascot` |
-| `js/mascot.js` | R01: Scatto (ghepardo). UNICA fonte della mascotte: la usano la pagina (js/mascot-live.js), tools/icons.mjs, | `COLORS`, `SPEC`, `mascotSVG` |
+| `js/mascot.js` | R01: Rosetta (giaguaro, stile cel), scelta nella pagina di proposte del 13/12/2026 (docs/proposte/2026-12-13-mascotte-v2). UNICA fonte della mascotte: la usano la pagina (js/mascot-live.js), tools/icons.mjs, | `COLORS`, `SPEC`, `mascotSVG` |
 | `js/music.js` | R16: musica di sottofondo a tema (facoltativa, CONFIG.music). Spenta finché l'utente non la accende; | `wanted`, `playing`, `GAIN`, `note`, `STEP`, `FILE_VOLUME`, `setMusic` |
 | `js/share.js` | R07: pulsante Condividi con icona standard. Condivisione di sistema, altrimenti copia il link. | `share` |
 | `js/store.js` | Dati solo sul dispositivo. Per molti dati passa a IndexedDB . | `load`, `save` |
@@ -74,7 +74,7 @@ poi `grep -n` sul file giusto e leggi solo le righe utili. Non leggere `vendor/`
 | `tests/items.test.mjs` |  |  |
 | `tests/lista.test.mjs` | R21: aggiornaLista riusa i nodi esistenti (niente lista ricostruita) e mette i nuovi al posto giusto. |  |
 | `tests/loudness.test.mjs` |  |  |
-| `tests/mascot.test.mjs` |  |  |
+| `tests/mascot.test.mjs` | ogni rosetta = un centro + 5 macchie; il ghepardo ha solo macchie piene |  |
 | `tests/planner.test.mjs` | a (alta, 50 min): 8:00–8:50 + pausa 10; c e b dopo la riunione |  |
 | `tests/recurrence.test.mjs` | Oracolo (R19): giorno della settimana contando i giorni da una domenica nota, invece che con Date. |  |
 | `tests/sw.test.mjs` | R06: la cache offline elenca solo file che esistono (altrimenti l'installazione del service worker fallisce |  |

@@ -57,7 +57,7 @@ Scopo: rendere le giornate più produttive senza rinunciare a sonno, pasti e pau
 ## UI
 - R-UI-01 Massimo 5 schede: Oggi, Attività, Ricorrenze, Calendari, Impostazioni (R12).
 - R-UI-02 Temi chiaro, scuro, alto contrasto, daltonici; bersagli ≥ 44 px; «riduci movimento» (R09, R10).
-- R-UI-03 La mascotte Scatto (ghepardo) commenta progressi, pause e imprevisti con frasi brevi e mai giudicanti (R01, R02).
+- R-UI-03 La mascotte Rosetta (giaguaro) commenta progressi, pause e imprevisti con frasi brevi e mai giudicanti (R01, R02).
 
 ## I18N
 - R-I18N-01 Ogni testo visibile è tradotto in tutte le 42 lingue di `locales/` (R08).

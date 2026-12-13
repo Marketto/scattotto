@@ -1,7 +1,7 @@
 # Scattotto — guida per agenti (Claude, Codex, Cursor, Copilot, Gemini…)
 
 Planner delle giornate: calendari, attività con priorità e stime, ricorrenze, pause, sonno e pasti, finestre chieste da altre app.
-PWA statica, senza build e senza server, pubblicata su GitHub Pages da `main`. Mascotte: **Scatto** (ghepardo, nome provvisorio).
+PWA statica, senza build e senza server, pubblicata su GitHub Pages da `main`. Mascotte: **Rosetta** (giaguaro, stile cel).
 Lingua di lavoro: italiano semplice. Tono conciso. Identificatori del codice in inglese.
 Creata con [app-forge](https://github.com/Marketto/app-forge).
 

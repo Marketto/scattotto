@@ -2,7 +2,7 @@
 
 `pages.yml` non pubblica finché i punti segnati con 🔒 non sono fatti.
 
-- [ ] 🔒 Pagina di proposte con 3 mascotte (ghepardo e giaguaro, R00), poi ridisegnare la mascotte scelta in `js/mascot.js` (skill `mascotte-e-icone`), poi `npm run icons` (R01, R04).
+- [x] Mascotte Rosetta (giaguaro, stile cel) scelta nelle proposte del 13/12; icone rigenerate (R01, R04).
 - [x] Requisiti in `docs/REQUISITI.md`; logica pura del motore con oracolo (`js/logic/`).
 - [ ] Schermate (proposte prima): Oggi, Attività, Ricorrenze, Calendari, Impostazioni; togliere la lista d'esempio (R12).
 - [ ] Calendari: Google (ID client da variabile del repo), Microsoft 365, file .ics; iCloud e link .ics col ponte (skill `calendari`).

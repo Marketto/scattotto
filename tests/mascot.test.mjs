@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { buildMascot, MOODS, palette, tint } from "../js/mascot-kit.js";
+import { buildMascot, MOODS, palette, tint, COATS, coat } from "../js/mascot-kit.js";
 import { mascotSVG } from "../js/mascot.js";
 import { checkMascot } from "../tools/mascotte-check.mjs";
 
@@ -8,6 +8,8 @@ const SPECS = [
   { style: "soft", ears: "round", tail: "puff" },
   { style: "cel", ears: "pointy", tail: "long", crown: "mane", muzzle: true, whiskers: true },
   { style: "soft", ears: "long", crown: "tuft", pattern: "spots" },
+  { style: "cel", ears: "feline", tail: "long", muzzle: "feline", cheeks: "ruff", pattern: "rosettes", depth: true, whiskers: true },
+  { style: "soft", ears: "feline", tail: "long", muzzle: "feline", pattern: "cheetah", depth: true },
 ];
 const COL = { body: "#ffd6a5", cheek: "#ff9eb5", iris: "#6a5acd" };
 
@@ -45,7 +47,7 @@ test("il controllo trova ogni difetto", () => {
     ["gruppo mancante", full.replace(/class="m-look"/g, 'class="x"'), mini, /m-look/],
     ["stato spento", full.replace(/\[data-mood="joy"\] \.m-st-joy/g, ""), mini, /«joy» non si accende/],
     ["stato mancante", full.replace(/m-st-sad/g, "x"), mini, /«sad»/],
-    ["due stili", full.replace("m-soft", "m-soft m-cel"), mini, /un solo stile/],
+    ["due stili", full.replace(/m-(soft|cel)"/, "m-soft m-cel\""), mini, /un solo stile/],
     ["id doppio", full.replace("</svg>", '<g id="dup"/><g id="dup"/></svg>'), mini, /id ripetuti/],
     ["contorno nero", full.replace(/--m-line,\s*#[0-9a-f]+/gi, "--m-line, #000000"), mini, /nero puro/],
     ["senza contorno", full.replace(/--m-line/g, "--x"), mini, /m-ol/],
@@ -57,7 +59,7 @@ test("il controllo trova ogni difetto", () => {
   assert.deepEqual(checkMascot(full, mini), [], "la mascotte del modello è a posto");
   for (const [name, f, m, re] of cases) assert.ok(checkMascot(f, m).some(b => re.test(b)), name);
   assert.ok(checkMascot(full, mini, { iris: "red" }).some(b => /colore «iris»/.test(b)), "colore non valido");
-  assert.deepEqual(checkMascot(full, mini, { body: "#ffd98a", iris: "#abc" }), [], "segnaposto e #rgb vanno bene");
+  assert.deepEqual(checkMascot(full, mini, { body: "__COLORE__", iris: "#abc" }), [], "segnaposto e #rgb vanno bene");
 });
 
 test("ogni frase usata dalla mascotte esiste in italiano e in inglese", async () => {
@@ -79,4 +81,26 @@ test("tint accetta #rgb e #rrggbb", () => {
   assert.equal(tint("#000000", 1), "#ffffff");
   const a = palette({ body: "#fc8" }).line, b = palette({ body: "#ffcc88" }).line;
   assert.equal(a, b, "il contorno non cambia tra #rgb e #rrggbb");
+});
+
+test("felini: manto ritagliato su testa, corpo e coda; muso e orecchie feline", () => {
+  for (const pattern of ["cheetah", "rosettes"]) {
+    const svg = buildMascot({ colors: COL, ears: "feline", tail: "long", muzzle: "feline", cheeks: "ruff", pattern, depth: true }, { uid: "f" + pattern });
+    for (const zone of ["ch", "cb", "tl"]) assert.match(svg, new RegExp(`clip-path="url\\(#f${pattern}-${zone}\\)"`), `${pattern} ${zone}`);
+    assert.ok(svg.includes(coat(pattern, "head", palette(COL))), "manto della testa");
+  }
+  const p = palette(COL);
+  // ogni rosetta = un centro + 5 macchie; il ghepardo ha solo macchie piene
+  assert.equal((coat("rosettes", "body", p).match(/<ellipse/g) || []).length, COATS.rosettes.body.length * 5);
+  assert.equal((coat("cheetah", "head", p).match(/<circle/g) || []).length, COATS.cheetah.head.length);
+  assert.equal(coat("nessuno", "head", p), "");
+  // le macchie della testa stanno lontane da occhi (44/76, 54) e muso (60, 65)
+  for (const [x, y] of [...COATS.cheetah.head, ...COATS.rosettes.head, ...COATS.rosettes.dots]) {
+    for (const [ex, ey, r] of [[44, 54, 12], [76, 54, 12], [60, 65, 11]]) assert.ok(Math.hypot(x - ex, y - ey) > r, `${x},${y}`);
+  }
+});
+
+test("senza le opzioni nuove il disegno non cambia (compatibile con le mascotte già fatte)", () => {
+  const old = buildMascot({ colors: COL, ears: "round", tail: "long", muzzle: true }, { uid: "o" });
+  assert.ok(!/-tl\)|M56\.2 59\.6|M24 54l-7 3/.test(old));
 });

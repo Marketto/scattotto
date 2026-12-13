@@ -1,6 +1,6 @@
 # Scattotto
 
-Pianifica la giornata: calendari, attività, pause e imprevisti. Con **Scatto**, la mascotte (ghepardo).
+Pianifica la giornata: calendari, attività, pause e imprevisti. Con **Rosetta**, la mascotte (giaguaro).
 
 👉 **https://marketto.github.io/scattotto/**
 
