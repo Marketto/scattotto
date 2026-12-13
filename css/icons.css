@@ -29,3 +29,4 @@
 .ic-clock::before { content: "\e01a"; }
 .ic-heart::before { content: "\e01b"; }
 .ic-later::before { content: "\e01c"; }
+.ic-repeat::before { content: "\e01d"; }

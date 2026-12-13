@@ -29,7 +29,8 @@
    "dopo": {
     "html": "<div class=\"zph\"><header class=\"ztop\"><b>Ricorrenze</b><span class=\"zver\">0.1.0</span></header><div class=\"zwrap\"><div class=\"zrow\"><b style=\"font-size:18px\">Lavoro</b><span class=\"zmu zsp\">lun–ven · 9–17</span></div>\n<div class=\"zocc \"><span class=\"zd\">Lun 14<small>dicembre</small></span><b>9:00 – 17:00</b><span></span></div>\n<div class=\"zocc zx\"><span class=\"zd\">Mar 15<small>dicembre</small></span><b>9:00 – 17:00</b><span class=\"ztag\">annullata</span></div>\n<div class=\"zocc zx\"><span class=\"zd\">Mer 16<small>dicembre</small></span><b>9:00 – 17:00</b><span class=\"ztag\">annullata</span></div>\n<div class=\"zocc \"><span class=\"zd\">Gio 17<small>dicembre</small></span><b>9:00 – 17:00</b><span></span></div>\n<div class=\"zocc zmv\"><span class=\"zd\">Ven 18<small>dicembre</small></span><b>10:00 – 18:00</b><span class=\"ztag\">spostata</span></div>\n<span class=\"zmu\">Tocca un giorno per annullarlo, spostarlo o ripristinarlo.</span><div class=\"zrow\" style=\"gap:8px\"><span class=\"zbtn\" style=\"flex:1\">Annulla giorni</span><span class=\"zbtn\" style=\"flex:1\">Sposta un giorno</span></div><span class=\"zbtn zpri zfull\">+ Nuova ricorrenza</span></div><nav class=\"ztabs\" style=\"grid-template-columns:repeat(3,1fr)\"><a>Oggi</a><a>Attività</a><a class=\"zon\">Ricorrenze</a></nav></div>",
     "altezza": 720
-   }
+   },
+   "esito": "si"
   },
   {
    "dispositivo": "phone",
@@ -52,7 +53,8 @@
    "dopo": {
     "html": "<div class=\"zph\"><header class=\"ztop\"><b>Ricorrenze</b><span class=\"zver\">0.1.0</span></header><div class=\"zwrap\"><div class=\"zrow\"><b style=\"font-size:18px\">Lavoro</b><span class=\"zmu zsp\">lun–ven · 9–17</span></div><b style=\"font-size:15px\">Dicembre 2026</b><div class=\"zmonth\"><div class=\"zh2\">L</div><div class=\"zh2\">M</div><div class=\"zh2\">M</div><div class=\"zh2\">G</div><div class=\"zh2\">V</div><div class=\"zh2\">S</div><div class=\"zh2\">D</div><div style=\"opacity:0;border:0\"></div><div class=\"zon\">1<i>9–17</i></div><div class=\"zon\">2<i>9–17</i></div><div class=\"zon\">3<i>9–17</i></div><div class=\"zon\">4<i>9–17</i></div><div class=\"\">5</div><div class=\"\">6</div><div class=\"zon\">7<i>9–17</i></div><div class=\"zon\">8<i>9–17</i></div><div class=\"zon\">9<i>9–17</i></div><div class=\"zon\">10<i>9–17</i></div><div class=\"zon\">11<i>9–17</i></div><div class=\"\">12</div><div class=\"\">13</div><div class=\"zon\">14<i>9–17</i></div><div class=\"zx\">15</div><div class=\"zx\">16</div><div class=\"zon\">17<i>9–17</i></div><div class=\"zmv\">18<i>10–18</i></div><div class=\"\">19</div><div class=\"\">20</div><div class=\"zon\">21<i>9–17</i></div><div class=\"zon\">22<i>9–17</i></div><div class=\"zon\">23<i>9–17</i></div><div class=\"zon\">24<i>9–17</i></div><div class=\"zon\">25<i>9–17</i></div><div class=\"\">26</div><div class=\"\">27</div><div class=\"zon\">28<i>9–17</i></div></div>\n<div class=\"zlegend\"><span>▮ c'è</span><span style=\"color:#8a3a2c\"><s>15</s> annullata</span><span style=\"color:#1f5a40\">18 spostata</span></div><div class=\"zrow\" style=\"gap:8px\"><span class=\"zbtn\" style=\"flex:1\">Annulla giorni</span><span class=\"zbtn\" style=\"flex:1\">Sposta un giorno</span></div><span class=\"zbtn zpri zfull\">+ Nuova ricorrenza</span></div><nav class=\"ztabs\" style=\"grid-template-columns:repeat(3,1fr)\"><a>Oggi</a><a>Attività</a><a class=\"zon\">Ricorrenze</a></nav></div>",
     "altezza": 720
-   }
+   },
+   "esito": "scarta"
   },
   {
    "dispositivo": "phone",
@@ -75,7 +77,8 @@
    "dopo": {
     "html": "<div class=\"zph\"><header class=\"ztop\"><b>Ricorrenze</b><span class=\"zver\">0.1.0</span></header><div class=\"zwrap\"><div class=\"zrow\"><b style=\"font-size:18px\">Lavoro</b><span class=\"zmu zsp\">9–17 · prossime 2 settimane</span></div>\n<div class=\"zwd\"><b>Lunedì</b><div class=\"zch\"><span>14</span><span>21</span></div></div>\n<div class=\"zwd\"><b>Martedì</b><div class=\"zch\"><span class=\"zx\">15</span><span>22</span></div></div>\n<div class=\"zwd\"><b>Mercoledì</b><div class=\"zch\"><span class=\"zx\">16</span><span>23</span></div></div>\n<div class=\"zwd\"><b>Giovedì</b><div class=\"zch\"><span>17</span><span>24</span></div></div>\n<div class=\"zwd\"><b>Venerdì</b><div class=\"zch\"><span class=\"zmv\">18 · 10–18</span><span>25</span></div></div>\n<div class=\"zrow\" style=\"gap:8px\"><span class=\"zbtn\" style=\"flex:1\">Annulla giorni</span><span class=\"zbtn\" style=\"flex:1\">Sposta un giorno</span></div><span class=\"zbtn zpri zfull\">+ Nuova ricorrenza</span></div><nav class=\"ztabs\" style=\"grid-template-columns:repeat(3,1fr)\"><a>Oggi</a><a>Attività</a><a class=\"zon\">Ricorrenze</a></nav></div>",
     "altezza": 720
-   }
+   },
+   "esito": "scarta"
   }
  ]
 }

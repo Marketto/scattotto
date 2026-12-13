@@ -38,3 +38,18 @@ test("oracolo: giorno della settimana su 3 anni", () => {
     assert.equal(weekday(d), ((i % 7) + 7) % 7, d);
   }
 });
+
+import { nextOccurrences, makeRule } from "../js/logic/recurrence.js";
+test("prossime occorrenze con stato", () => {
+  const r = moveOccurrence(cancelRange(lavoro, "2026-12-15", "2026-12-16"), "2026-12-18", { start: 600 });
+  assert.deepEqual(nextOccurrences(r, "2026-12-14", 5).map(o => [o.date, o.status, o.start]), [
+    ["2026-12-14", "ok", 540], ["2026-12-15", "cancel", 540], ["2026-12-16", "cancel", 540], ["2026-12-17", "ok", 540], ["2026-12-18", "moved", 600]]);
+  assert.deepEqual(nextOccurrences({ ...lavoro, until: "2026-12-15" }, "2026-12-14", 5).length, 2);
+});
+test("nuova regola: valida o null", () => {
+  assert.deepEqual(makeRule({ id: "r", title: " Scuola ", freq: "weekly", days: [5, 1, 1], start: 480, minutes: 20, from: "2026-12-14" }),
+    { id: "r", title: "Scuola", freq: "weekly", days: [1, 5], start: 480, minutes: 20, from: "2026-12-14", exceptions: {} });
+  assert.equal(makeRule({ id: "r", title: "x", freq: "weekly", days: [], start: 480, minutes: 20, from: "2026-12-14" }), null);
+  assert.equal(makeRule({ id: "r", title: "", freq: "daily", start: 480, minutes: 20, from: "2026-12-14" }), null);
+  assert.equal(makeRule({ id: "r", title: "x", freq: "daily", start: 480, minutes: 2, from: "2026-12-14" }), null);
+});

@@ -18,6 +18,7 @@ import { setMusic, wanted, playing } from "./music.js";
 import { load, save } from "./store.js";
 import * as today from "./giornata.js";
 import * as tasks from "./attivita.js";
+import * as rec from "./ricorrenze.js";
 import { makeBackup, readBackup } from "./logic/backup.js";
 
 const $ = s => document.querySelector(s);
@@ -31,11 +32,12 @@ const ctx = { get: () => state, set: s => { state = s; save(state); }, say: (ev,
 function render() {
   today.render();
   tasks.render();
+  rec.render();
   $("#ver").textContent = t("ui.version", { v: APP_VERSION });
   ads(); // pubblicità solo con contenuto (vedi ADS_MIN)
 }
 
-// Schede (al massimo 5, R12): per ora Oggi e Attività
+// Schede (al massimo 5, R12): Oggi, Attività, Ricorrenze
 function setupTabs() {
   const tabs = [...document.querySelectorAll("#tabs button")];
   for (const b of tabs) b.onclick = () => {
@@ -125,6 +127,7 @@ async function start() {
   setupTabs();
   today.setupToday(ctx);
   tasks.setupTasks(ctx);
+  rec.setupRec(ctx);
   render();
 
   const ok = await gate({ mascotSvg: CONFIG.mascot ? mascotSVG({ size: 72 }) : "", askStats: usage.available() && usage.consent() === null });

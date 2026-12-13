@@ -58,3 +58,16 @@ test("finestra chiesta: rimanda ciò che si sovrappone, al primo spazio libero",
 });
 
 test("data locale", () => assert.equal(localDate(new Date(2026, 11, 3, 23, 59)), "2026-12-03"));
+
+import { dayView } from "../js/logic/day.js";
+test("ricorrenze: occupano il tempo, entrano nella giornata e nella finestra si possono annullare", () => {
+  const occ = [{ ruleId: "w", title: "Lavoro", start: 540, end: 1020 }];
+  const tasks = [{ id: "a", priority: "alta", minutes: 50 }];
+  const d = proposeDay({ tasks, prefs, from: 480, recurring: occ });
+  assert.equal(d.blocks.find(b => b.type === "task").start, 480); // prima del lavoro c'è posto
+  assert.equal(proposeDay({ tasks, prefs, from: 500, recurring: occ }).blocks.find(b => b.type === "task").start, 1020); // poi solo dopo
+  assert.ok(d.blocks.some(b => b.type === "recurring" && b.id === "w"));
+  assert.deepEqual(dayView({ blocks: d.blocks }, prefs, occ).filter(b => b.type === "recurring").length, 1);
+  const r = windowProposal({ plan: d.blocks, tasks, prefs, now: 480, recurring: occ, req: { id: "x", from: "lunibu", reason: "x", start: 600, minutes: 60 } });
+  assert.deepEqual(r.moves, [{ id: "w", kind: "recurring", from: 540, to: null }]);
+});

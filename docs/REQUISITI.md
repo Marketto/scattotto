@@ -17,6 +17,8 @@ Scopo: rendere le giornate più produttive senza rinunciare a sonno, pasti e pau
 ## RIC — Attività ricorrenti
 - R-RIC-01 Ricorrenze giornaliere, settimanali (giorni scelti) e mensili, con orario e durata (es. lavoro, accompagnare i figli a scuola).
 - R-RIC-02 Si possono annullare una o più occorrenze (un giorno, un intervallo: malattia, ferie) o spostarne l'orario (visita medica), senza toccare la regola.
+- R-RIC-04 Ogni ricorrenza mostra l'elenco dei prossimi giorni, una riga grande per giorno (≥ 56 px) con orario ed etichetta «annullata» o «spostata»; un tocco apre annulla / sposta / ripristina (proposte 2026-12-13-ricorrenze-v2, P1).
+- R-RIC-05 Le ricorrenze occupano il tempo nella giornata; in una finestra chiesta da un'altra app si può annullare la ricorrenza per quel giorno (casella non spuntata di base).
 - R-RIC-03 Le ricorrenze possono venire da un calendario collegato: in quel caso le eccezioni si scrivono anche lì, dopo conferma.
 
 ## PIA — Pianificatore
@@ -56,7 +58,7 @@ Scopo: rendere le giornate più produttive senza rinunciare a sonno, pasti e pau
 - R-APP-03 Guscio nativo (Capacitor) solo in un secondo momento, per calendari del telefono e notifiche puntuali (decisione 0001).
 
 ## UI
-- R-UI-01 Massimo 5 schede in basso: per ora Oggi e Attività; Ricorrenze e Calendari quando saranno pronte. Impostazioni dall'ingranaggio in alto (R12).
+- R-UI-01 Massimo 5 schede in basso: Oggi, Attività, Ricorrenze; Calendari quando sarà pronta. Impostazioni dall'ingranaggio in alto (R12).
 - R-UI-04 Palette «terracotta e menta» (proposte 2026-12-13-schermate, P4 B).
 - R-UI-02 Temi chiaro, scuro, alto contrasto, daltonici; bersagli ≥ 44 px; «riduci movimento» (R09, R10).
 - R-UI-03 La mascotte Rosetta (giaguaro) commenta progressi, pause e imprevisti con frasi brevi e mai giudicanti (R01, R02).

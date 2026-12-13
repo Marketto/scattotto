@@ -172,6 +172,11 @@ for (const run of RUNS) {
   await addTask(page, "Seconda attività");
   if (w === 390 && run.theme === "light" && !run.lang && !run.colorScheme) for (const p of await r21(page)) add(`R21 ${p}`, `R21 aggiornamenti in pagina@${w}: ${p}`);
   await audit(page, `attività ${theme}@${w}`);
+  await page.click('#tabs button[data-view="vRec"]');
+  await page.click("#newRule"); await page.fill("#rTitle", "Lavoro"); await page.waitForTimeout(100);
+  await audit(page, `nuova ricorrenza ${theme}@${w}`);
+  await page.click("#rSave"); await page.waitForTimeout(150);
+  await audit(page, `ricorrenze ${theme}@${w}`);
   await page.click('#tabs button[data-view="vToday"]');
   await page.click("#organize"); await page.waitForTimeout(250);
   await page.focus("#propList .slide"); await page.keyboard.press("Delete"); await page.waitForTimeout(250);

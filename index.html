@@ -59,6 +59,16 @@
     <button class="btn wide" type="button" id="organize"><i class="ic ic-spark" aria-hidden="true"></i><span data-i18n="today.organize"></span></button>
   </section>
 
+  <!-- Ricorrenze: elenco dei prossimi giorni (proposte 2026-12-13-ricorrenze-v2, P1) -->
+  <section class="view" id="vRec" aria-labelledby="recT" hidden>
+    <div class="view-head"><h2 id="recT" data-i18n="rec.title"></h2></div>
+    <div class="rules" id="rules"></div>
+    <p class="muted" id="rulesEmpty" data-i18n="rec.empty"></p>
+    <p class="muted small" id="rulesHelp" data-i18n="rec.help"></p>
+    <div class="btns two"><button class="btn ghost" type="button" id="cancelDays"><i class="ic ic-close" aria-hidden="true"></i><span data-i18n="rec.cancelDays"></span></button></div>
+    <button class="btn wide" type="button" id="newRule"><i class="ic ic-plus" aria-hidden="true"></i><span data-i18n="rec.new"></span></button>
+  </section>
+
   <!-- Attività senza data -->
   <section class="view" id="vTasks" aria-labelledby="tasksT" hidden>
     <div class="view-head"><h2 id="tasksT" data-i18n="tasks.title"></h2></div>
@@ -71,6 +81,7 @@
 <nav class="tabs" id="tabs" data-i18n-aria="tabs.label">
   <button type="button" data-view="vToday" aria-current="page"><i class="ic ic-today" aria-hidden="true"></i><span data-i18n="tabs.today"></span></button>
   <button type="button" data-view="vTasks"><i class="ic ic-tasks" aria-hidden="true"></i><span data-i18n="tabs.tasks"></span></button>
+  <button type="button" data-view="vRec"><i class="ic ic-repeat" aria-hidden="true"></i><span data-i18n="tabs.rec"></span></button>
 </nav>
 
 <footer class="foot">
@@ -144,6 +155,60 @@
     <div class="hint" id="tHint" hidden><div class="mini-m" id="tHintM"></div><p><span id="tHintText"></span> <button type="button" class="btn soft small" id="tHintUse"></button></p></div>
     <label class="field"><span data-i18n="task.deadline"></span><input id="tDeadline" name="deadline" type="date"></label>
     <div class="btns"><button class="btn" value="ok" id="tSave"><i class="ic ic-check" aria-hidden="true"></i><span data-i18n="ui.save"></span></button></div>
+  </form>
+</dialog>
+
+<!-- Nuova ricorrenza -->
+<dialog id="ruleDlg" aria-labelledby="ruleDlgT">
+  <form method="dialog" class="sheet" id="ruleForm">
+    <div class="sheet-head"><h2 id="ruleDlgT" data-i18n="rec.new"></h2>
+      <button class="icon-btn" value="cancel" formnovalidate data-i18n-aria="ui.close"><i class="ic ic-close" aria-hidden="true"></i></button></div>
+    <label class="field"><span data-i18n="rec.what"></span><input id="rTitle" name="title" autocomplete="off" maxlength="80" required></label>
+    <fieldset class="field"><legend data-i18n="rec.freq"></legend>
+      <div class="seg three">
+        <label><input type="radio" name="freq" value="daily"><span data-i18n="rec.daily"></span></label>
+        <label><input type="radio" name="freq" value="weekly" checked><span data-i18n="rec.weekly"></span></label>
+        <label><input type="radio" name="freq" value="monthly"><span data-i18n="rec.monthly"></span></label>
+      </div></fieldset>
+    <fieldset class="field" id="rDays"><legend data-i18n="rec.days"></legend><div class="days" id="rDaysBox"></div></fieldset>
+    <div class="two-col">
+      <label class="field"><span data-i18n="rec.start"></span><input id="rStart" type="time" value="09:00" required></label>
+      <label class="field"><span data-i18n="rec.end"></span><input id="rEnd" type="time" value="17:00" required></label>
+    </div>
+    <label class="field"><span data-i18n="rec.from"></span><input id="rFrom" type="date" required></label>
+    <div class="btns"><button class="btn" value="ok" id="rSave"><i class="ic ic-check" aria-hidden="true"></i><span data-i18n="ui.save"></span></button></div>
+  </form>
+</dialog>
+
+<!-- Un giorno di una ricorrenza: annulla, sposta, ripristina -->
+<dialog id="occDlg" aria-labelledby="occT">
+  <form method="dialog" class="sheet" id="occForm">
+    <div class="sheet-head"><h2 id="occT"></h2>
+      <button class="icon-btn" value="cancel" formnovalidate data-i18n-aria="ui.close"><i class="ic ic-close" aria-hidden="true"></i></button></div>
+    <p class="muted" id="occState"></p>
+    <div class="two-col">
+      <label class="field"><span data-i18n="rec.start"></span><input id="oStart" type="time"></label>
+      <label class="field"><span data-i18n="rec.end"></span><input id="oEnd" type="time"></label>
+    </div>
+    <div class="btns">
+      <button class="btn ghost" value="restore" id="oRestore"><i class="ic ic-refresh" aria-hidden="true"></i><span data-i18n="rec.restore"></span></button>
+      <button class="btn ghost" value="cancelDay" id="oCancel"><i class="ic ic-close" aria-hidden="true"></i><span data-i18n="rec.cancelDay"></span></button>
+      <button class="btn" value="move" id="oMove"><i class="ic ic-clock" aria-hidden="true"></i><span data-i18n="rec.move"></span></button>
+    </div>
+  </form>
+</dialog>
+
+<!-- Annulla più giorni (malattia, ferie) -->
+<dialog id="rangeDlg" aria-labelledby="rangeT">
+  <form method="dialog" class="sheet" id="rangeForm">
+    <div class="sheet-head"><h2 id="rangeT" data-i18n="rec.cancelDays"></h2>
+      <button class="icon-btn" value="cancel" formnovalidate data-i18n-aria="ui.close"><i class="ic ic-close" aria-hidden="true"></i></button></div>
+    <label class="field"><span data-i18n="rec.which"></span><select id="gRule"></select></label>
+    <div class="two-col">
+      <label class="field"><span data-i18n="rec.fromDay"></span><input id="gFrom" type="date" required></label>
+      <label class="field"><span data-i18n="rec.toDay"></span><input id="gTo" type="date" required></label>
+    </div>
+    <div class="btns"><button class="btn" value="ok"><i class="ic ic-check" aria-hidden="true"></i><span data-i18n="rec.cancelDaysOk"></span></button></div>
   </form>
 </dialog>
 

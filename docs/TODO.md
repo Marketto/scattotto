@@ -5,7 +5,7 @@
 - [x] Mascotte Rosetta (giaguaro, stile cel) scelta nelle proposte del 13/12; icone rigenerate (R01, R04).
 - [x] Requisiti in `docs/REQUISITI.md`; logica pura del motore con oracolo (`js/logic/`).
 - [x] Oggi (due viste), Attività con aiuto alla stima, proposta del mattino con swipe, finestra da Lunibù, palette (proposte 2026-12-13-schermate).
-- [ ] Ricorrenze: nuova proposta (v2) con giorni più grandi, poi la schermata.
+- [x] Ricorrenze: elenco dei prossimi giorni (proposte v2, P1), annulla più giorni, sposta, ripristina.
 - [ ] Traduzioni delle schermate nuove in 40 lingue (skill `traduzioni`): bloccano il deploy.
 - [ ] Calendari: Google (ID client da variabile del repo), Microsoft 365, file .ics; iCloud e link .ics col ponte (skill `calendari`).
 - [ ] Finestre: link `#finestra=` e casella sul cloud; provare se con `drive.file` la casella scritta da Lunibù è leggibile (decisione 0002).

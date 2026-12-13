@@ -7,7 +7,7 @@ const CORE = ["./", "index.html", "manifest.webmanifest", "css/style.css", "css/
   "js/mascot.js", "js/mascot-kit.js", "js/mascot-fx.js", "js/mascot-live.js", "js/ads.js", "js/lista.js", "js/tastiera.js", "js/finestra.js", "js/tour.js", "js/legal.js", "js/usage.js", "js/music.js", "js/work.js", "js/background.js",
   "js/store.js", "js/version.js", "js/logic/backup.js",
   "js/logic/planner.js", "js/logic/recurrence.js", "js/logic/estimate.js", "js/logic/sleep.js", "js/logic/windows.js", "js/logic/day.js", "js/logic/tasks.js",
-  "js/giornata.js", "js/attivita.js", "js/swipe.js",
+  "js/giornata.js", "js/attivita.js", "js/ricorrenze.js", "js/swipe.js",
   "locales/it.json", "locales/en.json", "locales/legal/it.json", "locales/legal/en.json", "icons/icon.svg", "icons/favicon.svg", "icons/icon-192.png", "icons/badge-96.png"];
 // Se un file manca l'installazione fallisce e il browser riprova: meglio che un'app «offline» senza cache.
 self.addEventListener("install", e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE))));

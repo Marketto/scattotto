@@ -48,3 +48,25 @@ export function restoreOccurrence(rule, date) {
   const { [date]: _, ...exceptions } = rule.exceptions || {};
   return { ...rule, exceptions };
 }
+
+/** Prossime `n` occorrenze da `from` compreso (fino a un anno), con lo stato: ok | cancel | moved. */
+export function nextOccurrences(rule, from, n = 7) {
+  const out = [];
+  for (let d = from, i = 0; out.length < n && i < 366; d = addDays(d, 1), i++) {
+    if (!matches(rule, d)) continue;
+    const ex = rule.exceptions?.[d];
+    const start = ex?.start ?? rule.start, minutes = ex?.minutes ?? rule.minutes;
+    out.push({ date: d, start, end: start + minutes, status: ex?.cancel ? "cancel" : ex ? "moved" : "ok" });
+  }
+  return out;
+}
+
+/** Nuova regola valida o null. days solo per weekly (0 = domenica). */
+export function makeRule({ id, title, freq, days, start, minutes, from }) {
+  const text = String(title ?? "").trim().slice(0, 80);
+  if (!text || !["daily", "weekly", "monthly"].includes(freq)) return null;
+  if (!(start >= 0 && start < 1440) || !(minutes >= 5 && minutes <= 1440) || !/^\d{4}-\d\d-\d\d$/.test(from || "")) return null;
+  const ds = freq === "weekly" ? [...new Set((days || []).map(Number).filter(x => x >= 0 && x <= 6))].sort() : undefined;
+  if (freq === "weekly" && !ds.length) return null;
+  return { id, title: text, freq, ...(ds ? { days: ds } : {}), start, minutes, from, exceptions: {} };
+}

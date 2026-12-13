@@ -21,10 +21,10 @@ poi `grep -n` sul file giusto e leggi solo le righe utili. Non leggere `vendor/`
 | `js/legal.js` | R14: privacy e condizioni d'uso da accettare al primo avvio e a ogni nuova versione del testo (POLICY_VERSION). | `POLICY_VERSION`, `accepted`, `gate`, `showLegal` |
 | `js/lista.js` | R21 Aggiornamenti in pagina: una lista si aggiorna elemento per elemento (per chiave), senza ricostruire | `aggiornaLista`, `focusDopo` |
 | `js/logic/backup.js` | R18: esporta e importa i dati da file (copia di sicurezza, passaggio a un altro dispositivo). Logica pura. | `makeBackup`, `readBackup` |
-| `js/logic/day.js` | La giornata (logica pura): blocchi fissi (pasti, sonno), bozza delle attività, adesso/dopo, finestre chieste da altre app. | `localDate`, `minuteOf`, `fixedBlocks`, `proposeDay`, `nowAndNext`, `windowProposal` |
+| `js/logic/day.js` | La giornata (logica pura): blocchi fissi (pasti, sonno), bozza delle attività, adesso/dopo, finestre chieste da altre app. | `localDate`, `minuteOf`, `fixedBlocks`, `proposeDay`, `recurringBlocks`, `dayView`, `nowAndNext`, `windowProposal` |
 | `js/logic/estimate.js` | Stime dei tempi (logica pura): storico personale, valori tipici, spesa da Mochi Spesa. | `TYPICAL`, `median`, `suggestEstimate`, `countMochiList`, `shoppingMinutes` |
 | `js/logic/planner.js` | Logica pura del pianificatore (niente DOM). Tempi in minuti dalla mezzanotte del giorno pianificato. | `PRIORITY`, `DEFAULT_PREFS`, `breakAfter`, `orderTasks`, `freeIntervals`, `planDay`, `toMinutes`, `toHHMM` |
-| `js/logic/recurrence.js` | Ricorrenze con eccezioni (logica pura). Date "AAAA-MM-GG", orari in minuti dalla mezzanotte. | `addDays`, `weekday`, `matches`, `occurrencesOn`, `cancelRange`, `moveOccurrence`, `restoreOccurrence` |
+| `js/logic/recurrence.js` | Ricorrenze con eccezioni (logica pura). Date "AAAA-MM-GG", orari in minuti dalla mezzanotte. | `addDays`, `weekday`, `matches`, `occurrencesOn`, `cancelRange`, `moveOccurrence`, `restoreOccurrence`, `nextOccurrences`, `makeRule` |
 | `js/logic/sleep.js` | Sonno (logica pura). Orari in minuti dalla mezzanotte; la sveglia può essere il giorno dopo. | `TARGET`, `WEEK_MIN`, `sleepMinutes`, `sleepWarnings` |
 | `js/logic/tasks.js` | Attività senza data (logica pura): aggiungere, togliere, completare con il tempo reale (storico per le stime). | `PRIORITIES`, `CATEGORIES`, `addTask`, `removeTask`, `completeTask` |
 | `js/logic/windows.js` | Richieste di finestra da altre app (formato in docs/finestre.md) e proposta di riorganizzazione. Logica pura. | `parseWindowRequest`, `requestFromHash`, `planWindow` |
@@ -33,6 +33,7 @@ poi `grep -n` sul file giusto e leggi solo le righe utili. Non leggere `vendor/`
 | `js/mascot-live.js` | R01–R02: mascotte viva e interattiva. Il disegno si crea una volta: umori e gesti cambiano | `REACT`, `mountMascot` |
 | `js/mascot.js` | R01: Rosetta (giaguaro, stile cel), scelta nella pagina di proposte del 13/12/2026 (docs/proposte/2026-12-13-mascotte-v2). UNICA fonte della mascotte: la usano la pagina (js/mascot-live.js), tools/icons.mjs, | `COLORS`, `SPEC`, `mascotSVG` |
 | `js/music.js` | R16: musica di sottofondo a tema (facoltativa, CONFIG.music). Spenta finché l'utente non la accende; | `wanted`, `playing`, `GAIN`, `note`, `STEP`, `FILE_VOLUME`, `setMusic` |
+| `js/ricorrenze.js` | Ricorrenze (P1 v2): per ogni regola l'elenco dei prossimi giorni, righe grandi; un tocco per annullare, spostare o ripristinare. | `render`, `setupRec` |
 | `js/share.js` | R07: pulsante Condividi con icona standard. Condivisione di sistema, altrimenti copia il link. | `share` |
 | `js/store.js` | Dati solo sul dispositivo (localStorage). Forma: vedi EMPTY; i campi mancanti si completano al caricamento. | `EMPTY`, `normalize`, `load`, `save` |
 | `js/swipe.js` | Riga che scorre di lato e scopre il cestino (proposta del mattino, P7). Il cestino si conferma con un tocco. | `swipeRow` |

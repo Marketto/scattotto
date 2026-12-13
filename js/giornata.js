@@ -7,7 +7,8 @@ import { swipeRow } from "./swipe.js";
 import { toast } from "./ui.js";
 import { conferma, avvisa } from "./finestra.js";
 import { toHHMM, DEFAULT_PREFS } from "./logic/planner.js";
-import { proposeDay, nowAndNext, windowProposal, fixedBlocks, localDate, minuteOf } from "./logic/day.js";
+import { proposeDay, nowAndNext, windowProposal, dayView, localDate, minuteOf } from "./logic/day.js";
+import { occurrencesOn, cancelRange } from "./logic/recurrence.js";
 import { completeTask } from "./logic/tasks.js";
 import { sleepWarnings, sleepMinutes } from "./logic/sleep.js";
 import { parseWindowRequest, requestFromHash } from "./logic/windows.js";
@@ -17,22 +18,24 @@ export const APPS = { lunibu: "Lunibù" }; // mittenti noti di richieste di fine
 const appName = id => APPS[id] || id;
 const hm = m => toHHMM(Math.min(m, 1439));
 const dur = m => m >= 60 ? t("dur.h", { h: Math.floor(m / 60), m: String(m % 60).padStart(2, "0") }) : t("dur.m", { m });
-const ICON = { task: "tasks", break: "pause", meal: "meal", sleep: "moon", window: "heart", event: "today" };
+const ICON = { task: "tasks", break: "pause", meal: "meal", sleep: "moon", window: "heart", event: "today", recurring: "repeat" };
 
 let ctx; // { get(), set(state), say(ev, mood) }
 const prefs = () => ({ ...DEFAULT_PREFS, ...ctx.get().prefs });
 const task = id => ctx.get().tasks.find(x => x.id === id);
 
-/** Blocchi di oggi: la bozza accettata, altrimenti solo pasti e sonno. */
+const occToday = (now = new Date()) => occurrencesOn(ctx.get().rules || [], localDate(now));
+/** Blocchi di oggi: attività, pause e finestre della bozza accettata + pasti, sonno e ricorrenze sempre aggiornati. */
 export function todayBlocks(now = new Date()) {
   const p = ctx.get().plan;
-  return p?.date === localDate(now) ? p.blocks : fixedBlocks(prefs());
+  return dayView(p?.date === localDate(now) ? p : null, prefs(), occToday(now));
 }
 
 function label(b) {
   if (b.type === "task") return task(b.id)?.title || t("blk.task");
   if (b.type === "break") return t("blk.break", { n: b.end - b.start });
   if (b.type === "window") return b.reason;
+  if (b.type === "recurring") return b.title;
   return t(`blk.${b.type}`);
 }
 function detail(b) {
@@ -124,7 +127,7 @@ export function openProposal({ morning = false } = {}) {
   $("#propText").textContent = [t(morning ? "prop.morning" : "prop.text"), sleepLine].filter(Boolean).join(" ");
 
   const draw = () => {
-    draft = proposeDay({ tasks: ctx.get().tasks, prefs: p, from: minuteOf(now), windows, exclude });
+    draft = proposeDay({ tasks: ctx.get().tasks, prefs: p, from: minuteOf(now), windows, exclude, recurring: occToday(now) });
     const rows = draft.blocks.filter(b => b.type === "task");
     const { tolti } = aggiornaLista(list, rows, {
       chiave: b => b.id,
@@ -194,8 +197,9 @@ export async function windowFromLink() {
 function showWindow(req, now) {
   const s = ctx.get(), today = localDate(new Date());
   const keep = s.plan?.date === today ? s.plan : null;
-  const plan = keep ? keep.blocks : proposeDay({ tasks: s.tasks, prefs: prefs(), from: now }).blocks;
-  const prop = windowProposal({ plan, tasks: s.tasks, prefs: prefs(), req, now, windows: keep?.windows || [], exclude: keep?.exclude || [] });
+  const occ = occToday();
+  const plan = keep ? dayView(keep, prefs(), occ) : proposeDay({ tasks: s.tasks, prefs: prefs(), from: now, recurring: occ }).blocks;
+  const prop = windowProposal({ plan, tasks: s.tasks, prefs: prefs(), req, now, windows: keep?.windows || [], exclude: keep?.exclude || [], recurring: occ });
   const dlg = $("#winDlg"), app = appName(req.from), end = prop.window.end;
   $("#winT").textContent = t("win.title", { app });
   $("#winM").innerHTML = mascotSVG({ mood: "oops", size: 56, mini: true, uid: "winM" });
@@ -206,8 +210,12 @@ function showWindow(req, now) {
   ul.replaceChildren(...prop.moves.map(mv => {
     const li = document.createElement("li");
     li.innerHTML = `<label class="check"><input type="checkbox" checked><span></span></label>`;
-    li.querySelector("input").value = mv.id;
-    li.querySelector("span").textContent = mv.to == null ? t("win.moveTomorrow", { what: label({ type: "task", id: mv.id }) })
+    const inp = li.querySelector("input");
+    inp.value = mv.id; inp.dataset.kind = mv.kind;
+    if (mv.kind === "recurring") { // una ricorrenza non si sposta da sola: decide l'utente se annullarla per oggi
+      inp.checked = false;
+      li.querySelector("span").textContent = t("win.cancelRec", { what: plan.find(b => b.type === "recurring" && b.id === mv.id)?.title || "" });
+    } else li.querySelector("span").textContent = mv.to == null ? t("win.moveTomorrow", { what: label({ type: "task", id: mv.id }) })
       : t("win.moveTo", { what: label({ type: "task", id: mv.id }), at: hm(mv.to) });
     return li;
   }));
@@ -216,11 +224,13 @@ function showWindow(req, now) {
   dlg.onclose = () => {
     if (dlg.returnValue !== "ok") return;
     // Le attività non spuntate restano dove erano (decide l'utente), le altre vanno dove proposto
-    const stay = [...ul.querySelectorAll("input:not(:checked)")].map(i => i.value);
+    const stay = [...ul.querySelectorAll('input[data-kind="task"]:not(:checked)')].map(i => i.value);
+    const drop = [...ul.querySelectorAll('input[data-kind="recurring"]:checked')].map(i => i.value);
     const blocks = prop.blocks.filter(b => !(b.type === "task" && stay.includes(b.id)))
       .concat(plan.filter(b => b.type === "task" && stay.includes(b.id))).sort((a, b) => a.start - b.start);
     const cur = ctx.get();
-    ctx.set({ ...cur, handled: [...(cur.handled || []), `${req.from}:${req.id}`].slice(-100),
+    const rules = (cur.rules || []).map(r => drop.includes(r.id) ? cancelRange(r, today) : r);
+    ctx.set({ ...cur, rules, handled: [...(cur.handled || []), `${req.from}:${req.id}`].slice(-100),
       plan: { date: today, blocks, exclude: keep?.exclude || [], windows: [...(keep?.windows || []), prop.window] } });
     ctx.say("start", "wow"); render();
   };
