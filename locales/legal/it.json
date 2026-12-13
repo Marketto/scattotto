@@ -27,7 +27,7 @@
     ],
     [
       "p",
-      "a) Dati che inserisci nell'app: [da adattare: elenca i tipi di dati che l'app tratta]. b) Impostazioni (lingua, tema, scelte sui consensi). c) Dati tecnici della richiesta (indirizzo IP, browser, data e ora), che il servizio che ospita l'app riceve come per ogni sito."
+      "a) Dati che inserisci nell'app: attività (titolo, priorità, durata stimata, tipo, scadenza), attività ricorrenti con i giorni annullati o spostati, orari di sonno e pasti, il tempo reale delle attività che segni come fatte (serve solo a migliorare le stime) e le richieste di tempo che ricevi da altre app che hai collegato tu, come Lunibù: di queste l'app riceve e conserva solo inizio, durata, motivo e app mittente, mai dati sulla salute. Ti consigliamo di non scrivere dati sanitari o di altre persone nei titoli delle attività. b) Impostazioni (lingua, tema, scelte sui consensi). c) Dati tecnici della richiesta (indirizzo IP, browser, data e ora), che il servizio che ospita l'app riceve come per ogni sito."
     ],
     [
       "h",
@@ -54,7 +54,7 @@
     ],
     [
       "p",
-      "Nessun dato viene venduto né comunicato allo sviluppatore. I dati tecnici possono arrivare solo a questi fornitori, titolari autonomi secondo le loro informative: GitHub (Microsoft), che ospita l'app su GitHub Pages e registra l'indirizzo IP dei visitatori per sicurezza; GoatCounter, solo se acconsenti alle statistiche, che secondo la sua informativa non usa cookie, non conserva indirizzi IP, ha i server nell'Unione europea e non condivide dati con terzi. [Aggiungi ogni altro servizio usato dall'app, ad esempio il cloud scelto per il salvataggio.]"
+      "Nessun dato viene venduto né comunicato allo sviluppatore. I dati tecnici possono arrivare solo a questi fornitori, titolari autonomi secondo le loro informative: GitHub (Microsoft), che ospita l'app su GitHub Pages e registra l'indirizzo IP dei visitatori per sicurezza; GoatCounter, solo se acconsenti alle statistiche, che secondo la sua informativa non usa cookie, non conserva indirizzi IP, ha i server nell'Unione europea e non condivide dati con terzi. Oggi l'app non usa altri servizi: i calendari e il salvataggio su cloud, quando arriveranno, saranno descritti qui prima di essere attivati."
     ],
     [
       "h",

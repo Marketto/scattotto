@@ -27,7 +27,7 @@
     ],
     [
       "p",
-      "a) Data you enter in the app: [to adapt: list the kinds of data the app handles]. b) Settings (language, theme, consent choices). c) Technical request data (IP address, browser, date and time), which the service hosting the app receives as for any website."
+      "a) Data you enter in the app: tasks (title, priority, estimated time, type, deadline), routines with cancelled or moved days, sleep and meal times, the actual time of the tasks you mark as done (used only to improve estimates) and the time requests you receive from other apps you connected yourself, such as Lunibù: from these the app receives and keeps only start, duration, reason and sending app, never health data. We recommend not writing health data or other people's data in task titles. b) Settings (language, theme, consent choices). c) Technical request data (IP address, browser, date and time), which the service hosting the app receives as for any website."
     ],
     [
       "h",
@@ -54,7 +54,7 @@
     ],
     [
       "p",
-      "No data is sold or disclosed to the developer. Technical data may reach only these providers, independent controllers under their own privacy notices: GitHub (Microsoft), which hosts the app on GitHub Pages and logs visitors' IP addresses for security; GoatCounter, only if you consent to statistics, which according to its privacy notice uses no cookies, does not store IP addresses, has its servers in the European Union and shares no data with third parties. [Add every other service the app uses, for example the cloud chosen for saving.]"
+      "No data is sold or disclosed to the developer. Technical data may reach only these providers, independent controllers under their own privacy notices: GitHub (Microsoft), which hosts the app on GitHub Pages and logs visitors' IP addresses for security; GoatCounter, only if you consent to statistics, which according to its privacy notice uses no cookies, does not store IP addresses, has its servers in the European Union and shares no data with third parties. Today the app uses no other services: calendars and cloud saving, when they arrive, will be described here before they are turned on."
     ],
     [
       "h",
