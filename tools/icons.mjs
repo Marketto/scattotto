@@ -29,7 +29,8 @@ const { box, occhi, viso, acc } = await page.evaluate(() => {
 });
 // R04: un oggetto non copre mai occhi, naso e bocca (meglio di lato, in una mano, o nessun oggetto).
 if (acc && viso && copre(acc, viso)) { console.error("L'accessorio copre il viso della mascotte: mettilo di lato, in una mano (SPEC.accessory), o toglilo."); process.exit(1); }
-const inchiostro = palette(COLORS).line;
+// Scelta del proprietario (13/12/2026, decisione 0003): niente rifinitura attorno alla sagoma (contorno spesso e ombra a destra).
+const inchiostro = null;
 const icon = iconaSVG({ inner, box, stops, inchiostro, occhi });
 const maskable = iconaSVG({ inner, box, stops, inchiostro, occhi, maskable: true });
 fs.writeFileSync("icons/icon.svg", icon);

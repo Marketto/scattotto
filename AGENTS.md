@@ -17,7 +17,8 @@ Specifiche di quest'app:
    Modifiche dell'interfaccia e funzioni nuove: prima la pagina di proposte da scegliere (skill `proposte`, archivio in `docs/proposte/`).
    **R00**: palette, varianti di interfaccia, mascotte, icone e stili si propongono sempre con quella pagina, mai solo a parole.
 3. Consegna = `npm run verifica` verde (test, lingue, legali, interfaccia, audio), commit e push su `main` (skill `rilascio`). Gli hook controllano da soli lingue, legali, documenti, dati sensibili e firme dei commit (`tools/hooks/`, `.githooks/`).
-4. Memoria del lavoro: scelte durature in `docs/decisioni/`, problemi risolti in `docs/CASISTICA.md` (leggila prima di indagare), fatto e perché in `docs/COMPLETATE.md`, licenze di ciò che viene da altri in `docs/LICENZE.md`.
+4. **Icona senza rifinitura** (decisione 0003): niente contorno spesso né ombra attorno alla sagoma, vince su R04. Il volume sta nel disegno della mascotte.
+5. Memoria del lavoro: scelte durature in `docs/decisioni/`, problemi risolti in `docs/CASISTICA.md` (leggila prima di indagare), fatto e perché in `docs/COMPLETATE.md`, licenze di ciò che viene da altri in `docs/LICENZE.md`.
 
 ## Router
 | Se la richiesta parla di… | Skill | Agente | Modello · effort |
