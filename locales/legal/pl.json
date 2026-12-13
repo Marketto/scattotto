@@ -1,0 +1,233 @@
+{
+  "title": "Informacja o prywatności i regulamin aplikacji Scattotto",
+  "updated": "Wersja {v}",
+  "summary": [
+    "Dane, które wprowadzasz, zostają na tym urządzeniu: twórca ich nie otrzymuje ani nie widzi.",
+    "Konto nie jest potrzebne i nie ma reklam.",
+    "Anonimowe statystyki użycia są opcjonalne i w każdej chwili możesz je wyłączyć w Ustawieniach.",
+    "Korzystasz z aplikacji na własne ryzyko, w granicach prawa: przeczytaj zastrzeżenie poniżej."
+  ],
+  "disclaimerTitle": "Zastrzeżenie",
+  "disclaimer": "Aplikacja jest udostępniana bezpłatnie w stanie „takim, jaki jest”, bez gwarancji jakiegokolwiek rodzaju. Instalując ją i używając na swoim urządzeniu, akceptujesz, że w zakresie dozwolonym przez prawo twórca nie ponosi odpowiedzialności za szkody bezpośrednie lub pośrednie, utratę danych, awarie urządzeń ani decyzje podjęte na podstawie tego, co pokazuje aplikacja. Zachowuj kopie ważnych danych za pomocą funkcji eksportu.",
+  "approve": "Wyraźnie zatwierdzam zastrzeżenie (art. 1341 i 1342 włoskiego kodeksu cywilnego).",
+  "privacy": [
+    [
+      "h",
+      "1. Administrator",
+      "titolare"
+    ],
+    [
+      "p",
+      "Scattotto to bezpłatna aplikacja o otwartym kodzie źródłowym, tworzona przez Marketto w celach nieprofesjonalnych. Twórca nie otrzymuje, nie widzi ani nie przechowuje danych, które wprowadzasz: w odniesieniu do tych danych nie jest administratorem, ponieważ są one przetwarzane na twoim urządzeniu w celach wyłącznie osobistych lub domowych (art. 2 ust. 2 lit. c rozporządzenia (UE) 2016/679, „RODO”). Twórca jest natomiast administratorem opcjonalnych anonimowych statystyk (sekcja 4). Kontakt w sprawie prywatności: github.com/Marketto/scattotto/issues (strona publiczna: nie zamieszczaj tam danych osobowych)."
+    ],
+    [
+      "h",
+      "2. Jakie dane",
+      "dati"
+    ],
+    [
+      "p",
+      "a) Dane wprowadzane w aplikacji: zadania (tytuł, priorytet, szacowany czas, rodzaj, termin), rutyny z anulowanymi lub przesuniętymi dniami, godziny snu i posiłków, rzeczywisty czas zadań oznaczonych jako zrobione (używany wyłącznie do ulepszania szacunków) oraz prośby o czas otrzymane z innych aplikacji, które sam/a połączyłeś/aś, takich jak Lunibù: z nich aplikacja otrzymuje i zachowuje tylko początek, czas trwania, powód i aplikację nadawcy, nigdy danych o zdrowiu. Zalecamy, aby nie wpisywać w tytułach zadań danych o zdrowiu ani danych innych osób. b) Ustawienia (język, motyw, wybory dotyczące zgód). c) Techniczne dane żądania (adres IP, przeglądarka, data i godzina), które usługa hostingowa aplikacji otrzymuje tak jak każda strona internetowa."
+    ],
+    [
+      "h",
+      "3. Gdzie są przechowywane",
+      "dove"
+    ],
+    [
+      "p",
+      "Dane pozostają w pamięci przeglądarki na tym urządzeniu (localStorage). Ta pamięć służy wyłącznie do działania wybranej przez ciebie aplikacji, a nie do śledzenia, więc nie wymaga zgody (art. 5 ust. 3 dyrektywy 2002/58/WE; we Włoszech art. 122 Kodeksu prywatności). Aplikacja nie używa plików cookie."
+    ],
+    [
+      "h",
+      "4. Cele i podstawy prawne",
+      "finalita"
+    ],
+    [
+      "p",
+      "a) Działanie aplikacji: jest to usługa, o którą wnosisz, akceptując regulamin (art. 6 ust. 1 lit. b RODO). b) Publikacja i zabezpieczenie strony internetowej (logi techniczne hostingu): prawnie uzasadniony interes dostawcy (art. 6 ust. 1 lit. f RODO). c) Anonimowe statystyki użycia, wyłącznie za twoją zgodą (art. 6 ust. 1 lit. a RODO): zliczają zdarzenia takie jak „otwarcie” lub „użycie funkcji”, bez plików cookie i identyfikatorów."
+    ],
+    [
+      "h",
+      "5. Kto może otrzymać dane",
+      "destinatari"
+    ],
+    [
+      "p",
+      "Żadne dane nie są sprzedawane ani ujawniane twórcy. Dane techniczne mogą trafić wyłącznie do tych dostawców, niezależnych administratorów podlegających własnym informacjom o prywatności: GitHub (Microsoft), który hostuje aplikację w GitHub Pages i dla bezpieczeństwa rejestruje adresy IP odwiedzających; GoatCounter, tylko jeśli wyrazisz zgodę na statystyki, który według własnej informacji o prywatności nie używa plików cookie, nie przechowuje adresów IP, ma serwery w Unii Europejskiej i nie udostępnia danych osobom trzecim. Obecnie aplikacja nie korzysta z innych usług: kalendarze i zapis w chmurze, gdy się pojawią, zostaną opisane tutaj przed ich włączeniem."
+    ],
+    [
+      "h",
+      "6. Przekazywanie poza Unię Europejską",
+      "trasferimenti"
+    ],
+    [
+      "p",
+      "GitHub może przetwarzać dane techniczne w Stanach Zjednoczonych. Zgodnie z jego informacją o prywatności przekazywanie opiera się na decyzji Komisji o odpowiednim stopniu ochrony UE–USA (Data Privacy Framework, decyzja (UE) 2023/1795) lub na standardowych klauzulach umownych Komisji Europejskiej (art. 45 i 46 RODO)."
+    ],
+    [
+      "h",
+      "7. Jak długo",
+      "conservazione"
+    ],
+    [
+      "p",
+      "Dane na urządzeniu pozostają, dopóki ich nie usuniesz w aplikacji lub nie wyczyścisz danych witryny w przeglądarce. Twórca niczego nie przechowuje. Logi techniczne dostawców podlegają okresom wskazanym w ich informacjach o prywatności."
+    ],
+    [
+      "h",
+      "8. Twoje prawa",
+      "diritti"
+    ],
+    [
+      "p",
+      "Przysługują ci prawa wynikające z art. 15–22 RODO: dostęp, sprostowanie, usunięcie, ograniczenie przetwarzania, przenoszenie i sprzeciw. Dane na urządzeniu realizujesz bezpośrednio w aplikacji (edycja, eksport, usunięcie); w sprawie danych przechowywanych przez dostawców skontaktuj się z nimi. Zgodę na statystyki możesz w każdej chwili cofnąć w Ustawieniach, bez wpływu na korzystanie z aplikacji. Możesz wnieść skargę do organu nadzorczego kraju, w którym mieszkasz lub pracujesz (we Włoszech Garante per la protezione dei dati personali, garanteprivacy.it; w Polsce Prezes Urzędu Ochrony Danych Osobowych). Poza Unią Europejską przysługują ci równoważne prawa na podstawie prawa twojego kraju, na przykład w Zjednoczonym Królestwie (UK GDPR), Szwajcarii (FADP) lub Brazylii (LGPD)."
+    ],
+    [
+      "h",
+      "9. Obowiązek i zautomatyzowane decyzje",
+      "obbligo"
+    ],
+    [
+      "p",
+      "Nie jesteś zobowiązany/a do podawania żadnych danych. Aplikacja nie podejmuje zautomatyzowanych decyzji wywołujących skutki prawne wobec ciebie (art. 22 RODO)."
+    ],
+    [
+      "h",
+      "10. Bezpieczeństwo",
+      "sicurezza"
+    ],
+    [
+      "p",
+      "Dane są dostępne dla każdego, kto może korzystać z twojego urządzenia i przeglądarki. Zabezpiecz urządzenie blokadą ekranu, nie używaj aplikacji na urządzeniach współdzielonych i przechowuj eksportowane kopie w bezpiecznym miejscu."
+    ],
+    [
+      "h",
+      "11. Dzieci",
+      "minori"
+    ],
+    [
+      "p",
+      "Aplikacja nie jest przeznaczona specjalnie dla dzieci i nie pyta o wiek. Poniżej wieku zgody cyfrowej obowiązującego w danym kraju (14 lat we Włoszech) opcjonalne statystyki można włączyć wyłącznie za zgodą rodzica."
+    ],
+    [
+      "h",
+      "12. Zmiany",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Jeśli ta informacja ulegnie zmianie, aplikacja wyświetli ją ponownie i poprosi o akceptację przed kontynuowaniem."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Przedmiot i akceptacja",
+      "oggetto"
+    ],
+    [
+      "p",
+      "Niniejszy regulamin określa zasady korzystania z aplikacji Scattotto, udostępnianej bezpłatnie przez Marketto („twórca”). Korzystając z aplikacji, potwierdzasz, że go przeczytał(a)ś i akceptujesz; jeśli go nie akceptujesz, nie korzystaj z aplikacji."
+    ],
+    [
+      "h",
+      "2. Licencja",
+      "licenza"
+    ],
+    [
+      "p",
+      "Kod jest open source na licencji PolyForm Noncommercial 1.0.0 (github.com/Marketto/scattotto). Korzystanie z aplikacji jest bezpłatne i nie wymaga rejestracji."
+    ],
+    [
+      "h",
+      "3. Dozwolone użycie",
+      "uso"
+    ],
+    [
+      "p",
+      "Korzystaj z aplikacji zgodnie z prawem. Odpowiadasz za sposób korzystania i za wprowadzane dane, także dotyczące innych osób: wprowadzaj je tylko wtedy, gdy masz do tego prawo."
+    ],
+    [
+      "h",
+      "4. Brak porad",
+      "consulenza"
+    ],
+    [
+      "p",
+      "Wyniki, sugestie i frazy maskotki mają charakter wyłącznie informacyjny i nie zastępują specjalisty. Decyzje podejmowane z użyciem aplikacji należą do ciebie."
+    ],
+    [
+      "h",
+      "5. Usługi stron trzecich",
+      "servizi"
+    ],
+    [
+      "p",
+      "Ewentualne opcjonalne usługi zewnętrzne (na przykład chmura) podlegają własnym warunkom; dostęp, klucze i ewentualne koszty naliczane przez dostawców leżą po twojej stronie."
+    ],
+    [
+      "h",
+      "6. Kopie zapasowe",
+      "copie"
+    ],
+    [
+      "p",
+      "Dane można utracić, na przykład po wyczyszczeniu danych przeglądarki lub z powodu awarii urządzenia. Regularnie eksportuj kopię zapasową za pomocą odpowiedniej funkcji."
+    ],
+    [
+      "h",
+      "7. Dostępność i aktualizacje",
+      "disponibilita"
+    ],
+    [
+      "p",
+      "Aplikacja aktualizuje się sama. Twórca może ją w każdej chwili zmienić, zawiesić lub zakończyć jej udostępnianie; nie gwarantuje się jej stałej dostępności ani zgodności z każdym urządzeniem."
+    ],
+    [
+      "h",
+      "8. Brak gwarancji",
+      "garanzie"
+    ],
+    [
+      "p",
+      "Aplikacja jest udostępniana w stanie „takim, jaki jest” i „w miarę dostępności”, bez gwarancji jakiegokolwiek rodzaju, wyraźnych ani dorozumianych, w zakresie dozwolonym przez prawo."
+    ],
+    [
+      "h",
+      "9. Ograniczenie odpowiedzialności",
+      "responsabilita"
+    ],
+    [
+      "p",
+      "W najszerszym zakresie dozwolonym przez prawo twórca nie ponosi odpowiedzialności za szkody bezpośrednie lub pośrednie wynikające z korzystania lub niemożności korzystania z aplikacji, w tym za utratę danych, błędy, decyzje podjęte na podstawie aplikacji lub działania usług stron trzecich. Postanowienie to nie ogranicza odpowiedzialności za winę umyślną lub rażące niedbalstwo (art. 1229 włoskiego kodeksu cywilnego), za szkody na osobie ani praw przyznanych konsumentom przez prawo, których nie można się zrzec."
+    ],
+    [
+      "h",
+      "10. Zmiany regulaminu",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Regulamin może się zmieniać wraz z nowymi wersjami: aplikacja wyświetli je i możesz korzystać z niej dalej tylko po ich zaakceptowaniu; w przeciwnym razie możesz zaprzestać korzystania i wyeksportować swoje dane."
+    ],
+    [
+      "h",
+      "11. Prawo właściwe i jurysdykcja",
+      "legge"
+    ],
+    [
+      "p",
+      "Stosuje się prawo włoskie. Jeśli jesteś konsumentem, pozostają nienaruszone bezwzględnie obowiązujące przepisy kraju twojego zamieszkania oraz jurysdykcja sądu miejsca twojego zamieszkania lub pobytu (art. 66-bis włoskiego dekretu ustawodawczego 206/2005)."
+    ],
+    [
+      "h",
+      "12. Kontakt",
+      "contatti"
+    ],
+    [
+      "p",
+      "Zgłoszenia i reklamacje: github.com/Marketto/scattotto/issues."
+    ]
+  ]
+}

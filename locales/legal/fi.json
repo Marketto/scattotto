@@ -1,0 +1,233 @@
+{
+  "title": "Scattotton tietosuojaseloste ja käyttöehdot",
+  "updated": "Versio {v}",
+  "summary": [
+    "Syöttämäsi tiedot pysyvät tällä laitteella: kehittäjä ei vastaanota eikä näe niitä.",
+    "Tiliä ei tarvita eikä mainoksia ole.",
+    "Anonyymit käyttötilastot ovat valinnaisia, ja voit poistaa ne käytöstä milloin tahansa Asetuksissa.",
+    "Käytät sovellusta omalla vastuullasi lain rajoissa: lue alla oleva vastuuvapauslauseke."
+  ],
+  "disclaimerTitle": "Vastuuvapauslauseke",
+  "disclaimer": "Sovellus tarjotaan maksutta ”sellaisenaan”, ilman minkäänlaisia takuita. Asentamalla ja käyttämällä sitä laitteellasi hyväksyt, että kehittäjä ei lain sallimissa rajoissa vastaa välittömistä tai välillisistä vahingoista, tietojen menetyksestä, laitteiden toimintahäiriöistä eikä sovelluksen näyttämien tietojen perusteella tehdyistä päätöksistä. Säilytä tärkeistä tiedoista kopiot vientitoiminnolla.",
+  "approve": "Hyväksyn erikseen vastuuvapauslausekkeen (Italian siviililain 1341 ja 1342 artikla).",
+  "privacy": [
+    [
+      "h",
+      "1. Vastuutaho",
+      "titolare"
+    ],
+    [
+      "p",
+      "Scattotto on maksuton avoimen lähdekoodin sovellus, jonka Marketto on kehittänyt ei-ammattimaisesti. Kehittäjä ei vastaanota, näe eikä säilytä syöttämiäsi tietoja: näiden tietojen osalta kehittäjä ei ole rekisterinpitäjä, koska niitä käsitellään laitteellasi puhtaasti henkilökohtaisiin tai kotitaloudellisiin tarkoituksiin (asetuksen (EU) 2016/679, ”GDPR”, 2 artiklan 2 kohdan c alakohta). Kehittäjä on kuitenkin rekisterinpitäjä valinnaisten anonyymien tilastojen osalta (kohta 4). Tietosuoja-asioiden yhteystieto: github.com/Marketto/scattotto/issues (julkinen sivu: älä julkaise siellä henkilötietoja)."
+    ],
+    [
+      "h",
+      "2. Mitkä tiedot",
+      "dati"
+    ],
+    [
+      "p",
+      "a) Sovellukseen syöttämäsi tiedot: tehtävät (otsikko, tärkeys, arvioitu aika, tyyppi, määräaika), rutiinit peruttuine tai siirrettyine päivineen, uni- ja ruokailuajat, valmiiksi merkitsemiesi tehtävien todellinen kesto (käytetään vain arvioiden parantamiseen) sekä aikapyynnöt, joita saat muilta itse yhdistämiltäsi sovelluksilta, kuten Lunibùlta: niistä sovellus vastaanottaa ja säilyttää vain alkamisajan, keston, syyn ja lähettäneen sovelluksen, ei koskaan terveystietoja. Suosittelemme, ettet kirjoita terveystietoja tai muiden tietoja tehtävien otsikoihin. b) Asetukset (kieli, teema, suostumusvalinnat). c) Tekniset pyyntötiedot (IP-osoite, selain, päivämäärä ja kellonaika), jotka sovellusta isännöivä palvelu vastaanottaa kuten mikä tahansa verkkosivusto."
+    ],
+    [
+      "h",
+      "3. Missä ne säilytetään",
+      "dove"
+    ],
+    [
+      "p",
+      "Tiedot pysyvät tämän laitteen selaimen tallennustilassa (localStorage). Tätä tallennustilaa käytetään vain valitsemasi sovelluksen toimimiseen eikä sinun seuraamiseesi, joten se ei vaadi suostumusta (direktiivin 2002/58/EY 5 artiklan 3 kohta; Italiassa tietosuojalain 122 artikla). Sovellus ei käytä evästeitä."
+    ],
+    [
+      "h",
+      "4. Käyttötarkoitukset ja oikeusperusteet",
+      "finalita"
+    ],
+    [
+      "p",
+      "a) Sovelluksen toiminta: tämä on palvelu, jota pyydät hyväksymällä käyttöehdot (GDPR 6 artiklan 1 kohdan b alakohta). b) Verkkosivuston julkaiseminen ja suojaaminen (isännän tekniset lokit): palveluntarjoajan oikeutettu etu (GDPR 6 artiklan 1 kohdan f alakohta). c) Anonyymit käyttötilastot, vain suostumuksellasi (GDPR 6 artiklan 1 kohdan a alakohta): ne laskevat tapahtumia, kuten ”avaus” tai ”toiminto käytetty”, ilman evästeitä tai tunnisteita."
+    ],
+    [
+      "h",
+      "5. Tietojen mahdolliset vastaanottajat",
+      "destinatari"
+    ],
+    [
+      "p",
+      "Tietoja ei myydä eikä luovuteta kehittäjälle. Tekniset tiedot voivat päätyä vain näille palveluntarjoajille, jotka ovat itsenäisiä rekisterinpitäjiä omien tietosuojaselosteidensa mukaisesti: GitHub (Microsoft), joka isännöi sovellusta GitHub Pagesissa ja kirjaa kävijöiden IP-osoitteet turvallisuussyistä; GoatCounter, vain jos suostut tilastoihin, ja joka tietosuojaselosteensa mukaan ei käytä evästeitä, ei tallenna IP-osoitteita, sijaitsee palvelimineen Euroopan unionissa eikä jaa tietoja kolmansille osapuolille. Tällä hetkellä sovellus ei käytä muita palveluja: kalenterit ja pilvitallennus kuvataan tässä ennen kuin ne otetaan käyttöön, kun ne tulevat."
+    ],
+    [
+      "h",
+      "6. Siirrot Euroopan unionin ulkopuolelle",
+      "trasferimenti"
+    ],
+    [
+      "p",
+      "GitHub voi käsitellä teknisiä tietoja Yhdysvalloissa. Tietosuojaselosteensa mukaan siirrot perustuvat EU:n ja Yhdysvaltojen väliseen tietosuojan riittävyyttä koskevaan päätökseen (Data Privacy Framework, päätös (EU) 2023/1795) tai Euroopan komission vakiosopimuslausekkeisiin (GDPR 45 ja 46 artikla)."
+    ],
+    [
+      "h",
+      "7. Kuinka kauan",
+      "conservazione"
+    ],
+    [
+      "p",
+      "Laitteella olevat tiedot säilyvät, kunnes poistat ne sovelluksessa tai tyhjennät sivuston tiedot selaimessa. Kehittäjä ei säilytä mitään. Palveluntarjoajien tekniset lokit noudattavat niiden tietosuojaselosteissa mainittuja säilytysaikoja."
+    ],
+    [
+      "h",
+      "8. Oikeutesi",
+      "diritti"
+    ],
+    [
+      "p",
+      "Sinulla on GDPR:n 15–22 artiklassa säädetyt oikeudet: oikeus tutustua tietoihin, oikeus tietojen oikaisemiseen, poistamiseen ja käsittelyn rajoittamiseen, siirrettävyys ja vastustaminen. Laitteella oleviin tietoihin käytät oikeuksia suoraan sovelluksessa (muokkaa, vie, poista); palveluntarjoajien hallussa oleviin tietoihin ota yhteyttä heihin. Voit peruuttaa suostumuksesi tilastoihin milloin tahansa Asetuksissa, mikä ei vaikuta sovelluksen käyttöön. Voit tehdä valituksen valvontaviranomaiselle asuin- tai työskentelymaassasi (Italiassa Garante per la protezione dei dati personali, garanteprivacy.it). Euroopan unionin ulkopuolella sinulla on vastaavat oikeudet maasi lain mukaan, esimerkiksi Yhdistyneessä kuningaskunnassa (UK GDPR), Sveitsissä (FADP) tai Brasiliassa (LGPD)."
+    ],
+    [
+      "h",
+      "9. Velvoite ja automaattinen päätöksenteko",
+      "obbligo"
+    ],
+    [
+      "p",
+      "Et ole velvollinen syöttämään mitään tietoja. Sovellus ei tee automaattisia päätöksiä, joilla olisi sinua koskevia oikeusvaikutuksia (GDPR 22 artikla)."
+    ],
+    [
+      "h",
+      "10. Turvallisuus",
+      "sicurezza"
+    ],
+    [
+      "p",
+      "Tiedot ovat kaikkien saatavilla, jotka voivat käyttää laitettasi ja selaintasi. Suojaa laite näytön lukituksella, älä käytä sovellusta jaetuilla laitteilla ja säilytä viedyt kopiot turvallisesti."
+    ],
+    [
+      "h",
+      "11. Lapset",
+      "minori"
+    ],
+    [
+      "p",
+      "Sovellusta ei ole suunniteltu erityisesti lapsille, eikä se kysy ikää. Kotimaansa digitaalisen suostumuksen ikärajan alapuolella (Italiassa 14 vuotta) valinnaiset tilastot voi ottaa käyttöön vain huoltajan suostumuksella."
+    ],
+    [
+      "h",
+      "12. Muutokset",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Jos tämä seloste muuttuu, sovellus näyttää sen uudelleen ja pyytää sinua hyväksymään sen ennen kuin jatkat."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Soveltamisala ja hyväksyntä",
+      "oggetto"
+    ],
+    [
+      "p",
+      "Nämä ehdot koskevat Scattotto-sovelluksen käyttöä. Sovelluksen tarjoaa maksutta Marketto (”kehittäjä”). Käyttämällä sovellusta vahvistat lukeneesi ja hyväksyneesi nämä ehdot; jos et hyväksy niitä, älä käytä sovellusta."
+    ],
+    [
+      "h",
+      "2. Lisenssi",
+      "licenza"
+    ],
+    [
+      "p",
+      "Koodi on avointa lähdekoodia PolyForm Noncommercial 1.0.0 -lisenssillä (github.com/Marketto/scattotto). Sovelluksen käyttö on maksutonta, eikä se vaadi rekisteröitymistä."
+    ],
+    [
+      "h",
+      "3. Sallittu käyttö",
+      "uso"
+    ],
+    [
+      "p",
+      "Käytä sovellusta laillisesti. Vastaat siitä, miten käytät sovellusta, ja syöttämistäsi tiedoista, myös toisia henkilöitä koskevista tiedoista: syötä ne vain, jos sinulla on siihen oikeus."
+    ],
+    [
+      "h",
+      "4. Ei neuvontaa",
+      "consulenza"
+    ],
+    [
+      "p",
+      "Tulokset, ehdotukset ja maskotin lauseet ovat vain tiedoksi, eivätkä ne korvaa ammattilaista. Sovelluksen avulla tehdyt päätökset ovat omiasi."
+    ],
+    [
+      "h",
+      "5. Kolmansien osapuolten palvelut",
+      "servizi"
+    ],
+    [
+      "p",
+      "Mahdollisiin valinnaisiin ulkoisiin palveluihin (esimerkiksi pilvi) sovelletaan niiden omia ehtoja; pääsy, avaimet ja palveluntarjoajien mahdollisesti perimät kustannukset ovat omalla vastuullasi."
+    ],
+    [
+      "h",
+      "6. Varmuuskopiot",
+      "copie"
+    ],
+    [
+      "p",
+      "Tietoja voi kadota esimerkiksi selaimen tietojen tyhjentämisen tai laitevian vuoksi. Vie varmuuskopio säännöllisesti siihen tarkoitetulla toiminnolla."
+    ],
+    [
+      "h",
+      "7. Saatavuus ja päivitykset",
+      "disponibilita"
+    ],
+    [
+      "p",
+      "Sovellus päivittyy itse. Kehittäjä voi muuttaa, keskeyttää tai lopettaa sovelluksen milloin tahansa; sen ei taata olevan aina saatavilla tai yhteensopiva kaikkien laitteiden kanssa."
+    ],
+    [
+      "h",
+      "8. Ei takuita",
+      "garanzie"
+    ],
+    [
+      "p",
+      "Sovellus tarjotaan ”sellaisenaan” ja ”saatavuuden mukaan”, ilman minkäänlaisia nimenomaisia tai hiljaisia takuita lain sallimissa rajoissa."
+    ],
+    [
+      "h",
+      "9. Vastuunrajoitus",
+      "responsabilita"
+    ],
+    [
+      "p",
+      "Lain sallimissa enimmäisrajoissa kehittäjä ei vastaa välittömistä tai välillisistä vahingoista, jotka johtuvat sovelluksen käytöstä tai käyttökyvyttömyydestä, mukaan lukien tietojen menetys, virheet, sovelluksen perusteella tehdyt päätökset tai kolmansien osapuolten palvelujen toimet. Tämä ehto ei rajoita vastuuta tahallisuudesta tai törkeästä huolimattomuudesta (Italian siviililain 1229 artikla), henkilövahingosta eikä oikeuksista, jotka laki antaa kuluttajille ja joista ei voi luopua."
+    ],
+    [
+      "h",
+      "10. Ehtojen muutokset",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Ehtoja voidaan muuttaa uusilla versioilla: sovellus näyttää ne sinulle, ja voit jatkaa käyttöä vain hyväksymällä ne; muuten voit lopettaa ja viedä tietosi."
+    ],
+    [
+      "h",
+      "11. Sovellettava laki ja toimivalta",
+      "legge"
+    ],
+    [
+      "p",
+      "Sovelletaan Italian lakia. Jos olet kuluttaja, asuinmaasi pakottavat säännöt ja asuin- tai kotipaikkasi tuomioistuimen toimivalta säilyvät ennallaan (Italian lainsäädäntöasetuksen 206/2005 66-bis artikla)."
+    ],
+    [
+      "h",
+      "12. Yhteystiedot",
+      "contatti"
+    ],
+    [
+      "p",
+      "Ilmoitukset ja valitukset: github.com/Marketto/scattotto/issues."
+    ]
+  ]
+}

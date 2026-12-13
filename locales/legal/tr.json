@@ -1,0 +1,233 @@
+{
+  "title": "Scattotto gizlilik bildirimi ve kullanım koşulları",
+  "updated": "Sürüm {v}",
+  "summary": [
+    "Girdiğin veriler bu cihazda kalır: geliştirici bunları almaz ve görmez.",
+    "Hesap gerekmez ve reklam yoktur.",
+    "Anonim kullanım istatistikleri isteğe bağlıdır ve Ayarlar'dan istediğin zaman kapatabilirsin.",
+    "Uygulamayı kendi sorumluluğunda, yasaların izin verdiği sınırlar içinde kullanırsın: aşağıdaki sorumluluk reddini oku."
+  ],
+  "disclaimerTitle": "Sorumluluk reddi",
+  "disclaimer": "Uygulama, hiçbir türde garanti verilmeksizin “olduğu gibi” ücretsiz sunulur. Uygulamayı cihazına yükleyip kullanarak, yasaların izin verdiği ölçüde, geliştiricinin doğrudan veya dolaylı zararlardan, veri kaybından, cihaz arızalarından ya da uygulamanın gösterdiklerine dayanılarak alınan kararlardan sorumlu olmadığını kabul edersin. Önemli verilerin kopyalarını dışa aktarma işleviyle sakla.",
+  "approve": "Sorumluluk reddini ayrıca onaylıyorum (İtalyan Medeni Kanunu madde 1341 ve 1342).",
+  "privacy": [
+    [
+      "h",
+      "1. Sorumlu kim",
+      "titolare"
+    ],
+    [
+      "p",
+      "Scattotto, Marketto tarafından profesyonel olmayan biçimde geliştirilen ücretsiz ve açık kaynaklı bir uygulamadır. Geliştirici, girdiğin verileri almaz, görmez ve saklamaz: bu veriler için geliştirici veri sorumlusu değildir; çünkü bu veriler cihazında yalnızca kişisel veya ev içi amaçlarla işlenir (Tüzük (AB) 2016/679, “GDPR”, madde 2(2)(c)). Ancak geliştirici, isteğe bağlı anonim istatistiklerin veri sorumlusudur (4. bölüm). Gizlilik iletişimi: github.com/Marketto/scattotto/issues (herkese açık bir sayfadır: orada kişisel veri paylaşma)."
+    ],
+    [
+      "h",
+      "2. Hangi veriler",
+      "dati"
+    ],
+    [
+      "p",
+      "a) Uygulamaya girdiğin veriler: görevler (başlık, öncelik, tahmini süre, tür, son tarih), iptal edilmiş veya taşınmış günleri olan rutinler, uyku ve yemek saatleri, tamamlandı olarak işaretlediğin görevlerin gerçek süresi (yalnızca tahminleri iyileştirmek için kullanılır) ve kendi bağladığın diğer uygulamalardan, örneğin Lunibù'dan, aldığın zaman istekleri: bunlardan uygulama yalnızca başlangıcı, süreyi, nedeni ve gönderen uygulamayı alır ve saklar; sağlık verisini asla. Görev başlıklarına sağlık verisi veya başkalarına ait veri yazmamanı öneririz. b) Ayarlar (dil, tema, onay tercihleri). c) Teknik istek verileri (IP adresi, tarayıcı, tarih ve saat); uygulamayı barındıran hizmet bunları her web sitesi gibi alır."
+    ],
+    [
+      "h",
+      "3. Nerede saklanır",
+      "dove"
+    ],
+    [
+      "p",
+      "Veriler bu cihazdaki tarayıcı depolamasında (localStorage) kalır. Bu depolama yalnızca seçtiğin uygulamanın çalışması için kullanılır, seni izlemek için değil; bu nedenle onay gerektirmez (Direktif 2002/58/AT madde 5(3); İtalya'da Kişisel Verilerin Korunması Kanunu madde 122). Uygulama çerez kullanmaz."
+    ],
+    [
+      "h",
+      "4. Amaçlar ve hukuki dayanaklar",
+      "finalita"
+    ],
+    [
+      "p",
+      "a) Uygulamanın çalışması: kullanım koşullarını kabul ederek talep ettiğin hizmettir (GDPR madde 6(1)(b)). b) Web sitesinin yayımlanması ve güvenliği (barındırıcının teknik kayıtları): sağlayıcının meşru menfaati (GDPR madde 6(1)(f)). c) Anonim kullanım istatistikleri, yalnızca onayınla (GDPR madde 6(1)(a)): çerez veya tanımlayıcı olmadan “açılış” ya da “işlev kullanımı” gibi olayları sayar."
+    ],
+    [
+      "h",
+      "5. Verileri kimler alabilir",
+      "destinatari"
+    ],
+    [
+      "p",
+      "Hiçbir veri satılmaz veya geliştiriciye açıklanmaz. Teknik veriler yalnızca şu sağlayıcılara ulaşabilir; bunlar kendi gizlilik bildirimlerine göre bağımsız veri sorumlularıdır: uygulamayı GitHub Pages'te barındıran ve güvenlik için ziyaretçilerin IP adreslerini kaydeden GitHub (Microsoft); yalnızca istatistiklere onay verirsen, gizlilik bildirimine göre çerez kullanmayan, IP adresi saklamayan, sunucuları Avrupa Birliği'nde bulunan ve verileri üçüncü taraflarla paylaşmayan GoatCounter. Bugün uygulama başka hizmet kullanmaz: takvimler ve bulutta kaydetme, geldiklerinde, açılmadan önce burada açıklanacaktır."
+    ],
+    [
+      "h",
+      "6. Avrupa Birliği dışına aktarımlar",
+      "trasferimenti"
+    ],
+    [
+      "p",
+      "GitHub, teknik verileri Amerika Birleşik Devletleri'nde işleyebilir. Gizlilik bildirimine göre aktarımlar AB-ABD yeterlilik kararına (Veri Gizliliği Çerçevesi, Karar (AB) 2023/1795) veya Avrupa Komisyonu'nun standart sözleşme hükümlerine dayanır (GDPR madde 45 ve 46)."
+    ],
+    [
+      "h",
+      "7. Ne kadar süre",
+      "conservazione"
+    ],
+    [
+      "p",
+      "Cihazdaki veriler, uygulamada silene veya tarayıcıda site verilerini temizleyene kadar kalır. Geliştirici hiçbir şey saklamaz. Sağlayıcıların teknik kayıtları, kendi gizlilik bildirimlerindeki sürelere tabidir."
+    ],
+    [
+      "h",
+      "8. Haklarınız",
+      "diritti"
+    ],
+    [
+      "p",
+      "GDPR madde 15 ila 22'de belirtilen haklara sahipsin: erişim, düzeltme, silme, kısıtlama, taşınabilirlik ve itiraz. Cihazdaki veriler için bu hakları doğrudan uygulamada kullanırsın (düzenleme, dışa aktarma, silme); sağlayıcılarda bulunan veriler için onlarla iletişime geç. İstatistik onayını Ayarlar'dan istediğin zaman geri çekebilirsin; bu, uygulamayı kullanmanı etkilemez. Yaşadığın veya çalıştığın ülkenin denetim otoritesine şikâyette bulunabilirsin (İtalya'da Garante per la protezione dei dati personali, garanteprivacy.it; Türkiye'de Kişisel Verileri Koruma Kurumu). Avrupa Birliği dışında, ülkenin hukuku uyarınca eşdeğer haklara sahipsin; örneğin Birleşik Krallık (UK GDPR), İsviçre (FADP) veya Brezilya (LGPD) için."
+    ],
+    [
+      "h",
+      "9. Yükümlülük ve otomatik kararlar",
+      "obbligo"
+    ],
+    [
+      "p",
+      "Herhangi bir veri girmek zorunda değilsin. Uygulama, senin hakkında hukuki sonuç doğuran otomatik kararlar vermez (GDPR madde 22)."
+    ],
+    [
+      "h",
+      "10. Güvenlik",
+      "sicurezza"
+    ],
+    [
+      "p",
+      "Veriler, cihazını ve tarayıcını kullanabilen herkes tarafından erişilebilir. Cihazı ekran kilidiyle koru, uygulamayı ortak cihazlarda kullanma ve dışa aktardığın kopyaları güvende tut."
+    ],
+    [
+      "h",
+      "11. Çocuklar",
+      "minori"
+    ],
+    [
+      "p",
+      "Uygulama özellikle çocuklar için tasarlanmamıştır ve yaş sormaz. Ülkelerindeki dijital rıza yaşının altında (İtalya'da 14), isteğe bağlı istatistikler yalnızca ebeveyn onayıyla açılabilir."
+    ],
+    [
+      "h",
+      "12. Değişiklikler",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Bu bildirim değişirse uygulama onu yeniden gösterir ve devam etmeden önce kabul etmeni ister."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Kapsam ve kabul",
+      "oggetto"
+    ],
+    [
+      "p",
+      "Bu koşullar, Marketto (“geliştirici”) tarafından ücretsiz sunulan Scattotto uygulamasının kullanımını düzenler. Uygulamayı kullanarak koşulları okuduğunu ve kabul ettiğini onaylarsın; kabul etmiyorsan kullanma."
+    ],
+    [
+      "h",
+      "2. Lisans",
+      "licenza"
+    ],
+    [
+      "p",
+      "Kod, PolyForm Noncommercial 1.0.0 lisansı altında açık kaynaklıdır (github.com/Marketto/scattotto). Uygulamayı kullanmak ücretsizdir ve kayıt gerektirmez."
+    ],
+    [
+      "h",
+      "3. İzin verilen kullanım",
+      "uso"
+    ],
+    [
+      "p",
+      "Uygulamayı yasalara uygun kullan. Uygulamayı nasıl kullandığından ve girdiğin verilerden, başkalarına ait veriler dahil, sen sorumlusun: bunları yalnızca girme hakkın varsa gir."
+    ],
+    [
+      "h",
+      "4. Danışmanlık değildir",
+      "consulenza"
+    ],
+    [
+      "p",
+      "Sonuçlar, öneriler ve maskot cümleleri yalnızca bilgilendirme amaçlıdır ve bir uzmanın yerini tutmaz. Uygulamayı kullanarak aldığın kararlar sana aittir."
+    ],
+    [
+      "h",
+      "5. Üçüncü taraf hizmetleri",
+      "servizi"
+    ],
+    [
+      "p",
+      "İsteğe bağlı harici hizmetler (örneğin bir bulut) kendi koşullarına tabidir; erişim, anahtarlar ve sağlayıcıların talep edebileceği ücretler senin sorumluluğundadır."
+    ],
+    [
+      "h",
+      "6. Yedekler",
+      "copie"
+    ],
+    [
+      "p",
+      "Veriler kaybolabilir; örneğin tarayıcı verilerinin temizlenmesi veya cihaz arızası nedeniyle. Bunun için ayrılmış işlevle düzenli olarak yedek kopya dışa aktar."
+    ],
+    [
+      "h",
+      "7. Erişilebilirlik ve güncellemeler",
+      "disponibilita"
+    ],
+    [
+      "p",
+      "Uygulama kendini günceller. Geliştirici onu istediği zaman değiştirebilir, askıya alabilir veya sonlandırabilir; her zaman erişilebilir olacağı veya her cihazla uyumlu olacağı garanti edilmez."
+    ],
+    [
+      "h",
+      "8. Garanti verilmemesi",
+      "garanzie"
+    ],
+    [
+      "p",
+      "Uygulama, yasaların izin verdiği ölçüde, açık veya zımni hiçbir garanti verilmeksizin “olduğu gibi” ve “mevcut haliyle” sunulur."
+    ],
+    [
+      "h",
+      "9. Sorumluluğun sınırlandırılması",
+      "responsabilita"
+    ],
+    [
+      "p",
+      "Yasaların izin verdiği azami ölçüde geliştirici, uygulamanın kullanımından veya kullanılamamasından doğan doğrudan veya dolaylı zararlardan, veri kaybı, hatalar, uygulamaya dayanılarak alınan kararlar veya üçüncü taraf hizmetlerinin eylemleri dahil, sorumlu değildir. Bu hüküm; kast veya ağır ihmal (İtalyan Medeni Kanunu madde 1229), bedensel zarar için sorumluluğu ya da yasanın tüketicilere tanıdığı ve vazgeçilemeyen hakları sınırlamaz."
+    ],
+    [
+      "h",
+      "10. Koşulların değiştirilmesi",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Koşullar yeni sürümlerle değişebilir: uygulama bunları sana gösterir ve uygulamayı kullanmaya yalnızca kabul ederek devam edebilirsin; aksi halde bırakabilir ve verilerini dışa aktarabilirsin."
+    ],
+    [
+      "h",
+      "11. Uygulanacak hukuk ve yetki",
+      "legge"
+    ],
+    [
+      "p",
+      "İtalyan hukuku uygulanır. Tüketiciysen, ikamet ettiğin ülkenin emredici kuralları ile ikametgâhının veya yerleşim yerinin mahkemesinin yetkisi saklıdır (İtalyan 206/2005 sayılı Kanun Hükmünde Kararname madde 66-bis)."
+    ],
+    [
+      "h",
+      "12. İletişim",
+      "contatti"
+    ],
+    [
+      "p",
+      "Bildirimler ve şikâyetler: github.com/Marketto/scattotto/issues."
+    ]
+  ]
+}

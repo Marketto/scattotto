@@ -1,0 +1,233 @@
+{
+  "title": "Scattottoren pribatutasun-oharra eta erabilera-baldintzak",
+  "updated": "{v} bertsioa",
+  "summary": [
+    "Sartzen dituzun datuak gailu honetan geratzen dira: garatzaileak ez ditu jasotzen ez ikusten.",
+    "Ez da konturik behar eta ez dago publizitaterik.",
+    "Erabilera-estatistika anonimoak aukerakoak dira eta noiznahi desaktiba ditzakezu Ezarpenetan.",
+    "Aplikazioa zure ardurapean erabiltzen duzu, legearen mugen barruan: irakurri beheko erantzukizun-salbuespena."
+  ],
+  "disclaimerTitle": "Erantzukizun-salbuespena",
+  "disclaimer": "Aplikazioa doan eskaintzen da «dagoen bezala», inolako bermerik gabe. Zure gailuan instalatu eta erabiliz gero, onartzen duzu, legeak onartzen duen neurrian, garatzailea ez dela erantzule kalte zuzen edo zeharkakoengatik, datu-galeragatik, gailuaren funtzionamendu okerrengatik edo aplikazioak erakusten duenean oinarritutako erabakiengatik. Gorde datu garrantzitsuen kopiak esportazio-funtzioarekin.",
+  "approve": "Berariaz onartzen dut erantzukizun-salbuespena (Italiako Kode Zibilaren 1341. eta 1342. artikuluak).",
+  "privacy": [
+    [
+      "h",
+      "1. Nor den arduraduna",
+      "titolare"
+    ],
+    [
+      "p",
+      "Scattotto Marketto-k modu ez-profesionalean garatutako aplikazio doakoa eta kode irekikoa da. Garatzaileak ez ditu jasotzen, ikusten ez gordetzen sartzen dituzun datuak: datu horien tratamenduaren arduraduna ez da, zure gailuan helburu pertsonal edo etxeko hutsekin tratatzen direlako (679/2016 (EB) Erregelamenduaren 2.2.c artikulua, «DBEO»). Aukerako estatistika anonimoen arduraduna, ordea, bai (4. atala). Pribatutasunerako kontaktua: github.com/Marketto/scattotto/issues (orri publikoa: ez argitaratu datu pertsonalik)."
+    ],
+    [
+      "h",
+      "2. Zer datu",
+      "dati"
+    ],
+    [
+      "p",
+      "a) Aplikazioan sartzen dituzun datuak: zereginak (izenburua, lehentasuna, estimatutako denbora, mota, epea), bertan behera utzitako edo mugitutako egunak dituzten errutinak, loaren eta otorduen orduak, egindakotzat markatzen dituzun zereginen benetako denbora (estimazioak hobetzeko soilik) eta zuk konektatutako beste aplikazioetatik jasotzen dituzun denbora-eskaerak, hala nola Lunibù: horietatik aplikazioak hasiera, iraupena, arrazoia eta bidaltzaile-aplikazioa soilik jasotzen eta gordetzen ditu, inoiz ez osasun-datuak. Zereginen izenburuetan ez idaztea gomendatzen dugu osasun-datuak edo beste pertsonen datuak. b) Ezarpenak (hizkuntza, gaia, baimen-aukerak). c) Eskaeraren datu teknikoak (IP helbidea, nabigatzailea, data eta ordua), aplikazioa ostatatzen duen zerbitzuak edozein webgunek bezala jasotzen dituenak."
+    ],
+    [
+      "h",
+      "3. Non gordetzen diren",
+      "dove"
+    ],
+    [
+      "p",
+      "Datuak gailu honetako nabigatzailearen biltegian (localStorage) geratzen dira. Biltegi hau aukeratu duzun aplikazioak funtziona dezan soilik erabiltzen da eta ez zu jarraitzeko, beraz ez du baimenik behar (2002/58/EE Zuzentarauaren 5.3 artikulua; Italian, Pribatutasun Kodearen 122. artikulua). Aplikazioak ez du cookierik erabiltzen."
+    ],
+    [
+      "h",
+      "4. Helburuak eta oinarri juridikoak",
+      "finalita"
+    ],
+    [
+      "p",
+      "a) Aplikazioa funtzionatzea: erabilera-baldintzak onartzean eskatzen duzun zerbitzua da (DBEOren 6.1.b art.). b) Webgunea argitaratzea eta babestea (ostatatzailearen erregistro teknikoak): hornitzailearen interes legitimoa (DBEOren 6.1.f art.). c) Erabilera-estatistika anonimoak, zure baimenarekin soilik (DBEOren 6.1.a art.): «irekiera» edo «funtzio erabilia» bezalako gertaerak zenbatzen dituzte, cookierik edo identifikatzailerik gabe."
+    ],
+    [
+      "h",
+      "5. Nork jaso ditzakeen datuak",
+      "destinatari"
+    ],
+    [
+      "p",
+      "Ez da daturik saltzen ezta garatzaileari jakinarazten ere. Datu teknikoak hornitzaile hauetara soilik hel daitezke, bakoitzaren pribatutasun-oharraren arabera arduradun independenteak: GitHub (Microsoft), aplikazioa GitHub Pages-en ostatatzen duena eta segurtasunagatik bisitarien IP helbideak erregistratzen dituena; GoatCounter, estatistikak onartzen badituzu soilik, bere pribatutasun-oharraren arabera cookierik erabiltzen ez duena, IP helbideak gordetzen ez dituena, zerbitzariak Europar Batasunean dituena eta hirugarrenekin datuak partekatzen ez dituena. Gaur aplikazioak ez du beste zerbitzurik erabiltzen: egutegiak eta hodeiko gordetzea, iristean, hemen deskribatuko dira aktibatu aurretik."
+    ],
+    [
+      "h",
+      "6. Europar Batasunetik kanpoko transferentziak",
+      "trasferimenti"
+    ],
+    [
+      "p",
+      "GitHub-ek datu teknikoak Estatu Batuetan tratatu ditzake. Bere pribatutasun-oharraren arabera, transferentziak EB-AEB egokitasun-erabakian (Data Privacy Framework, (EB) 2023/1795 Erabakia) edo Europako Batzordearen kontratu-klausula tipoetan oinarritzen dira (DBEOren 45. eta 46. artikuluak)."
+    ],
+    [
+      "h",
+      "7. Zenbat denboran",
+      "conservazione"
+    ],
+    [
+      "p",
+      "Gailuko datuak aplikazioan ezabatu arte edo nabigatzailean guneko datuak garbitu arte geratzen dira. Garatzaileak ez du ezer gordetzen. Hornitzaileen erregistro teknikoek beren pribatutasun-oharretako epeak jarraitzen dituzte."
+    ],
+    [
+      "h",
+      "8. Zure eskubideak",
+      "diritti"
+    ],
+    [
+      "p",
+      "DBEOren 15. eta 22. artikuluen artean ezarritako eskubideak dituzu: sarbidea, zuzenketa, ezabatzea, murriztea, eramangarritasuna eta aurkakotasuna. Gailuko datuetarako zuzenean aplikazioan baliatzen dituzu (editatu, esportatu, ezabatu); hornitzaileek dituzten datuetarako, jo haiengana. Estatistiketarako baimena noiznahi kendu dezakezu Ezarpenetan, aplikazioaren erabilera eragin gabe. Erreklamazioa aurkez dezakezu bizi zaren edo lan egiten duzun herrialdeko kontrol-agintaritzaren aurrean (Italian, Garante per la protezione dei dati personali, garanteprivacy.it). Europar Batasunetik kanpo, zure herrialdeko legearen araberako baliokide diren eskubideak dituzu, adibidez Erresuma Batuan (UK GDPR), Suitzan (LPD) edo Brasilen (LGPD)."
+    ],
+    [
+      "h",
+      "9. Betebeharra eta erabaki automatizatuak",
+      "obbligo"
+    ],
+    [
+      "p",
+      "Ez zaude inolako daturik sartzera behartuta. Aplikazioak ez du zuri buruzko ondorio juridikoak sortzen dituen erabaki automatizaturik hartzen (DBEOren 22. art.)."
+    ],
+    [
+      "h",
+      "10. Segurtasuna",
+      "sicurezza"
+    ],
+    [
+      "p",
+      "Datuak zure gailua eta nabigatzailea erabil dezakeen edonorentzat eskuragarri daude. Babestu gailua pantaila-blokeoarekin, ez erabili aplikazioa partekatutako gailuetan eta gorde seguru esportatutako kopiak."
+    ],
+    [
+      "h",
+      "11. Adingabeak",
+      "minori"
+    ],
+    [
+      "p",
+      "Aplikazioa ez dago bereziki adingabeentzat pentsatuta eta ez du adina eskatzen. Bere herrialdeko adostasun digitalerako adinetik behera (Italian 14), aukerako estatistikak gurasoaren baimenarekin soilik aktiba daitezke."
+    ],
+    [
+      "h",
+      "12. Aldaketak",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Ohar hau aldatzen bada, aplikazioak berriro erakusten dizu eta jarraitu aurretik onartzeko eskatzen dizu."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Xedea eta onarpena",
+      "oggetto"
+    ],
+    [
+      "p",
+      "Baldintza hauek Scattotto aplikazioaren erabilera arautzen dute, Marketto-k («garatzailea») doan eskaintzen duena. Aplikazioa erabiliz, irakurri eta onartu dituzula berresten duzu; onartzen ez badituzu, ez erabili."
+    ],
+    [
+      "h",
+      "2. Lizentzia",
+      "licenza"
+    ],
+    [
+      "p",
+      "Kodea kode irekikoa da, PolyForm Noncommercial 1.0.0 lizentziapean (github.com/Marketto/scattotto). Aplikazioaren erabilera doakoa da eta ez du izen-ematerik behar."
+    ],
+    [
+      "h",
+      "3. Baimendutako erabilera",
+      "uso"
+    ],
+    [
+      "p",
+      "Erabili aplikazioa legez. Zu zara erantzule egiten duzun erabileraz eta sartzen dituzun datuez, beste pertsonenak barne: sartu itzazu soilik horretarako eskubidea baduzu."
+    ],
+    [
+      "h",
+      "4. Aholkularitzarik ez",
+      "consulenza"
+    ],
+    [
+      "p",
+      "Emaitzak, iradokizunak eta maskotaren esaldiak informatiboak dira soilik eta ez dute profesional baten ordezkorik. Aplikazioarekin hartutako erabakiak zureak dira."
+    ],
+    [
+      "h",
+      "5. Hirugarrenen zerbitzuak",
+      "servizi"
+    ],
+    [
+      "p",
+      "Aukerako kanpo-zerbitzuak (adibidez hodei bat) beren baldintzen mende daude; sarbidea, gakoak eta hornitzaileek kobra ditzaketen kostuak zure ardura dira."
+    ],
+    [
+      "h",
+      "6. Babeskopiak",
+      "copie"
+    ],
+    [
+      "p",
+      "Datuak gal daitezke, adibidez nabigatzailearen datuak garbitzean edo gailuaren matxura baten ondorioz. Esportatu aldizka babeskopia bat horretarako funtzioarekin."
+    ],
+    [
+      "h",
+      "7. Erabilgarritasuna eta eguneraketak",
+      "disponibilita"
+    ],
+    [
+      "p",
+      "Aplikazioa bere kasa eguneratzen da. Garatzaileak noiznahi alda, etenarazi edo eten dezake; ez da bermatzen beti eskuragarri egongo denik edo gailu guztiekin bateragarria izango denik."
+    ],
+    [
+      "h",
+      "8. Bermerik eza",
+      "garanzie"
+    ],
+    [
+      "p",
+      "Aplikazioa «dagoen bezala» eta «eskuragarri dagoen heinean» eskaintzen da, inolako berme espliziturik edo inplizitu gabe, legeak onartzen duen neurrian."
+    ],
+    [
+      "h",
+      "9. Erantzukizunaren muga",
+      "responsabilita"
+    ],
+    [
+      "p",
+      "Legeak onartzen duen gehieneko neurrian, garatzailea ez da erantzule aplikazioaren erabileratik edo erabili ezintasunetik eratorritako kalte zuzen edo zeharkakoengatik, datu-galera, akatsak, aplikazioan oinarritutako erabakiak edo hirugarrenen zerbitzuen jarduerak barne. Klausula honek ez du mugatzen asmoz edo utzikeria astunez eragindako erantzukizuna (Italiako Kode Zibilaren 1229. artikulua), ez pertsona-kalteena, ezta legeak kontsumitzaileei aitortzen dizkien eta uko egin ezin zaien eskubideak ere."
+    ],
+    [
+      "h",
+      "10. Baldintzen aldaketak",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Baldintzak bertsio berriekin alda daitezke: aplikazioak erakusten dizkizu eta onartzen badituzu soilik jarraitu dezakezu erabiltzen; bestela, erabiltzeari utzi eta zure datuak esporta ditzakezu."
+    ],
+    [
+      "h",
+      "11. Aplikagarria den legea eta jurisdikzioa",
+      "legge"
+    ],
+    [
+      "p",
+      "Italiako legea aplikatzen da. Kontsumitzailea bazara, zure bizilekuko herrialdeko nahitaezko arauak eta zure bizileku edo egoitzako epaitegiaren jurisdikzioa mantentzen dira (Italiako 206/2005 Lege Dekretuaren 66 bis artikulua)."
+    ],
+    [
+      "h",
+      "12. Kontaktua",
+      "contatti"
+    ],
+    [
+      "p",
+      "Jakinarazpenak eta erreklamazioak: github.com/Marketto/scattotto/issues."
+    ]
+  ]
+}

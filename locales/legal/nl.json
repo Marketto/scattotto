@@ -1,0 +1,233 @@
+{
+  "title": "Privacyverklaring en gebruiksvoorwaarden van Scattotto",
+  "updated": "Versie {v}",
+  "summary": [
+    "De gegevens die je invoert blijven op dit apparaat: de ontwikkelaar ontvangt of ziet ze niet.",
+    "Geen account nodig en geen advertenties.",
+    "Anonieme gebruiksstatistieken zijn optioneel en je kunt ze op elk moment uitzetten in Instellingen.",
+    "Je gebruikt de app op eigen risico, binnen de grenzen van de wet: lees de disclaimer hieronder."
+  ],
+  "disclaimerTitle": "Disclaimer",
+  "disclaimer": "De app wordt kosteloos en “zoals hij is” aangeboden, zonder enige vorm van garantie. Door de app te installeren en op je apparaat te gebruiken, aanvaard je dat de ontwikkelaar, voor zover de wet dit toestaat, niet aansprakelijk is voor directe of indirecte schade, gegevensverlies, storingen van het apparaat of beslissingen die zijn genomen op basis van wat de app toont. Bewaar kopieën van belangrijke gegevens met de exportfunctie.",
+  "approve": "Ik keur de disclaimer uitdrukkelijk goed (artikelen 1341 en 1342 van het Italiaanse Burgerlijk Wetboek).",
+  "privacy": [
+    [
+      "h",
+      "1. Wie verantwoordelijk is",
+      "titolare"
+    ],
+    [
+      "p",
+      "Scattotto is een gratis open-sourceapp, niet-professioneel ontwikkeld door Marketto. De ontwikkelaar ontvangt, ziet of bewaart de gegevens die je invoert niet: voor deze gegevens is hij niet de verwerkingsverantwoordelijke, omdat ze op je apparaat worden verwerkt voor uitsluitend persoonlijke of huishoudelijke doeleinden (art. 2, lid 2, onder c, van Verordening (EU) 2016/679, “AVG”). De ontwikkelaar is wel de verwerkingsverantwoordelijke voor de optionele anonieme statistieken (sectie 4). Privacycontact: github.com/Marketto/scattotto/issues (een openbare pagina: plaats daar geen persoonsgegevens)."
+    ],
+    [
+      "h",
+      "2. Welke gegevens",
+      "dati"
+    ],
+    [
+      "p",
+      "a) Gegevens die je in de app invoert: taken (titel, prioriteit, geschatte tijd, soort, deadline), routines met geannuleerde of verplaatste dagen, slaap- en maaltijdtijden, de werkelijke duur van de taken die je als klaar markeert (alleen gebruikt om schattingen te verbeteren) en de tijdverzoeken die je ontvangt van andere apps die je zelf hebt gekoppeld, zoals Lunibù: daarvan ontvangt en bewaart de app alleen begin, duur, reden en verzendende app, nooit gezondheidsgegevens. We raden aan geen gezondheidsgegevens of gegevens van anderen in taaktitels te zetten. b) Instellingen (taal, thema, toestemmingskeuzes). c) Technische verzoekgegevens (IP-adres, browser, datum en tijd), die de dienst die de app host ontvangt zoals bij elke website."
+    ],
+    [
+      "h",
+      "3. Waar ze worden opgeslagen",
+      "dove"
+    ],
+    [
+      "p",
+      "De gegevens blijven in de opslag van de browser op dit apparaat (localStorage). Deze opslag wordt alleen gebruikt om de door jou gekozen app te laten werken en niet om je te volgen, dus er is geen toestemming voor nodig (art. 5, lid 3, van Richtlijn 2002/58/EG; in Italië art. 122 van de Privacywet). De app gebruikt geen cookies."
+    ],
+    [
+      "h",
+      "4. Doeleinden en rechtsgronden",
+      "finalita"
+    ],
+    [
+      "p",
+      "a) De app laten werken: het is de dienst die je vraagt door de gebruiksvoorwaarden te accepteren (art. 6, lid 1, onder b, AVG). b) De website publiceren en beveiligen (technische logs van de host): gerechtvaardigd belang van de aanbieder (art. 6, lid 1, onder f, AVG). c) Anonieme gebruiksstatistieken, alleen met je toestemming (art. 6, lid 1, onder a, AVG): ze tellen gebeurtenissen zoals “openen” of “functie gebruikt”, zonder cookies of identificatoren."
+    ],
+    [
+      "h",
+      "5. Wie gegevens kan ontvangen",
+      "destinatari"
+    ],
+    [
+      "p",
+      "Er worden geen gegevens verkocht of aan de ontwikkelaar bekendgemaakt. Technische gegevens kunnen alleen deze aanbieders bereiken, zelfstandige verwerkingsverantwoordelijken volgens hun eigen privacyverklaringen: GitHub (Microsoft), dat de app host op GitHub Pages en de IP-adressen van bezoekers om veiligheidsredenen logt; GoatCounter, alleen als je toestemming geeft voor statistieken, dat volgens zijn privacyverklaring geen cookies gebruikt, geen IP-adressen opslaat, zijn servers in de Europese Unie heeft en geen gegevens met derden deelt. Vandaag gebruikt de app geen andere diensten: agenda's en opslag in de cloud worden, wanneer ze komen, hier beschreven voordat ze worden ingeschakeld."
+    ],
+    [
+      "h",
+      "6. Doorgifte buiten de Europese Unie",
+      "trasferimenti"
+    ],
+    [
+      "p",
+      "GitHub kan technische gegevens in de Verenigde Staten verwerken. Volgens zijn privacyverklaring berusten de doorgiften op het adequaatheidsbesluit EU-VS (Data Privacy Framework, Besluit (EU) 2023/1795) of op de modelcontractbepalingen van de Europese Commissie (art. 45 en 46 AVG)."
+    ],
+    [
+      "h",
+      "7. Hoe lang",
+      "conservazione"
+    ],
+    [
+      "p",
+      "Gegevens op het apparaat blijven bestaan totdat je ze in de app verwijdert of de sitegegevens in de browser wist. De ontwikkelaar bewaart niets. De technische logs van de aanbieders volgen de termijnen in hun privacyverklaringen."
+    ],
+    [
+      "h",
+      "8. Je rechten",
+      "diritti"
+    ],
+    [
+      "p",
+      "Je hebt de rechten uit de artikelen 15 tot en met 22 AVG: inzage, rectificatie, wissing, beperking, overdraagbaarheid en bezwaar. Voor gegevens op het apparaat oefen je ze rechtstreeks in de app uit (bewerken, exporteren, verwijderen); voor gegevens die aanbieders bewaren, neem je contact met hen op. Je kunt je toestemming voor statistieken op elk moment intrekken in Instellingen, zonder dat dit je gebruik van de app beïnvloedt. Je kunt een klacht indienen bij de toezichthoudende autoriteit van het land waar je woont of werkt (in Italië de Garante per la protezione dei dati personali, garanteprivacy.it). Buiten de Europese Unie heb je de gelijkwaardige rechten volgens de wet van je land, bijvoorbeeld in het Verenigd Koninkrijk (UK GDPR), Zwitserland (FADP) of Brazilië (LGPD)."
+    ],
+    [
+      "h",
+      "9. Verplichting en geautomatiseerde besluitvorming",
+      "obbligo"
+    ],
+    [
+      "p",
+      "Je bent niet verplicht gegevens in te voeren. De app neemt geen geautomatiseerde besluiten die rechtsgevolgen voor je hebben (art. 22 AVG)."
+    ],
+    [
+      "h",
+      "10. Beveiliging",
+      "sicurezza"
+    ],
+    [
+      "p",
+      "De gegevens zijn toegankelijk voor iedereen die je apparaat en browser kan gebruiken. Beveilig het apparaat met een schermvergrendeling, gebruik de app niet op gedeelde apparaten en bewaar geëxporteerde kopieën veilig."
+    ],
+    [
+      "h",
+      "11. Kinderen",
+      "minori"
+    ],
+    [
+      "p",
+      "De app is niet specifiek ontworpen voor kinderen en vraagt niet naar de leeftijd. Beneden de leeftijd voor digitale toestemming in hun land (14 in Italië) mogen de optionele statistieken alleen met toestemming van een ouder worden ingeschakeld."
+    ],
+    [
+      "h",
+      "12. Wijzigingen",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Als deze verklaring verandert, toont de app haar opnieuw en vraagt je haar te accepteren voordat je doorgaat."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Onderwerp en aanvaarding",
+      "oggetto"
+    ],
+    [
+      "p",
+      "Deze voorwaarden regelen het gebruik van de app Scattotto, kosteloos beschikbaar gesteld door Marketto (“ontwikkelaar”). Door de app te gebruiken bevestig je dat je ze hebt gelezen en aanvaard; als je ze niet aanvaardt, gebruik de app dan niet."
+    ],
+    [
+      "h",
+      "2. Licentie",
+      "licenza"
+    ],
+    [
+      "p",
+      "De code is open source onder de licentie PolyForm Noncommercial 1.0.0 (github.com/Marketto/scattotto). Het gebruik van de app is gratis en vereist geen registratie."
+    ],
+    [
+      "h",
+      "3. Toegestaan gebruik",
+      "uso"
+    ],
+    [
+      "p",
+      "Gebruik de app rechtmatig. Je bent verantwoordelijk voor hoe je de app gebruikt en voor de gegevens die je invoert, ook gegevens over andere mensen: voer ze alleen in als je daartoe gerechtigd bent."
+    ],
+    [
+      "h",
+      "4. Geen advies",
+      "consulenza"
+    ],
+    [
+      "p",
+      "Resultaten, suggesties en zinnen van de mascotte zijn alleen ter informatie en vervangen geen professional. Beslissingen die je met de app neemt, zijn van jou."
+    ],
+    [
+      "h",
+      "5. Diensten van derden",
+      "servizi"
+    ],
+    [
+      "p",
+      "Eventuele optionele externe diensten (bijvoorbeeld een cloud) vallen onder hun eigen voorwaarden; toegang, sleutels en eventuele kosten die aanbieders in rekening brengen, zijn jouw verantwoordelijkheid."
+    ],
+    [
+      "h",
+      "6. Back-ups",
+      "copie"
+    ],
+    [
+      "p",
+      "Gegevens kunnen verloren gaan, bijvoorbeeld door het wissen van de browsergegevens of door een defect aan het apparaat. Exporteer regelmatig een back-up met de daarvoor bedoelde functie."
+    ],
+    [
+      "h",
+      "7. Beschikbaarheid en updates",
+      "disponibilita"
+    ],
+    [
+      "p",
+      "De app werkt zichzelf bij. De ontwikkelaar kan hem op elk moment wijzigen, opschorten of stopzetten; er is geen garantie dat hij altijd beschikbaar is of met elk apparaat werkt."
+    ],
+    [
+      "h",
+      "8. Geen garantie",
+      "garanzie"
+    ],
+    [
+      "p",
+      "De app wordt aangeboden “zoals hij is” en “zoals beschikbaar”, zonder enige uitdrukkelijke of stilzwijgende garantie, voor zover de wet dit toestaat."
+    ],
+    [
+      "h",
+      "9. Beperking van aansprakelijkheid",
+      "responsabilita"
+    ],
+    [
+      "p",
+      "Voor zover de wet dit toestaat, is de ontwikkelaar niet aansprakelijk voor directe of indirecte schade die voortvloeit uit het gebruik van of het niet kunnen gebruiken van de app, waaronder gegevensverlies, fouten, beslissingen genomen op basis van de app of handelingen van diensten van derden. Deze bepaling beperkt de aansprakelijkheid niet bij opzet of grove nalatigheid (art. 1229 van het Italiaanse Burgerlijk Wetboek), bij persoonlijk letsel, noch rechten die de wet aan consumenten toekent en waarvan geen afstand kan worden gedaan."
+    ],
+    [
+      "h",
+      "10. Wijzigingen van de voorwaarden",
+      "modifiche"
+    ],
+    [
+      "p",
+      "De voorwaarden kunnen met nieuwe versies veranderen: de app toont ze je en je kunt de app alleen blijven gebruiken door ze te aanvaarden; anders kun je stoppen en je gegevens exporteren."
+    ],
+    [
+      "h",
+      "11. Toepasselijk recht en bevoegde rechter",
+      "legge"
+    ],
+    [
+      "p",
+      "Italiaans recht is van toepassing. Ben je consument, dan blijven de dwingende regels van je land van verblijf en de bevoegdheid van de rechter van je woon- of verblijfplaats onverlet (art. 66-bis van het Italiaanse wetsbesluit 206/2005)."
+    ],
+    [
+      "h",
+      "12. Contact",
+      "contatti"
+    ],
+    [
+      "p",
+      "Meldingen en klachten: github.com/Marketto/scattotto/issues."
+    ]
+  ]
+}

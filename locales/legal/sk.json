@@ -1,0 +1,233 @@
+{
+  "title": "Zásady ochrany osobných údajov a podmienky používania aplikácie Scattotto",
+  "updated": "Verzia {v}",
+  "summary": [
+    "Údaje, ktoré zadáš, zostávajú v tomto zariadení: vývojár ich nedostáva ani nevidí.",
+    "Nie je potrebný účet a nie sú žiadne reklamy.",
+    "Anonymné štatistiky používania sú voliteľné a môžeš ich kedykoľvek vypnúť v Nastaveniach.",
+    "Aplikáciu používaš na vlastné riziko, v medziach zákona: prečítaj si upozornenie nižšie."
+  ],
+  "disclaimerTitle": "Vylúčenie zodpovednosti",
+  "disclaimer": "Aplikácia sa poskytuje bezplatne „tak, ako je“, bez záruky akéhokoľvek druhu. Inštaláciou a používaním na svojom zariadení súhlasíš s tým, že vývojár v rozsahu povolenom zákonom nezodpovedá za priame ani nepriame škody, stratu dát, poruchy zariadení ani rozhodnutia urobené na základe toho, čo aplikácia zobrazuje. Dôležité dáta si zálohuj pomocou funkcie exportu.",
+  "approve": "Výslovne schvaľujem vylúčenie zodpovednosti (články 1341 a 1342 talianskeho občianskeho zákonníka).",
+  "privacy": [
+    [
+      "h",
+      "1. Kto je zodpovedný",
+      "titolare"
+    ],
+    [
+      "p",
+      "Scattotto je bezplatná aplikácia s otvoreným zdrojovým kódom, ktorú vyvíja Marketto nepodnikateľsky. Vývojár nedostáva, nevidí ani neuchováva údaje, ktoré zadáš: vo vzťahu k nim nie je prevádzkovateľom, pretože sa spracúvajú vo tvojom zariadení výlučne na osobné alebo domáce účely (čl. 2 ods. 2 písm. c) nariadenia (EÚ) 2016/679, „GDPR“). Vývojár je však prevádzkovateľom voliteľných anonymných štatistík (oddiel 4). Kontakt pre ochranu súkromia: github.com/Marketto/scattotto/issues (verejná stránka: nezverejňuj tam osobné údaje)."
+    ],
+    [
+      "h",
+      "2. Aké údaje",
+      "dati"
+    ],
+    [
+      "p",
+      "a) Údaje zadané v aplikácii: úlohy (názov, priorita, odhadovaný čas, druh, termín), rutiny so zrušenými alebo presunutými dňami, časy spánku a jedál, skutočný čas úloh označených ako hotové (používa sa len na zlepšenie odhadov) a žiadosti o čas prijaté z iných aplikácií, ktoré si sám/sama prepojil/a, napríklad Lunibù: z nich aplikácia prijíma a uchováva len začiatok, dĺžku, dôvod a odosielajúcu aplikáciu, nikdy údaje o zdraví. Odporúčame nepísať do názvov úloh údaje o zdraví ani údaje o iných ľuďoch. b) Nastavenia (jazyk, motív, voľby súhlasov). c) Technické údaje požiadavky (IP adresa, prehliadač, dátum a čas), ktoré služba hostujúca aplikáciu prijíma ako pri každom webe."
+    ],
+    [
+      "h",
+      "3. Kde sú uložené",
+      "dove"
+    ],
+    [
+      "p",
+      "Údaje zostávajú v úložisku prehliadača v tomto zariadení (localStorage). Toto úložisko slúži len na fungovanie aplikácie, ktorú si si vybral/a, a nie na sledovanie, takže nevyžaduje súhlas (čl. 5 ods. 3 smernice 2002/58/ES; v Taliansku čl. 122 Kódexu ochrany osobných údajov). Aplikácia nepoužíva cookies."
+    ],
+    [
+      "h",
+      "4. Účely a právne základy",
+      "finalita"
+    ],
+    [
+      "p",
+      "a) Fungovanie aplikácie: ide o službu, ktorú požaduješ prijatím podmienok používania (čl. 6 ods. 1 písm. b) GDPR). b) Zverejnenie a zabezpečenie webu (technické logy hostingu): oprávnený záujem poskytovateľa (čl. 6 ods. 1 písm. f) GDPR). c) Anonymné štatistiky používania, iba s tvojím súhlasom (čl. 6 ods. 1 písm. a) GDPR): počítajú udalosti, ako je „otvorenie“ alebo „použitie funkcie“, bez cookies a identifikátorov."
+    ],
+    [
+      "h",
+      "5. Kto môže údaje získať",
+      "destinatari"
+    ],
+    [
+      "p",
+      "Žiadne údaje sa nepredávajú ani nesprístupňujú vývojárovi. Technické údaje môžu získať len títo poskytovatelia, samostatní prevádzkovatelia podľa vlastných zásad ochrany osobných údajov: GitHub (Microsoft), ktorý hostuje aplikáciu na GitHub Pages a z bezpečnostných dôvodov zaznamenáva IP adresy návštevníkov; GoatCounter, iba ak súhlasíš so štatistikami, ktorý podľa svojich zásad nepoužíva cookies, neukladá IP adresy, má servery v Európskej únii a nezdieľa údaje s tretími stranami. Aplikácia dnes nepoužíva žiadne iné služby: kalendáre a ukladanie do cloudu budú, keď prídu, popísané tu pred ich zapnutím."
+    ],
+    [
+      "h",
+      "6. Prenosy mimo Európskej únie",
+      "trasferimenti"
+    ],
+    [
+      "p",
+      "GitHub môže spracúvať technické údaje v Spojených štátoch. Podľa jeho zásad ochrany osobných údajov sa prenosy opierajú o rozhodnutie o primeranosti EÚ–USA (Data Privacy Framework, rozhodnutie (EÚ) 2023/1795) alebo o štandardné zmluvné doložky Európskej komisie (čl. 45 a 46 GDPR)."
+    ],
+    [
+      "h",
+      "7. Ako dlho",
+      "conservazione"
+    ],
+    [
+      "p",
+      "Údaje v zariadení zostávajú, kým ich nezmažeš v aplikácii alebo nevymažeš dáta stránky v prehliadači. Vývojár neuchováva nič. Technické logy poskytovateľov sa riadia lehotami uvedenými v ich zásadách ochrany osobných údajov."
+    ],
+    [
+      "h",
+      "8. Tvoje práva",
+      "diritti"
+    ],
+    [
+      "p",
+      "Máš práva podľa čl. 15 až 22 GDPR: prístup, opravu, vymazanie, obmedzenie spracúvania, prenosnosť a námietku. Pri údajoch v zariadení ich uplatňuješ priamo v aplikácii (úprava, export, zmazanie); pri údajoch, ktoré držia poskytovatelia, sa obráť na nich. Súhlas so štatistikami môžeš kedykoľvek odvolať v Nastaveniach, bez vplyvu na používanie aplikácie. Môžeš podať sťažnosť dozornému orgánu krajiny, kde žiješ alebo pracuješ (v Taliansku Garante per la protezione dei dati personali, garanteprivacy.it; na Slovensku Úrad na ochranu osobných údajov). Mimo Európskej únie máš rovnocenné práva podľa právneho poriadku svojej krajiny, napríklad v Spojenom kráľovstve (UK GDPR), vo Švajčiarsku (FADP) alebo v Brazílii (LGPD)."
+    ],
+    [
+      "h",
+      "9. Povinnosť a automatizované rozhodnutia",
+      "obbligo"
+    ],
+    [
+      "p",
+      "Nie si povinný/povinná zadávať žiadne údaje. Aplikácia neprijíma automatizované rozhodnutia s právnymi účinkami voči tebe (čl. 22 GDPR)."
+    ],
+    [
+      "h",
+      "10. Bezpečnosť",
+      "sicurezza"
+    ],
+    [
+      "p",
+      "Údaje sú prístupné každému, kto môže používať tvoje zariadenie a prehliadač. Zabezpeč zariadenie zámkom obrazovky, nepoužívaj aplikáciu na zdieľaných zariadeniach a exportované kópie uchovávaj v bezpečí."
+    ],
+    [
+      "h",
+      "11. Deti",
+      "minori"
+    ],
+    [
+      "p",
+      "Aplikácia nie je určená osobitne deťom a nepýta sa na vek. Pod vekom digitálneho súhlasu v danej krajine (v Taliansku 14 rokov) možno voliteľné štatistiky zapnúť len so súhlasom rodiča."
+    ],
+    [
+      "h",
+      "12. Zmeny",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Ak sa tieto zásady zmenia, aplikácia ich zobrazí znova a pred pokračovaním ťa požiada o ich prijatie."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Predmet a prijatie",
+      "oggetto"
+    ],
+    [
+      "p",
+      "Tieto podmienky upravujú používanie aplikácie Scattotto, ktorú bezplatne poskytuje Marketto („vývojár“). Používaním aplikácie potvrdzuješ, že si si ich prečítal/a a prijímaš ich; ak ich neprijímaš, aplikáciu nepoužívaj."
+    ],
+    [
+      "h",
+      "2. Licencia",
+      "licenza"
+    ],
+    [
+      "p",
+      "Kód je open source pod licenciou PolyForm Noncommercial 1.0.0 (github.com/Marketto/scattotto). Používanie aplikácie je bezplatné a nevyžaduje registráciu."
+    ],
+    [
+      "h",
+      "3. Dovolené použitie",
+      "uso"
+    ],
+    [
+      "p",
+      "Používaj aplikáciu v súlade so zákonom. Zodpovedáš za spôsob používania aj za zadané údaje, vrátane údajov o iných osobách: zadávaj ich, len ak na to máš právo."
+    ],
+    [
+      "h",
+      "4. Žiadne poradenstvo",
+      "consulenza"
+    ],
+    [
+      "p",
+      "Výsledky, návrhy a hlášky maskota majú iba informatívny charakter a nenahrádzajú odborníka. Rozhodnutia urobené pomocou aplikácie sú tvoje."
+    ],
+    [
+      "h",
+      "5. Služby tretích strán",
+      "servizi"
+    ],
+    [
+      "p",
+      "Prípadné voliteľné externé služby (napríklad cloud) sa riadia vlastnými podmienkami; prístup, kľúče a prípadné poplatky účtované poskytovateľmi idú na tvoj účet."
+    ],
+    [
+      "h",
+      "6. Zálohy",
+      "copie"
+    ],
+    [
+      "p",
+      "Dáta sa môžu stratiť, napríklad vymazaním dát prehliadača alebo poruchou zariadenia. Pravidelne exportuj zálohu pomocou príslušnej funkcie."
+    ],
+    [
+      "h",
+      "7. Dostupnosť a aktualizácie",
+      "disponibilita"
+    ],
+    [
+      "p",
+      "Aplikácia sa aktualizuje sama. Vývojár ju môže kedykoľvek zmeniť, pozastaviť alebo ukončiť; nezaručuje sa, že bude vždy dostupná alebo kompatibilná s každým zariadením."
+    ],
+    [
+      "h",
+      "8. Bez záruky",
+      "garanzie"
+    ],
+    [
+      "p",
+      "Aplikácia sa poskytuje „tak, ako je“ a „ako je dostupná“, bez záruky akéhokoľvek druhu, výslovnej ani predpokladanej, v rozsahu povolenom zákonom."
+    ],
+    [
+      "h",
+      "9. Obmedzenie zodpovednosti",
+      "responsabilita"
+    ],
+    [
+      "p",
+      "V najširšom rozsahu povolenom zákonom vývojár nezodpovedá za priame ani nepriame škody vzniknuté používaním aplikácie alebo nemožnosťou ju používať, vrátane straty dát, chýb, rozhodnutí urobených na základe aplikácie alebo konania služieb tretích strán. Toto ustanovenie neobmedzuje zodpovednosť za úmyselné konanie alebo hrubú nedbanlivosť (čl. 1229 talianskeho občianskeho zákonníka), za ujmu na zdraví ani práva, ktoré zákon priznáva spotrebiteľom a ktorých sa nemožno vzdať."
+    ],
+    [
+      "h",
+      "10. Zmeny podmienok",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Podmienky sa môžu meniť s novými verziami: aplikácia ich zobrazí a v používaní môžeš pokračovať, len ak ich prijmeš; inak môžeš prestať a exportovať svoje dáta."
+    ],
+    [
+      "h",
+      "11. Rozhodné právo a príslušnosť",
+      "legge"
+    ],
+    [
+      "p",
+      "Použije sa talianske právo. Ak si spotrebiteľ, zostávajú nedotknuté kogentné ustanovenia krajiny tvojho bydliska a príslušnosť súdu miesta tvojho bydliska alebo pobytu (čl. 66-bis talianskeho legislatívneho dekrétu 206/2005)."
+    ],
+    [
+      "h",
+      "12. Kontakt",
+      "contatti"
+    ],
+    [
+      "p",
+      "Hlásenia a sťažnosti: github.com/Marketto/scattotto/issues."
+    ]
+  ]
+}

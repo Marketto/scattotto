@@ -1,0 +1,233 @@
+{
+  "title": "Nota de confidențialitate și termenii de utilizare Scattotto",
+  "updated": "Versiunea {v}",
+  "summary": [
+    "Datele pe care le introduci rămân pe acest dispozitiv: dezvoltatorul nu le primește și nu le vede.",
+    "Nu ai nevoie de cont și nu există reclame.",
+    "Statisticile anonime de utilizare sunt opționale și le poți dezactiva oricând din Setări.",
+    "Folosești aplicația pe propria răspundere, în limitele legii: citește declinarea de responsabilitate de mai jos."
+  ],
+  "disclaimerTitle": "Declinarea responsabilității",
+  "disclaimer": "Aplicația este oferită gratuit, „ca atare”, fără garanții de niciun fel. Instalând-o și folosind-o pe dispozitivul tău, accepți că, în măsura permisă de lege, dezvoltatorul nu răspunde pentru daune directe sau indirecte, pierderea datelor, defecțiuni ale dispozitivului sau decizii luate pe baza celor afișate de aplicație. Păstrează copii ale datelor importante cu funcția de export.",
+  "approve": "Aprob în mod specific declinarea responsabilității (articolele 1341 și 1342 din Codul civil italian).",
+  "privacy": [
+    [
+      "h",
+      "1. Cine este responsabil",
+      "titolare"
+    ],
+    [
+      "p",
+      "Scattotto este o aplicație gratuită și open source, dezvoltată de Marketto în regim neprofesional. Dezvoltatorul nu primește, nu vede și nu păstrează datele pe care le introduci: pentru aceste date dezvoltatorul nu este operator, deoarece ele sunt prelucrate pe dispozitivul tău în scopuri exclusiv personale sau domestice (art. 2 alin. (2) lit. (c) din Regulamentul (UE) 2016/679, „GDPR”). Dezvoltatorul este însă operator pentru statisticile anonime opționale (secțiunea 4). Contact pentru confidențialitate: github.com/Marketto/scattotto/issues (pagină publică: nu publica acolo date personale)."
+    ],
+    [
+      "h",
+      "2. Ce date",
+      "dati"
+    ],
+    [
+      "p",
+      "a) Datele introduse în aplicație: sarcini (titlu, prioritate, timp estimat, tip, termen), rutine cu zile anulate sau mutate, orele de somn și de masă, timpul real al sarcinilor marcate ca terminate (folosit doar pentru a îmbunătăți estimările) și cererile de timp primite de la alte aplicații pe care le-ai conectat chiar tu, precum Lunibù: din acestea aplicația primește și păstrează doar începutul, durata, motivul și aplicația expeditoare, niciodată date de sănătate. Recomandăm să nu scrii date de sănătate sau date ale altor persoane în titlurile sarcinilor. b) Setări (limbă, temă, opțiuni de consimțământ). c) Date tehnice ale cererii (adresa IP, browser, data și ora), pe care serviciul care găzduiește aplicația le primește ca orice site web."
+    ],
+    [
+      "h",
+      "3. Unde sunt stocate",
+      "dove"
+    ],
+    [
+      "p",
+      "Datele rămân în spațiul de stocare al browserului de pe acest dispozitiv (localStorage). Acest spațiu este folosit doar pentru a face să funcționeze aplicația aleasă de tine și nu pentru a te urmări, deci nu necesită consimțământ (art. 5 alin. (3) din Directiva 2002/58/CE; în Italia art. 122 din Codul privind protecția datelor). Aplicația nu folosește cookie-uri."
+    ],
+    [
+      "h",
+      "4. Scopuri și temeiuri juridice",
+      "finalita"
+    ],
+    [
+      "p",
+      "a) Funcționarea aplicației: este serviciul pe care îl soliciți acceptând termenii de utilizare (art. 6 alin. (1) lit. (b) GDPR). b) Publicarea și securizarea site-ului (jurnalele tehnice ale găzduirii): interesul legitim al furnizorului (art. 6 alin. (1) lit. (f) GDPR). c) Statistici anonime de utilizare, doar cu consimțământul tău (art. 6 alin. (1) lit. (a) GDPR): numără evenimente precum „deschidere” sau „funcție folosită”, fără cookie-uri sau identificatori."
+    ],
+    [
+      "h",
+      "5. Cine poate primi date",
+      "destinatari"
+    ],
+    [
+      "p",
+      "Nicio dată nu este vândută sau comunicată dezvoltatorului. Datele tehnice pot ajunge doar la următorii furnizori, operatori independenți conform propriilor note de confidențialitate: GitHub (Microsoft), care găzduiește aplicația pe GitHub Pages și înregistrează adresele IP ale vizitatorilor din motive de securitate; GoatCounter, doar dacă îți dai consimțământul pentru statistici, care, conform notei sale de confidențialitate, nu folosește cookie-uri, nu stochează adrese IP, are serverele în Uniunea Europeană și nu transmite date către terți. În prezent aplicația nu folosește alte servicii: calendarele și salvarea în cloud, când vor fi disponibile, vor fi descrise aici înainte de a fi activate."
+    ],
+    [
+      "h",
+      "6. Transferuri în afara Uniunii Europene",
+      "trasferimenti"
+    ],
+    [
+      "p",
+      "GitHub poate prelucra date tehnice în Statele Unite. Conform notei sale de confidențialitate, transferurile se bazează pe decizia de adecvare UE-SUA (Cadrul de confidențialitate a datelor, Decizia (UE) 2023/1795) sau pe clauzele contractuale standard ale Comisiei Europene (art. 45 și 46 GDPR)."
+    ],
+    [
+      "h",
+      "7. Cât timp",
+      "conservazione"
+    ],
+    [
+      "p",
+      "Datele de pe dispozitiv rămân până le ștergi din aplicație sau golești datele site-ului din browser. Dezvoltatorul nu păstrează nimic. Jurnalele tehnice ale furnizorilor respectă perioadele din notele lor de confidențialitate."
+    ],
+    [
+      "h",
+      "8. Drepturile tale",
+      "diritti"
+    ],
+    [
+      "p",
+      "Ai drepturile prevăzute la articolele 15–22 GDPR: acces, rectificare, ștergere, restricționare, portabilitate și opoziție. Pentru datele de pe dispozitiv le exerciți direct în aplicație (modificare, export, ștergere); pentru datele deținute de furnizori, contactează-i pe aceștia. Poți retrage oricând consimțământul pentru statistici din Setări, fără a afecta utilizarea aplicației. Poți depune o plângere la autoritatea de supraveghere din țara în care locuiești sau lucrezi (în Italia Garante per la protezione dei dati personali, garanteprivacy.it). În afara Uniunii Europene ai drepturi echivalente conform legii țării tale, de exemplu în Regatul Unit (UK GDPR), Elveția (FADP) sau Brazilia (LGPD)."
+    ],
+    [
+      "h",
+      "9. Obligația și deciziile automatizate",
+      "obbligo"
+    ],
+    [
+      "p",
+      "Nu ești obligat să introduci date. Aplicația nu ia decizii automatizate care produc efecte juridice asupra ta (art. 22 GDPR)."
+    ],
+    [
+      "h",
+      "10. Securitate",
+      "sicurezza"
+    ],
+    [
+      "p",
+      "Datele sunt accesibile oricui poate folosi dispozitivul și browserul tău. Protejează dispozitivul cu blocare de ecran, nu folosi aplicația pe dispozitive partajate și păstrează în siguranță copiile exportate."
+    ],
+    [
+      "h",
+      "11. Minori",
+      "minori"
+    ],
+    [
+      "p",
+      "Aplicația nu este concepută special pentru copii și nu cere vârsta. Sub vârsta consimțământului digital din țara lor (14 ani în Italia), statisticile opționale pot fi activate doar cu consimțământul unui părinte."
+    ],
+    [
+      "h",
+      "12. Modificări",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Dacă această notă se modifică, aplicația o afișează din nou și îți cere să o accepți înainte de a continua."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Obiect și acceptare",
+      "oggetto"
+    ],
+    [
+      "p",
+      "Acești termeni reglementează utilizarea aplicației Scattotto, pusă gratuit la dispoziție de Marketto („dezvoltatorul”). Folosind aplicația confirmi că i-ai citit și i-ai acceptat; dacă nu îi accepți, nu o folosi."
+    ],
+    [
+      "h",
+      "2. Licență",
+      "licenza"
+    ],
+    [
+      "p",
+      "Codul este open source sub licența PolyForm Noncommercial 1.0.0 (github.com/Marketto/scattotto). Utilizarea aplicației este gratuită și nu necesită înregistrare."
+    ],
+    [
+      "h",
+      "3. Utilizare permisă",
+      "uso"
+    ],
+    [
+      "p",
+      "Folosește aplicația în mod legal. Ești responsabil pentru modul în care o folosești și pentru datele introduse, inclusiv cele despre alte persoane: introdu-le doar dacă ai dreptul să o faci."
+    ],
+    [
+      "h",
+      "4. Fără consultanță",
+      "consulenza"
+    ],
+    [
+      "p",
+      "Rezultatele, sugestiile și frazele mascotei au doar scop informativ și nu înlocuiesc un specialist. Deciziile luate folosind aplicația îți aparțin."
+    ],
+    [
+      "h",
+      "5. Servicii ale terților",
+      "servizi"
+    ],
+    [
+      "p",
+      "Eventualele servicii externe opționale (de exemplu un cloud) sunt reglementate de propriii termeni; accesul, cheile și eventualele costuri percepute de furnizori sunt responsabilitatea ta."
+    ],
+    [
+      "h",
+      "6. Copii de rezervă",
+      "copie"
+    ],
+    [
+      "p",
+      "Datele se pot pierde, de exemplu prin golirea datelor browserului sau printr-o defecțiune a dispozitivului. Exportă periodic o copie de rezervă cu funcția dedicată."
+    ],
+    [
+      "h",
+      "7. Disponibilitate și actualizări",
+      "disponibilita"
+    ],
+    [
+      "p",
+      "Aplicația se actualizează singură. Dezvoltatorul o poate modifica, suspenda sau opri oricând; nu se garantează că este mereu disponibilă sau compatibilă cu orice dispozitiv."
+    ],
+    [
+      "h",
+      "8. Fără garanții",
+      "garanzie"
+    ],
+    [
+      "p",
+      "Aplicația este oferită „ca atare” și „în funcție de disponibilitate”, fără garanții de niciun fel, exprese sau implicite, în măsura permisă de lege."
+    ],
+    [
+      "h",
+      "9. Limitarea răspunderii",
+      "responsabilita"
+    ],
+    [
+      "p",
+      "În măsura maximă permisă de lege, dezvoltatorul nu răspunde pentru daune directe sau indirecte rezultate din utilizarea sau imposibilitatea de a utiliza aplicația, inclusiv pierderea datelor, erori, decizii luate pe baza aplicației sau acțiuni ale serviciilor terților. Această clauză nu limitează răspunderea pentru dol sau culpă gravă (art. 1229 din Codul civil italian), pentru vătămări corporale sau drepturile pe care legea le acordă consumatorilor și la care nu se poate renunța."
+    ],
+    [
+      "h",
+      "10. Modificarea termenilor",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Termenii se pot modifica cu versiuni noi: aplicația ți le arată și poți continua s-o folosești doar acceptându-i; altfel poți înceta și îți poți exporta datele."
+    ],
+    [
+      "h",
+      "11. Legea aplicabilă și jurisdicția",
+      "legge"
+    ],
+    [
+      "p",
+      "Se aplică legea italiană. Dacă ești consumator, rămân neafectate normele imperative ale țării tale de reședință și competența instanței de la locul reședinței sau domiciliului tău (art. 66-bis din Decretul legislativ italian 206/2005)."
+    ],
+    [
+      "h",
+      "12. Contact",
+      "contatti"
+    ],
+    [
+      "p",
+      "Sesizări și reclamații: github.com/Marketto/scattotto/issues."
+    ]
+  ]
+}

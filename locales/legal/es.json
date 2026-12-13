@@ -1,0 +1,233 @@
+{
+  "title": "Aviso de privacidad y condiciones de uso de Scattotto",
+  "updated": "Versión {v}",
+  "summary": [
+    "Los datos que introduces se quedan en este dispositivo: el desarrollador no los recibe ni los ve.",
+    "No hace falta cuenta y no hay anuncios.",
+    "Las estadísticas de uso anónimas son opcionales y puedes desactivarlas en cualquier momento en Ajustes.",
+    "Usas la app bajo tu responsabilidad, dentro de los límites de la ley: lee el descargo de responsabilidad más abajo."
+  ],
+  "disclaimerTitle": "Descargo de responsabilidad",
+  "disclaimer": "La app se ofrece gratuitamente «tal cual», sin garantías de ningún tipo. Al instalarla y usarla en tu dispositivo aceptas que, en la medida permitida por la ley, el desarrollador no responde de daños directos o indirectos, pérdida de datos, fallos del dispositivo ni decisiones tomadas a partir de lo que muestra la app. Conserva copias de los datos importantes con la función de exportación.",
+  "approve": "Apruebo expresamente el descargo de responsabilidad (artículos 1341 y 1342 del Código Civil italiano).",
+  "privacy": [
+    [
+      "h",
+      "1. Quién es el responsable",
+      "titolare"
+    ],
+    [
+      "p",
+      "Scattotto es una app gratuita y de código abierto, desarrollada por Marketto de forma no profesional. El desarrollador no recibe, ve ni conserva los datos que introduces: respecto de ellos no es responsable del tratamiento, porque se tratan en tu dispositivo con fines exclusivamente personales o domésticos (art. 2, apdo. 2, letra c, del Reglamento (UE) 2016/679, «RGPD»). Sí es responsable del tratamiento de las estadísticas anónimas opcionales (sección 4). Contacto de privacidad: github.com/Marketto/scattotto/issues (página pública: no publiques allí datos personales)."
+    ],
+    [
+      "h",
+      "2. Qué datos",
+      "dati"
+    ],
+    [
+      "p",
+      "a) Datos que introduces en la app: tareas (título, prioridad, tiempo estimado, tipo, fecha límite), rutinas con días cancelados o movidos, horarios de sueño y comidas, el tiempo real de las tareas que marcas como hechas (usado solo para mejorar las estimaciones) y las peticiones de tiempo que recibes de otras apps que tú mismo hayas conectado, como Lunibù: de ellas la app solo recibe y conserva inicio, duración, motivo y app remitente, nunca datos de salud. Recomendamos no escribir datos de salud ni datos de otras personas en los títulos de las tareas. b) Ajustes (idioma, tema, opciones de consentimiento). c) Datos técnicos de la solicitud (dirección IP, navegador, fecha y hora), que el servicio que aloja la app recibe como en cualquier sitio web."
+    ],
+    [
+      "h",
+      "3. Dónde se guardan",
+      "dove"
+    ],
+    [
+      "p",
+      "Los datos permanecen en el almacenamiento del navegador de este dispositivo (localStorage). Este almacenamiento sirve solo para que funcione la app que has elegido y no para rastrearte, por lo que no requiere consentimiento (art. 5, apdo. 3, de la Directiva 2002/58/CE; en Italia, art. 122 del Código de Privacidad). La app no usa cookies."
+    ],
+    [
+      "h",
+      "4. Fines y bases jurídicas",
+      "finalita"
+    ],
+    [
+      "p",
+      "a) Hacer funcionar la app: es el servicio que solicitas al aceptar las condiciones de uso (art. 6, apdo. 1, letra b, RGPD). b) Publicar y proteger el sitio web (registros técnicos del alojamiento): interés legítimo del proveedor (art. 6, apdo. 1, letra f, RGPD). c) Estadísticas de uso anónimas, solo con tu consentimiento (art. 6, apdo. 1, letra a, RGPD): cuentan eventos como «apertura» o «función usada», sin cookies ni identificadores."
+    ],
+    [
+      "h",
+      "5. Quién puede recibir datos",
+      "destinatari"
+    ],
+    [
+      "p",
+      "No se vende ningún dato ni se comunica al desarrollador. Los datos técnicos solo pueden llegar a estos proveedores, responsables del tratamiento independientes según sus propios avisos de privacidad: GitHub (Microsoft), que aloja la app en GitHub Pages y registra las direcciones IP de los visitantes por seguridad; GoatCounter, solo si consientes las estadísticas, que según su aviso de privacidad no usa cookies, no conserva direcciones IP, tiene sus servidores en la Unión Europea y no comparte datos con terceros. Hoy la app no usa otros servicios: los calendarios y el guardado en la nube, cuando lleguen, se describirán aquí antes de activarse."
+    ],
+    [
+      "h",
+      "6. Transferencias fuera de la Unión Europea",
+      "trasferimenti"
+    ],
+    [
+      "p",
+      "GitHub puede tratar datos técnicos en Estados Unidos. Según su aviso de privacidad, las transferencias se basan en la decisión de adecuación UE-EE. UU. (Marco de Privacidad de Datos, Decisión (UE) 2023/1795) o en las cláusulas contractuales tipo de la Comisión Europea (arts. 45 y 46 RGPD)."
+    ],
+    [
+      "h",
+      "7. Cuánto tiempo",
+      "conservazione"
+    ],
+    [
+      "p",
+      "Los datos del dispositivo permanecen hasta que los eliminas en la app o borras los datos del sitio en el navegador. El desarrollador no conserva nada. Los registros técnicos de los proveedores siguen los plazos de sus avisos de privacidad."
+    ],
+    [
+      "h",
+      "8. Tus derechos",
+      "diritti"
+    ],
+    [
+      "p",
+      "Tienes los derechos de los artículos 15 a 22 del RGPD: acceso, rectificación, supresión, limitación, portabilidad y oposición. Para los datos del dispositivo los ejerces directamente en la app (editar, exportar, eliminar); para los datos en poder de los proveedores, dirígete a ellos. Puedes retirar el consentimiento a las estadísticas en cualquier momento en Ajustes, sin que ello afecte a tu uso de la app. Puedes presentar una reclamación ante la autoridad de control del país donde vives o trabajas (en Italia, el Garante per la protezione dei dati personali, garanteprivacy.it). Fuera de la Unión Europea tienes los derechos equivalentes según la ley de tu país, por ejemplo en el Reino Unido (UK GDPR), Suiza (LPD) o Brasil (LGPD)."
+    ],
+    [
+      "h",
+      "9. Obligación y decisiones automatizadas",
+      "obbligo"
+    ],
+    [
+      "p",
+      "No estás obligado a introducir ningún dato. La app no toma decisiones automatizadas que produzcan efectos jurídicos sobre ti (art. 22 RGPD)."
+    ],
+    [
+      "h",
+      "10. Seguridad",
+      "sicurezza"
+    ],
+    [
+      "p",
+      "Los datos son accesibles para cualquiera que pueda usar tu dispositivo y tu navegador. Protege el dispositivo con bloqueo de pantalla, no uses la app en dispositivos compartidos y guarda las copias exportadas en lugar seguro."
+    ],
+    [
+      "h",
+      "11. Menores",
+      "minori"
+    ],
+    [
+      "p",
+      "La app no está pensada específicamente para menores y no pregunta la edad. Por debajo de la edad de consentimiento digital de su país (14 años en Italia), las estadísticas opcionales solo pueden activarse con el consentimiento de un progenitor."
+    ],
+    [
+      "h",
+      "12. Cambios",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Si este aviso cambia, la app te lo muestra de nuevo y te pide aceptarlo antes de continuar."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Objeto y aceptación",
+      "oggetto"
+    ],
+    [
+      "p",
+      "Estas condiciones regulan el uso de la app Scattotto, puesta a disposición gratuitamente por Marketto («desarrollador»). Al usar la app confirmas que las has leído y aceptado; si no las aceptas, no uses la app."
+    ],
+    [
+      "h",
+      "2. Licencia",
+      "licenza"
+    ],
+    [
+      "p",
+      "El código es de código abierto bajo la licencia PolyForm Noncommercial 1.0.0 (github.com/Marketto/scattotto). Usar la app es gratuito y no requiere registro."
+    ],
+    [
+      "h",
+      "3. Uso permitido",
+      "uso"
+    ],
+    [
+      "p",
+      "Usa la app de forma lícita. Eres responsable del uso que hagas de ella y de los datos que introduzcas, incluidos los de otras personas: introdúcelos solo si tienes derecho a ello."
+    ],
+    [
+      "h",
+      "4. Sin asesoramiento",
+      "consulenza"
+    ],
+    [
+      "p",
+      "Los resultados, sugerencias y frases de la mascota son meramente informativos y no sustituyen a un profesional. Las decisiones que tomes con la app son tuyas."
+    ],
+    [
+      "h",
+      "5. Servicios de terceros",
+      "servizi"
+    ],
+    [
+      "p",
+      "Los servicios externos opcionales (por ejemplo, una nube) se rigen por sus propias condiciones; el acceso, las claves y los posibles costes cobrados por los proveedores son responsabilidad tuya."
+    ],
+    [
+      "h",
+      "6. Copias de seguridad",
+      "copie"
+    ],
+    [
+      "p",
+      "Los datos pueden perderse, por ejemplo al borrar los datos del navegador o por un fallo del dispositivo. Exporta periódicamente una copia de seguridad con la función correspondiente."
+    ],
+    [
+      "h",
+      "7. Disponibilidad y actualizaciones",
+      "disponibilita"
+    ],
+    [
+      "p",
+      "La app se actualiza sola. El desarrollador puede modificarla, suspenderla o dejar de ofrecerla en cualquier momento; no se garantiza que esté siempre disponible ni que sea compatible con todos los dispositivos."
+    ],
+    [
+      "h",
+      "8. Sin garantía",
+      "garanzie"
+    ],
+    [
+      "p",
+      "La app se ofrece «tal cual» y «según disponibilidad», sin garantías de ningún tipo, expresas o implícitas, en la medida permitida por la ley."
+    ],
+    [
+      "h",
+      "9. Limitación de responsabilidad",
+      "responsabilita"
+    ],
+    [
+      "p",
+      "En la máxima medida permitida por la ley, el desarrollador no responde de los daños directos o indirectos derivados del uso o de la imposibilidad de usar la app, incluidos pérdida de datos, errores, decisiones tomadas a partir de la app o actos de servicios de terceros. Esta cláusula no limita la responsabilidad por dolo o culpa grave (art. 1229 del Código Civil italiano), por daños personales, ni los derechos que la ley reconoce a los consumidores y que no pueden renunciarse."
+    ],
+    [
+      "h",
+      "10. Cambios en las condiciones",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Las condiciones pueden cambiar con nuevas versiones: la app te las muestra y solo puedes seguir usándola aceptándolas; de lo contrario, puedes dejar de usarla y exportar tus datos."
+    ],
+    [
+      "h",
+      "11. Ley aplicable y jurisdicción",
+      "legge"
+    ],
+    [
+      "p",
+      "Se aplica la ley italiana. Si eres consumidor, siguen vigentes las normas imperativas de tu país de residencia y la competencia del tribunal de tu lugar de residencia o domicilio (art. 66-bis del Decreto Legislativo italiano 206/2005)."
+    ],
+    [
+      "h",
+      "12. Contacto",
+      "contatti"
+    ],
+    [
+      "p",
+      "Avisos y reclamaciones: github.com/Marketto/scattotto/issues."
+    ]
+  ]
+}

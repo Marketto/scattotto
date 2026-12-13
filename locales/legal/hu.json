@@ -1,0 +1,233 @@
+{
+  "title": "A Scattotto adatvédelmi tájékoztatója és felhasználási feltételei",
+  "updated": "{v} verzió",
+  "summary": [
+    "Az általad megadott adatok ezen az eszközön maradnak: a fejlesztő nem kapja meg és nem látja őket.",
+    "Nincs szükség fiókra, és nincsenek hirdetések.",
+    "A névtelen használati statisztika választható, és a Beállításokban bármikor kikapcsolhatod.",
+    "Az alkalmazást saját felelősségedre használod, a jog által megengedett keretek között: olvasd el az alábbi felelősségkizárást."
+  ],
+  "disclaimerTitle": "Felelősségkizárás",
+  "disclaimer": "Az alkalmazást ingyenesen, „adott állapotában” bocsátjuk rendelkezésre, bármilyen jellegű jótállás nélkül. Az alkalmazás eszközödre telepítésével és használatával elfogadod, hogy a fejlesztő a jog által megengedett mértékben nem felel a közvetlen vagy közvetett károkért, az adatvesztésért, az eszköz meghibásodásáért, illetve az alkalmazás által megjelenített információk alapján hozott döntésekért. A fontos adatokról az exportálás funkcióval készíts másolatot.",
+  "approve": "Külön jóváhagyom a felelősségkizárást (az olasz Polgári Törvénykönyv 1341. és 1342. cikke).",
+  "privacy": [
+    [
+      "h",
+      "1. Ki a felelős",
+      "titolare"
+    ],
+    [
+      "p",
+      "A Scattotto egy ingyenes, nyílt forráskódú alkalmazás, amelyet a Marketto nem hivatásszerűen fejleszt. A fejlesztő nem kapja meg, nem látja és nem őrzi az általad megadott adatokat: ezen adatok tekintetében a fejlesztő nem adatkezelő, mert azokat kizárólag személyes vagy háztartási célból, az eszközödön kezelik (az (EU) 2016/679 rendelet („GDPR”) 2. cikk (2) bekezdésének c) pontja). A fejlesztő ugyanakkor adatkezelő a választható névtelen statisztika tekintetében (4. szakasz). Adatvédelmi kapcsolat: github.com/Marketto/scattotto/issues (nyilvános oldal: ne tegyél közzé ott személyes adatot)."
+    ],
+    [
+      "h",
+      "2. Milyen adatok",
+      "dati"
+    ],
+    [
+      "p",
+      "a) Az alkalmazásba megadott adatok: feladatok (cím, fontosság, becsült idő, típus, határidő), rutinok lemondott vagy áthelyezett napokkal, alvási és étkezési időpontok, a késznek jelölt feladatok tényleges ideje (kizárólag a becslések javítására használjuk), valamint az általad összekapcsolt más alkalmazásoktól, például a Lunibùtól kapott időkérések: ezekből az alkalmazás csak a kezdést, az időtartamot, az okot és a küldő alkalmazást fogadja és őrzi meg, egészségügyi adatot soha. Javasoljuk, hogy a feladatok címébe ne írj egészségügyi adatot vagy mások adatait. b) Beállítások (nyelv, téma, hozzájárulási döntések). c) Technikai kérési adatok (IP-cím, böngésző, dátum és idő), amelyeket az alkalmazást tároló szolgáltatás minden weboldalhoz hasonlóan megkap."
+    ],
+    [
+      "h",
+      "3. Hol tároljuk",
+      "dove"
+    ],
+    [
+      "p",
+      "Az adatok a böngésző ezen az eszközön lévő tárhelyén (localStorage) maradnak. Ezt a tárhelyet kizárólag az általad választott alkalmazás működtetésére használjuk, nem a követésedre, ezért nem igényel hozzájárulást (a 2002/58/EK irányelv 5. cikkének (3) bekezdése; Olaszországban az adatvédelmi törvénykönyv 122. cikke). Az alkalmazás nem használ sütiket."
+    ],
+    [
+      "h",
+      "4. Célok és jogalapok",
+      "finalita"
+    ],
+    [
+      "p",
+      "a) Az alkalmazás működtetése: ez az a szolgáltatás, amelyet a felhasználási feltételek elfogadásával kérsz (GDPR 6. cikk (1) bekezdés b) pont). b) A weboldal közzététele és védelme (a tárhelyszolgáltató technikai naplói): a szolgáltató jogos érdeke (GDPR 6. cikk (1) bekezdés f) pont). c) Névtelen használati statisztika, kizárólag a hozzájárulásoddal (GDPR 6. cikk (1) bekezdés a) pont): olyan eseményeket számlál, mint a „megnyitás” vagy a „funkció használata”, sütik és azonosítók nélkül."
+    ],
+    [
+      "h",
+      "5. Kik kaphatnak adatot",
+      "destinatari"
+    ],
+    [
+      "p",
+      "Adatot nem adunk el, és nem teszünk közzé a fejlesztő számára. Technikai adatokat kizárólag az alábbi szolgáltatók kaphatnak, akik a saját adatvédelmi tájékoztatójuk szerint önálló adatkezelők: a GitHub (Microsoft), amely a GitHub Pages szolgáltatáson tárolja az alkalmazást, és biztonsági okból naplózza a látogatók IP-címét; a GoatCounter, kizárólag ha hozzájárulsz a statisztikához, amely adatvédelmi tájékoztatója szerint nem használ sütiket, nem tárol IP-címeket, szerverei az Európai Unióban vannak, és nem oszt meg adatot harmadik felekkel. Jelenleg az alkalmazás más szolgáltatást nem használ: a naptárakat és a felhőmentést, ha megérkeznek, itt írjuk le a bekapcsolásuk előtt."
+    ],
+    [
+      "h",
+      "6. Az Európai Unión kívüli továbbítás",
+      "trasferimenti"
+    ],
+    [
+      "p",
+      "A GitHub technikai adatokat az Egyesült Államokban is kezelhet. Adatvédelmi tájékoztatója szerint a továbbítás az EU–USA megfelelőségi határozaton (adatvédelmi keretrendszer, (EU) 2023/1795 határozat) vagy az Európai Bizottság általános szerződési feltételein alapul (GDPR 45. és 46. cikk)."
+    ],
+    [
+      "h",
+      "7. Mennyi ideig",
+      "conservazione"
+    ],
+    [
+      "p",
+      "Az eszközön lévő adatok addig maradnak, amíg az alkalmazásban nem törlöd őket, vagy a böngészőben nem törlöd az oldal adatait. A fejlesztő semmit sem őriz. A szolgáltatók technikai naplóira az ő adatvédelmi tájékoztatóikban szereplő időtartamok vonatkoznak."
+    ],
+    [
+      "h",
+      "8. Jogaid",
+      "diritti"
+    ],
+    [
+      "p",
+      "Megilletnek a GDPR 15–22. cikkében foglalt jogok: hozzáférés, helyesbítés, törlés, korlátozás, adathordozhatóság és tiltakozás. Az eszközön lévő adatok esetében ezeket közvetlenül az alkalmazásban gyakorolhatod (szerkesztés, exportálás, törlés); a szolgáltatóknál lévő adatok esetében fordulj hozzájuk. A statisztikához adott hozzájárulásodat a Beállításokban bármikor visszavonhatod, az alkalmazás használatát ez nem érinti. Panaszt tehetsz a lakóhelyed vagy munkahelyed szerinti ország felügyeleti hatóságánál (Olaszországban a Garante per la protezione dei dati personali, garanteprivacy.it). Az Európai Unión kívül országod joga szerint egyenértékű jogok illetnek meg, például az Egyesült Királyságban (UK GDPR), Svájcban (FADP) vagy Brazíliában (LGPD)."
+    ],
+    [
+      "h",
+      "9. Kötelezettség és automatizált döntések",
+      "obbligo"
+    ],
+    [
+      "p",
+      "Nem vagy köteles semmilyen adatot megadni. Az alkalmazás nem hoz automatizált döntést, amely rád nézve jogi hatással járna (GDPR 22. cikk)."
+    ],
+    [
+      "h",
+      "10. Biztonság",
+      "sicurezza"
+    ],
+    [
+      "p",
+      "Az adatokhoz hozzáfér bárki, aki használhatja az eszközödet és a böngésződet. Védd az eszközt képernyőzárral, ne használd az alkalmazást megosztott eszközökön, és tartsd biztonságban az exportált másolatokat."
+    ],
+    [
+      "h",
+      "11. Gyermekek",
+      "minori"
+    ],
+    [
+      "p",
+      "Az alkalmazást nem kifejezetten gyermekeknek tervezték, és nem kér életkort. Az országukban érvényes digitális hozzájárulási korhatár alatt (Olaszországban 14 év) a választható statisztika csak szülői hozzájárulással kapcsolható be."
+    ],
+    [
+      "h",
+      "12. Változások",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Ha ez a tájékoztató megváltozik, az alkalmazás újra megjeleníti, és a folytatás előtt kéri az elfogadását."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Tárgy és elfogadás",
+      "oggetto"
+    ],
+    [
+      "p",
+      "Ezek a feltételek a Scattotto alkalmazás használatát szabályozzák, amelyet a Marketto („fejlesztő”) ingyenesen tesz elérhetővé. Az alkalmazás használatával megerősíted, hogy elolvastad és elfogadod őket; ha nem fogadod el, ne használd."
+    ],
+    [
+      "h",
+      "2. Licenc",
+      "licenza"
+    ],
+    [
+      "p",
+      "A kód nyílt forráskódú, a PolyForm Noncommercial 1.0.0 licenc alatt (github.com/Marketto/scattotto). Az alkalmazás használata ingyenes, regisztráció nélkül."
+    ],
+    [
+      "h",
+      "3. Megengedett használat",
+      "uso"
+    ],
+    [
+      "p",
+      "Az alkalmazást jogszerűen használd. Felelős vagy azért, ahogyan használod, és az általad megadott adatokért, beleértve más személyek adatait is: csak akkor add meg őket, ha jogod van hozzá."
+    ],
+    [
+      "h",
+      "4. Tanácsadás kizárása",
+      "consulenza"
+    ],
+    [
+      "p",
+      "Az eredmények, javaslatok és a kabala mondatai csak tájékoztató jellegűek, és nem helyettesítik a szakembert. Az alkalmazás segítségével hozott döntések a te döntéseid."
+    ],
+    [
+      "h",
+      "5. Harmadik felek szolgáltatásai",
+      "servizi"
+    ],
+    [
+      "p",
+      "Az esetleges választható külső szolgáltatásokra (például felhő) azok saját feltételei vonatkoznak; a hozzáférés, a kulcsok és a szolgáltatók által felszámított esetleges költségek a te felelősséged."
+    ],
+    [
+      "h",
+      "6. Biztonsági mentések",
+      "copie"
+    ],
+    [
+      "p",
+      "Az adatok elveszhetnek, például a böngészőadatok törlésekor vagy az eszköz meghibásodása miatt. Rendszeresen exportálj biztonsági másolatot az erre szolgáló funkcióval."
+    ],
+    [
+      "h",
+      "7. Elérhetőség és frissítések",
+      "disponibilita"
+    ],
+    [
+      "p",
+      "Az alkalmazás magától frissül. A fejlesztő bármikor módosíthatja, felfüggesztheti vagy megszüntetheti; nem garantált, hogy mindig elérhető, vagy hogy minden eszközzel kompatibilis."
+    ],
+    [
+      "h",
+      "8. Jótállás kizárása",
+      "garanzie"
+    ],
+    [
+      "p",
+      "Az alkalmazást „adott állapotában” és „elérhetőség szerint” bocsátjuk rendelkezésre, a jog által megengedett mértékben, bármilyen kifejezett vagy hallgatólagos jótállás nélkül."
+    ],
+    [
+      "h",
+      "9. Felelősség korlátozása",
+      "responsabilita"
+    ],
+    [
+      "p",
+      "A jog által megengedett legteljesebb mértékben a fejlesztő nem felel az alkalmazás használatából vagy használhatatlanságából eredő közvetlen vagy közvetett károkért, beleértve az adatvesztést, a hibákat, az alkalmazás alapján hozott döntéseket vagy harmadik felek szolgáltatásainak cselekedeteit. Ez a kikötés nem korlátozza a szándékos károkozásért vagy súlyos gondatlanságért (az olasz Polgári Törvénykönyv 1229. cikke), a személyi sérülésért való felelősséget, sem a jog által a fogyasztóknak biztosított, le nem mondható jogokat."
+    ],
+    [
+      "h",
+      "10. A feltételek módosítása",
+      "modifiche"
+    ],
+    [
+      "p",
+      "A feltételek új verziókkal módosulhatnak: az alkalmazás megjeleníti őket, és csak elfogadásukkal használhatod tovább; ellenkező esetben abbahagyhatod, és exportálhatod az adataidat."
+    ],
+    [
+      "h",
+      "11. Irányadó jog és illetékesség",
+      "legge"
+    ],
+    [
+      "p",
+      "Az olasz jog az irányadó. Ha fogyasztó vagy, a lakóhelyed szerinti ország kötelező szabályai és a lakóhelyed vagy tartózkodási helyed szerinti bíróság illetékessége érintetlen marad (a 206/2005. sz. olasz törvényerejű rendelet 66-bis cikke)."
+    ],
+    [
+      "h",
+      "12. Kapcsolat",
+      "contatti"
+    ],
+    [
+      "p",
+      "Bejelentések és panaszok: github.com/Marketto/scattotto/issues."
+    ]
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "title": "Dateschutzinformatioun a Notzungskonditioune vu Scattotto",
+  "updated": "Versioun {v}",
+  "summary": [
+    "D'Donnéeën, déi s du aginns, bleiwen op dësem Apparat: den Entwéckler kritt se net a gesäit se net.",
+    "Kee Kont néideg a keng Reklamm.",
+    "Anonym Notzungsstatistike si fakultativ a kënnen ëmmer an den Astellunge ausgeschalt ginn.",
+    "Du benotz d'App op eegent Risiko, am Rahmen vum Gesetz: liest d'Haftungsausschlëss hei ënnendrënner."
+  ],
+  "disclaimerTitle": "Haftungsausschloss",
+  "disclaimer": "D'App gëtt gratis „wéi si ass“ zur Verfügung gestallt, ouni Garantië vun iergendenger Aart. Duerch d'Installatioun an d'Notzung op dengem Apparat akzeptéiers du, dass den Entwéckler, am Rahmen vum Gesetz, net fir direkt oder indirekt Schied, Dateverloscht, Apparatfeeler oder Entscheedungen haftet, déi op Basis vun deem getraff ginn, wat d'App weist. Maach Kopie vu wichtegen Donnéeën mat der Exportfunktioun.",
+  "approve": "Ech stëmmen dem Haftungsausschloss ausdrécklech zou (Artikel 1341 an 1342 vum italienesche Code civil).",
+  "privacy": [
+    [
+      "h",
+      "1. Wien ass verantwortlech",
+      "titolare"
+    ],
+    [
+      "p",
+      "Scattotto ass eng gratis Open-Source-App, déi vum Marketto net beruflech entwéckelt gouf. Den Entwéckler kritt, gesäit a späichert d'Donnéeën net, déi s du aginns: fir dës Donnéeë ass hien net de Verantwortleche, well se op dengem Apparat fir rein perséinlech oder familiär Zwecker verschafft ginn (Art. 2 Abs. 2 Buschtaf c vun der Verordnung (EU) 2016/679, „DSGVO“). Den Entwéckler ass awer de Verantwortleche fir déi fakultativ anonym Statistiken (Sektioun 4). Kontakt fir den Dateschutz: github.com/Marketto/scattotto/issues (eng ëffentlech Säit: poste keng perséinlech Donnéeën)."
+    ],
+    [
+      "h",
+      "2. Wéi eng Donnéeën",
+      "dati"
+    ],
+    [
+      "p",
+      "a) Donnéeën, déi s du an der App aginns: Aufgaben (Titel, Prioritéit, geschate Zäit, Zort, Delai), Routinen mat ofgesaten oder verréckelten Deeg, Schlof- an Iessenzäiten, déi tatsächlech Zäit vun den Aufgaben, déi s du als erlecht markéiers (nëmme benotzt, fir d'Schätzungen ze verbesseren), an d'Zäitufroen, déi s du vun anere Apps kriss, déi s du selwer verbonnen hues, wéi Lunibù: dovun kritt an späichert d'App nëmmen Ufank, Dauer, Grond a schécken App, ni Gesondheetsdonnéeën. Mir empfeelen, keng Gesondheetsdonnéeën an och keng Donnéeë vun aneren an Titele vun Aufgaben ze schreiwen. b) Astellungen (Sprooch, Thema, Zoustëmmungsentscheedungen). c) Technesch Ufrodonnéeën (IP-Adress, Browser, Datum an Auerzäit), déi de Service, deen d'App hostet, wéi bei all Websäit kritt."
+    ],
+    [
+      "h",
+      "3. Wou se gespäichert ginn",
+      "dove"
+    ],
+    [
+      "p",
+      "D'Donnéeën bleiwen am Browserspäicher op dësem Apparat (localStorage). Dëse Späicher gëtt nëmme benotzt, fir d'App ze loossen ze funktionéieren, déi s du gewielt hues, an net, fir dech ze verfollegen, dofir brauch et keng Zoustëmmung (Art. 5 Abs. 3 vun der Richtlinn 2002/58/EG; an Italien Art. 122 vum Dateschutzcode). D'App benotzt keng Cookien."
+    ],
+    [
+      "h",
+      "4. Zwecker a Rechtsgrondlagen",
+      "finalita"
+    ],
+    [
+      "p",
+      "a) D'App funktionéiere loossen: et ass de Service, deen s du duerch d'Akzeptéiere vun de Notzungskonditioune freet (Art. 6 Abs. 1 Buschtaf b DSGVO). b) D'Websäit verëffentlechen a schützen (technesch Logbicher vum Host): berechtegt Interesse vum Ubieder (Art. 6 Abs. 1 Buschtaf f DSGVO). c) Anonym Notzungsstatistiken, nëmme mat denger Zoustëmmung (Art. 6 Abs. 1 Buschtaf a DSGVO): si zielen Evenementer wéi „opmaachen“ oder „Funktioun benotzt“, ouni Cookien oder Identifikatoren."
+    ],
+    [
+      "h",
+      "5. Wien d'Donnéeë kritt",
+      "destinatari"
+    ],
+    [
+      "p",
+      "Keng Donnéeë ginn verkaaft oder dem Entwéckler matgedeelt. Technesch Donnéeë kënnen nëmmen zu dëse Ubieder kommen, onofhängeg Verantwortlech nom hiren eegenen Dateschutzinformatiounen: GitHub (Microsoft), dat d'App op GitHub Pages hostet a vun de Besucher d'IP-Adressen aus Sécherheetsgrënn protokolléiert; GoatCounter, nëmmen wann s du de Statistike zoustëmms, dat no senger Dateschutzinformatioun keng Cookien benotzt, keng IP-Adresse späichert, seng Serveren an der Europäescher Unioun huet a keng Donnéeë mat Drëtte deelt. Haut benotzt d'App keng anere Servicer: Kalennere a Cloud-Späichere ginn hei beschriwwen, ier se aktivéiert ginn."
+    ],
+    [
+      "h",
+      "6. Iwwermëttlung ausserhalb vun der Europäescher Unioun",
+      "trasferimenti"
+    ],
+    [
+      "p",
+      "GitHub kann technesch Donnéeën an de Vereenegte Staate verschaffen. No senger Dateschutzinformatioun baséiere d'Iwwermëttlunge sech op den Adequatiounsbeschloss EU-USA (Data Privacy Framework, Beschloss (EU) 2023/1795) oder op d'Standardvertragsklausele vun der Europäescher Kommissioun (Art. 45 an 46 DSGVO)."
+    ],
+    [
+      "h",
+      "7. Wéi laang",
+      "conservazione"
+    ],
+    [
+      "p",
+      "D'Donnéeën um Apparat bleiwen, bis s du se an der App läschs oder d'Siten-Donnéeën am Browser ewechmaachs. Den Entwéckler späichert näischt. D'technesch Logbicher vun den Ubieder follegen d'Fristen an hiren Dateschutzinformatiounen."
+    ],
+    [
+      "h",
+      "8. Deng Rechter",
+      "diritti"
+    ],
+    [
+      "p",
+      "Du hues d'Rechter vun den Artikele 15 bis 22 DSGVO: Zougang, Berichtegung, Läschung, Aschränkung, Iwwerdroebarkeet a Widdersproch. Fir d'Donnéeën um Apparat maachs du se direkt an der App gëlteg (änneren, exportéieren, läschen); fir Donnéeën, déi d'Ubieder halen, kontaktéier si. Du kanns d'Zoustëmmung zu de Statistiken ëmmer an den Astellungen zréckzéien, ouni dass dat d'Benotze vun der App beaflosst. Du kanns eng Beschwerd bei der Opsiichtsautoritéit vum Land areeche, wou s du wunns oder schaffs (an Italien de Garante per la protezione dei dati personali, garanteprivacy.it). Ausserhalb vun der Europäescher Unioun hues du déi entspriechend Rechter no dem Gesetz vun dengem Land, zum Beispill am Vereenegte Kinnekräich (UK GDPR), an der Schwäiz (DSG) oder a Brasilien (LGPD)."
+    ],
+    [
+      "h",
+      "9. Flicht an automatiséiert Entscheedungen",
+      "obbligo"
+    ],
+    [
+      "p",
+      "Du bass net verflicht, Donnéeën anzeginn. D'App trëfft keng automatiséiert Entscheedungen, déi rechtlech Wierkunge fir dech hunn (Art. 22 DSGVO)."
+    ],
+    [
+      "h",
+      "10. Sécherheet",
+      "sicurezza"
+    ],
+    [
+      "p",
+      "D'Donnéeën si fir jiddereen zougänglech, deen däin Apparat an däi Browser benotze kann. Schütz den Apparat mat enger Bildschiermspär, benotz d'App net op gedeelten Apparater a bewuer exportéiert Kopie sécher op."
+    ],
+    [
+      "h",
+      "11. Kanner",
+      "minori"
+    ],
+    [
+      "p",
+      "D'App ass net spezifesch fir Kanner entworf a freet net no dem Alter. Ënner dem Alter vun der digitaler Zoustëmmung am Land (14 an Italien) dierf déi fakultativ Statistik nëmmen mat der Zoustëmmung vun engem Elterendeel ageschalt ginn."
+    ],
+    [
+      "h",
+      "12. Ännerungen",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Wann dës Informatioun sech ännert, weist d'App se erëm a freet dech, se ze akzeptéieren, ier s du weidergees."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Geltungsberäich an Akzeptanz",
+      "oggetto"
+    ],
+    [
+      "p",
+      "Dës Konditioune regelen d'Benotze vun der App Scattotto, déi vum Marketto („Entwéckler“) gratis zur Verfügung gestallt gëtt. Duerch d'Benotze vun der App bestätegs du, dass s du se gelies hues an akzeptéiers; wann s du se net akzeptéiers, benotz d'App net."
+    ],
+    [
+      "h",
+      "2. Lizenz",
+      "licenza"
+    ],
+    [
+      "p",
+      "De Code ass Open Source ënner der Lizenz PolyForm Noncommercial 1.0.0 (github.com/Marketto/scattotto). D'Benotze vun der App ass gratis a brauch keng Umeldung."
+    ],
+    [
+      "h",
+      "3. Erlaabte Gebrauch",
+      "uso"
+    ],
+    [
+      "p",
+      "Benotz d'App legal. Du bass verantwortlech fir d'Aart a Weis, wéi s du se benotz, a fir d'Donnéeën, déi s du aginns, och Donnéeën iwwer aner Leit: gëff se nëmmen an, wann s du d'Recht dozou hues."
+    ],
+    [
+      "h",
+      "4. Keng Berodung",
+      "consulenza"
+    ],
+    [
+      "p",
+      "Resultater, Virschléi a Sätz vum Maskottche sinn nëmme Informatiounen a ersetzen keng Fachpersoun. Entscheedungen, déi mat der App getraff ginn, si deng."
+    ],
+    [
+      "h",
+      "5. Servicer vun Drëtten",
+      "servizi"
+    ],
+    [
+      "p",
+      "All fakultativ extern Servicer (zum Beispill eng Cloud) falen ënner hir eege Konditiounen; Zougang, Schlësselen an all Käschten, déi d'Ubieder berechnen, sinn deng Verantwortung."
+    ],
+    [
+      "h",
+      "6. Sécherungen",
+      "copie"
+    ],
+    [
+      "p",
+      "Donnéeë kënne verluer goen, zum Beispill duerch d'Läsche vun de Browserdonnéeën oder duerch en Defekt um Apparat. Exportéier regelméisseg eng Sécherungskopie mat der dofir virgesinner Funktioun."
+    ],
+    [
+      "h",
+      "7. Disponibilitéit an Aktualiséierungen",
+      "disponibilita"
+    ],
+    [
+      "p",
+      "D'App aktualiséiert sech selwer. Den Entwéckler kann se zu all Moment änneren, ophalen oder astellen; et gëtt net garantéiert, datt se ëmmer verfügbar oder mat all Apparat kompatibel ass."
+    ],
+    [
+      "h",
+      "8. Keng Garantie",
+      "garanzie"
+    ],
+    [
+      "p",
+      "D'App gëtt „wéi si ass“ an „wéi verfügbar“ zur Verfügung gestallt, ouni Garantië vun iergendenger Aart, ausdrécklech oder stëllschweigend, am Rahmen vum Gesetz."
+    ],
+    [
+      "h",
+      "9. Haftungsbeschränkung",
+      "responsabilita"
+    ],
+    [
+      "p",
+      "Am gréisste Mooss, dat de Gesetz erlaabt, haftet den Entwéckler net fir direkt oder indirekt Schied, déi aus der Notzung oder der Onméiglechkeet entstinn, d'App ze notzen, dorënner Dateverloscht, Feeler, Entscheedungen op Basis vun der App oder Handlungen vun Drëtt-Servicer. Dës Klausel beschränkt net d'Haftung fir Virsaz oder grober Fahrlässegkeet (Art. 1229 vum italienesche Code civil), fir Personeschied, nach d'Rechter, déi de Gesetz de Konsumente gëtt an op déi net verzicht ka ginn."
+    ],
+    [
+      "h",
+      "10. Ännerunge vun de Konditiounen",
+      "modifiche"
+    ],
+    [
+      "p",
+      "D'Konditioune kënne mat neie Versioune änneren: d'App weist se der, an du kanns se nëmme weiderbenotzen, wann s du se akzeptéiers; soss kanns du ophalen an deng Donnéeën exportéieren."
+    ],
+    [
+      "h",
+      "11. Anwendbart Recht a Gerichtsstand",
+      "legge"
+    ],
+    [
+      "p",
+      "Et gëllt italienescht Recht. Wann s du Konsument bass, bleiwen déi zwéngend Reegele vun dengem Wunnsëtzland an d'Zoustännegkeet vum Geriicht vun dengem Wunn- oder Domizilort onberéiert (Art. 66-bis vum italienesche Gesetzesdekret 206/2005)."
+    ],
+    [
+      "h",
+      "12. Kontakt",
+      "contatti"
+    ],
+    [
+      "p",
+      "Meldungen a Reklamatiounen: github.com/Marketto/scattotto/issues."
+    ]
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "title": "Personvernerklæring og bruksvilkår for Scattotto",
+  "updated": "Versjon {v}",
+  "summary": [
+    "Dataene du skriver inn, blir på denne enheten: utvikleren mottar eller ser dem ikke.",
+    "Ingen konto nødvendig og ingen annonser.",
+    "Anonym bruksstatistikk er valgfri, og du kan slå den av når som helst under Innstillinger.",
+    "Du bruker appen på eget ansvar, innenfor lovens grenser: les ansvarsfraskrivelsen nedenfor."
+  ],
+  "disclaimerTitle": "Ansvarsfraskrivelse",
+  "disclaimer": "Appen tilbys gratis «som den er», uten garantier av noe slag. Ved å installere og bruke den på enheten din godtar du at utvikleren, så langt loven tillater, ikke er ansvarlig for direkte eller indirekte skade, tap av data, feil på enheter eller beslutninger tatt på grunnlag av det appen viser. Ta vare på kopier av viktige data med eksportfunksjonen.",
+  "approve": "Jeg godkjenner uttrykkelig ansvarsfraskrivelsen (artikkel 1341 og 1342 i den italienske sivilloven).",
+  "privacy": [
+    [
+      "h",
+      "1. Hvem som er ansvarlig",
+      "titolare"
+    ],
+    [
+      "p",
+      "Scattotto er en gratis app med åpen kildekode, utviklet av Marketto på ikke-yrkesmessig grunnlag. Utvikleren mottar, ser eller oppbevarer ikke dataene du skriver inn: for disse dataene er ikke utvikleren behandlingsansvarlig, fordi de behandles på enheten din til rent personlige eller familiemessige formål (artikkel 2 nr. 2 bokstav c i forordning (EU) 2016/679, «GDPR»). Utvikleren er derimot behandlingsansvarlig for den valgfrie anonyme statistikken (avsnitt 4). Kontakt om personvern: github.com/Marketto/scattotto/issues (en offentlig side: ikke legg ut personopplysninger der)."
+    ],
+    [
+      "h",
+      "2. Hvilke data",
+      "dati"
+    ],
+    [
+      "p",
+      "a) Data du skriver inn i appen: oppgaver (tittel, prioritet, anslått tid, type, frist), rutiner med avlyste eller flyttede dager, søvn- og måltidstider, faktisk tid for oppgavene du markerer som ferdige (brukes bare til å forbedre anslagene) og forespørslene om tid du mottar fra andre apper du selv har koblet til, for eksempel Lunibù: fra disse mottar og lagrer appen bare start, varighet, årsak og avsenderapp, aldri helsedata. Vi anbefaler at du ikke skriver helsedata eller andres data i oppgavetitler. b) Innstillinger (språk, tema, samtykkevalg). c) Tekniske forespørselsdata (IP-adresse, nettleser, dato og klokkeslett), som tjenesten som er vert for appen mottar som for ethvert nettsted."
+    ],
+    [
+      "h",
+      "3. Hvor de lagres",
+      "dove"
+    ],
+    [
+      "p",
+      "Dataene blir i nettleserens lagring på denne enheten (localStorage). Denne lagringen brukes bare til å få appen du har valgt til å fungere og ikke til å spore deg, så den krever ikke samtykke (artikkel 5 nr. 3 i direktiv 2002/58/EF; i Italia artikkel 122 i personvernloven). Appen bruker ikke infokapsler."
+    ],
+    [
+      "h",
+      "4. Formål og behandlingsgrunnlag",
+      "finalita"
+    ],
+    [
+      "p",
+      "a) Få appen til å fungere: det er tjenesten du ber om ved å godta bruksvilkårene (artikkel 6 nr. 1 bokstav b GDPR). b) Publisering og sikring av nettstedet (tekniske logger hos verten): leverandørens berettigede interesse (artikkel 6 nr. 1 bokstav f GDPR). c) Anonym bruksstatistikk, bare med ditt samtykke (artikkel 6 nr. 1 bokstav a GDPR): den teller hendelser som «åpne» eller «funksjon brukt», uten infokapsler eller identifikatorer."
+    ],
+    [
+      "h",
+      "5. Hvem som kan motta data",
+      "destinatari"
+    ],
+    [
+      "p",
+      "Ingen data selges eller utleveres til utvikleren. Tekniske data kan bare nå disse leverandørene, som er selvstendig behandlingsansvarlige etter sine egne personvernerklæringer: GitHub (Microsoft), som er vert for appen på GitHub Pages og logger besøkendes IP-adresser av sikkerhetsgrunner; GoatCounter, bare hvis du samtykker til statistikk, som ifølge sin personvernerklæring ikke bruker infokapsler, ikke lagrer IP-adresser, har serverne sine i Den europeiske union og ikke deler data med tredjeparter. I dag bruker appen ingen andre tjenester: kalendere og skylagring vil bli beskrevet her før de slås på, når de kommer."
+    ],
+    [
+      "h",
+      "6. Overføringer utenfor Den europeiske union",
+      "trasferimenti"
+    ],
+    [
+      "p",
+      "GitHub kan behandle tekniske data i USA. Ifølge sin personvernerklæring bygger overføringene på tilstrekkelighetsvedtaket mellom EU og USA (Data Privacy Framework, vedtak (EU) 2023/1795) eller på Europakommisjonens standardkontraktsklausuler (artikkel 45 og 46 GDPR)."
+    ],
+    [
+      "h",
+      "7. Hvor lenge",
+      "conservazione"
+    ],
+    [
+      "p",
+      "Data på enheten blir der til du sletter dem i appen eller tømmer nettstedsdata i nettleseren. Utvikleren oppbevarer ingenting. Leverandørenes tekniske logger følger periodene i deres personvernerklæringer."
+    ],
+    [
+      "h",
+      "8. Dine rettigheter",
+      "diritti"
+    ],
+    [
+      "p",
+      "Du har rettighetene som er fastsatt i artikkel 15 til 22 i GDPR: innsyn, retting, sletting, begrensning, dataportabilitet og innsigelse. For data på enheten utøver du dem direkte i appen (rediger, eksporter, slett); for data som leverandørene har, kontakter du dem. Du kan når som helst trekke tilbake samtykket til statistikk under Innstillinger, uten at det påvirker bruken av appen. Du kan klage til tilsynsmyndigheten i landet der du bor eller jobber (i Italia Garante per la protezione dei dati personali, garanteprivacy.it). Utenfor Den europeiske union har du tilsvarende rettigheter etter lovgivningen i ditt land, for eksempel i Storbritannia (UK GDPR), Sveits (FADP) eller Brasil (LGPD)."
+    ],
+    [
+      "h",
+      "9. Plikt og automatiserte avgjørelser",
+      "obbligo"
+    ],
+    [
+      "p",
+      "Du er ikke forpliktet til å skrive inn noen data. Appen tar ingen automatiserte avgjørelser som har rettslige virkninger for deg (artikkel 22 GDPR)."
+    ],
+    [
+      "h",
+      "10. Sikkerhet",
+      "sicurezza"
+    ],
+    [
+      "p",
+      "Dataene er tilgjengelige for alle som kan bruke enheten og nettleseren din. Beskytt enheten med skjermlås, ikke bruk appen på delte enheter, og oppbevar eksporterte kopier trygt."
+    ],
+    [
+      "h",
+      "11. Barn",
+      "minori"
+    ],
+    [
+      "p",
+      "Appen er ikke spesielt utformet for barn og spør ikke om alder. Under alderen for digitalt samtykke i deres land (14 år i Italia) kan den valgfrie statistikken bare slås på med samtykke fra en forelder."
+    ],
+    [
+      "h",
+      "12. Endringer",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Hvis denne erklæringen endres, viser appen den på nytt og ber deg godta den før du fortsetter."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Virkeområde og godkjenning",
+      "oggetto"
+    ],
+    [
+      "p",
+      "Disse vilkårene regulerer bruken av appen Scattotto, som Marketto («utvikleren») tilbyr gratis. Ved å bruke appen bekrefter du at du har lest og godtatt dem; hvis du ikke godtar dem, må du ikke bruke den."
+    ],
+    [
+      "h",
+      "2. Lisens",
+      "licenza"
+    ],
+    [
+      "p",
+      "Koden er åpen kildekode under lisensen PolyForm Noncommercial 1.0.0 (github.com/Marketto/scattotto). Det er gratis å bruke appen, og ingen registrering kreves."
+    ],
+    [
+      "h",
+      "3. Tillatt bruk",
+      "uso"
+    ],
+    [
+      "p",
+      "Bruk appen lovlig. Du er ansvarlig for hvordan du bruker den og for dataene du skriver inn, også data om andre personer: skriv dem bare inn hvis du har rett til det."
+    ],
+    [
+      "h",
+      "4. Ingen rådgivning",
+      "consulenza"
+    ],
+    [
+      "p",
+      "Resultater, forslag og maskotens setninger er kun til informasjon og erstatter ikke en fagperson. Beslutninger tatt ved hjelp av appen er dine egne."
+    ],
+    [
+      "h",
+      "5. Tredjepartstjenester",
+      "servizi"
+    ],
+    [
+      "p",
+      "Eventuelle valgfrie eksterne tjenester (for eksempel en sky) er underlagt sine egne vilkår; tilgang, nøkler og eventuelle kostnader som leverandørene krever, er ditt ansvar."
+    ],
+    [
+      "h",
+      "6. Sikkerhetskopier",
+      "copie"
+    ],
+    [
+      "p",
+      "Data kan gå tapt, for eksempel ved tømming av nettleserdata eller ved feil på enheten. Eksporter jevnlig en sikkerhetskopi med den egne funksjonen."
+    ],
+    [
+      "h",
+      "7. Tilgjengelighet og oppdateringer",
+      "disponibilita"
+    ],
+    [
+      "p",
+      "Appen oppdaterer seg selv. Utvikleren kan når som helst endre, sette på pause eller legge ned appen; det gis ingen garanti for at den alltid er tilgjengelig eller kompatibel med alle enheter."
+    ],
+    [
+      "h",
+      "8. Ingen garanti",
+      "garanzie"
+    ],
+    [
+      "p",
+      "Appen leveres «som den er» og «som tilgjengelig», uten garantier av noe slag, uttrykkelige eller stilltiende, så langt loven tillater."
+    ],
+    [
+      "h",
+      "9. Ansvarsbegrensning",
+      "responsabilita"
+    ],
+    [
+      "p",
+      "Så langt loven tillater, er utvikleren ikke ansvarlig for direkte eller indirekte skade som oppstår ved bruk av eller manglende mulighet til å bruke appen, herunder tap av data, feil, beslutninger tatt på grunnlag av appen eller handlinger fra tredjepartstjenester. Denne bestemmelsen begrenser ikke ansvaret for forsett eller grov uaktsomhet (artikkel 1229 i den italienske sivilloven), for personskade eller for rettigheter som loven gir forbrukere og som ikke kan fraskrives."
+    ],
+    [
+      "h",
+      "10. Endringer i vilkårene",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Vilkårene kan endres med nye versjoner: appen viser dem for deg, og du kan bare fortsette å bruke den ved å godta dem; ellers kan du slutte og eksportere dataene dine."
+    ],
+    [
+      "h",
+      "11. Gjeldende rett og verneting",
+      "legge"
+    ],
+    [
+      "p",
+      "Italiensk rett gjelder. Hvis du er forbruker, berøres ikke ufravikelige regler i bostedslandet ditt og vernetinget ved retten der du bor eller har tilhold (artikkel 66-bis i det italienske lovdekretet 206/2005)."
+    ],
+    [
+      "h",
+      "12. Kontakt",
+      "contatti"
+    ],
+    [
+      "p",
+      "Meldinger og klager: github.com/Marketto/scattotto/issues."
+    ]
+  ]
+}

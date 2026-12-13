@@ -1,0 +1,233 @@
+{
+  "title": "Njoftimi i privatësisë dhe kushtet e përdorimit të Scattotto",
+  "updated": "Versioni {v}",
+  "summary": [
+    "Të dhënat që fut mbeten në këtë pajisje: zhvilluesi nuk i merr dhe nuk i sheh.",
+    "Nuk nevojitet llogari dhe nuk ka reklama.",
+    "Statistikat anonime të përdorimit janë opsionale dhe mund t'i çaktivizosh në çdo kohë te Cilësimet.",
+    "E përdor aplikacionin me përgjegjësinë tënde, brenda kufijve të ligjit: lexo shfajësimin e përgjegjësisë më poshtë."
+  ],
+  "disclaimerTitle": "Shfajësimi i përgjegjësisë",
+  "disclaimer": "Aplikacioni jepet falas „siç është“, pa asnjë garanci. Duke e instaluar dhe përdorur në pajisjen tënde pranon që, brenda kufijve të lejuar nga ligji, zhvilluesi nuk është përgjegjës për dëme të drejtpërdrejta ose të tërthorta, humbje të dhënash, defekte të pajisjes ose vendime të marra mbi bazën e asaj që shfaq aplikacioni. Ruaj kopje të të dhënave të rëndësishme me funksionin e eksportit.",
+  "approve": "E miratoj posaçërisht shfajësimin e përgjegjësisë (nenet 1341 dhe 1342 të Kodit Civil italian).",
+  "privacy": [
+    [
+      "h",
+      "1. Kush është përgjegjës",
+      "titolare"
+    ],
+    [
+      "p",
+      "Scattotto është një aplikacion falas me kod të hapur, i zhvilluar nga Marketto në bazë jo profesionale. Zhvilluesi nuk i merr, nuk i sheh dhe nuk i ruan të dhënat që fut: për këto të dhëna zhvilluesi nuk është kontrollues, sepse përpunohen në pajisjen tënde vetëm për qëllime thjesht personale ose shtëpiake (neni 2, paragrafi 2, shkronja (c) i Rregullores (BE) 2016/679, „GDPR“). Zhvilluesi është megjithatë kontrollues i statistikave anonime opsionale (seksioni 4). Kontakti për privatësinë: github.com/Marketto/scattotto/issues (faqe publike: mos publiko të dhëna personale)."
+    ],
+    [
+      "h",
+      "2. Çfarë të dhënash",
+      "dati"
+    ],
+    [
+      "p",
+      "a) Të dhënat që fut në aplikacion: detyra (titull, prioritet, kohë e vlerësuar, lloj, afat), rutina me ditë të anuluara ose të zhvendosura, orët e gjumit dhe të vakteve, koha e vërtetë e detyrave që shënon si të kryera (përdoret vetëm për të përmirësuar vlerësimet) dhe kërkesat për kohë që merr nga aplikacione të tjera që ke lidhur vetë, si Lunibù: prej tyre aplikacioni merr dhe ruan vetëm fillimin, kohëzgjatjen, arsyen dhe aplikacionin dërgues, asnjëherë të dhëna shëndetësore. Rekomandojmë të mos shkruash të dhëna shëndetësore ose të dhëna të njerëzve të tjerë në titujt e detyrave. b) Cilësimet (gjuha, tema, zgjedhjet e pëlqimit). c) Të dhëna teknike të kërkesës (adresa IP, shfletuesi, data dhe ora), që i merr shërbimi që strehon aplikacionin, si çdo faqe interneti."
+    ],
+    [
+      "h",
+      "3. Ku ruhen",
+      "dove"
+    ],
+    [
+      "p",
+      "Të dhënat mbeten në ruajtjen e shfletuesit në këtë pajisje (localStorage). Kjo ruajtje përdoret vetëm që aplikacioni që ke zgjedhur të funksionojë dhe jo për të të gjurmuar, ndaj nuk kërkon pëlqim (neni 5, paragrafi 3 i Direktivës 2002/58/KE; në Itali neni 122 i Kodit të Privatësisë). Aplikacioni nuk përdor cookie."
+    ],
+    [
+      "h",
+      "4. Qëllimet dhe bazat ligjore",
+      "finalita"
+    ],
+    [
+      "p",
+      "a) Funksionimi i aplikacionit: është shërbimi që kërkon duke pranuar kushtet e përdorimit (neni 6, paragrafi 1, shkronja (b) i GDPR). b) Publikimi dhe siguria e faqes së internetit (regjistrat teknikë të strehuesit): interesi legjitim i ofruesit (neni 6, paragrafi 1, shkronja (f) i GDPR). c) Statistika anonime të përdorimit, vetëm me pëlqimin tënd (neni 6, paragrafi 1, shkronja (a) i GDPR): numërojnë ngjarje si „hapje“ ose „funksion i përdorur“, pa cookie dhe identifikues."
+    ],
+    [
+      "h",
+      "5. Kush mund t'i marrë të dhënat",
+      "destinatari"
+    ],
+    [
+      "p",
+      "Asnjë e dhënë nuk shitet dhe nuk i zbulohet zhvilluesit. Të dhënat teknike mund t'u arrijnë vetëm këtyre ofruesve, kontrollues të pavarur sipas njoftimeve të tyre të privatësisë: GitHub (Microsoft), që strehon aplikacionin në GitHub Pages dhe regjistron adresat IP të vizitorëve për siguri; GoatCounter, vetëm nëse jep pëlqimin për statistikat, që sipas njoftimit të vet të privatësisë nuk përdor cookie, nuk ruan adresa IP, ka serverat në Bashkimin Evropian dhe nuk ndan të dhëna me palë të treta. Sot aplikacioni nuk përdor shërbime të tjera: kalendarët dhe ruajtja në re, kur të vijnë, do të përshkruhen këtu përpara se të aktivizohen."
+    ],
+    [
+      "h",
+      "6. Transferimet jashtë Bashkimit Evropian",
+      "trasferimenti"
+    ],
+    [
+      "p",
+      "GitHub mund t'i përpunojë të dhënat teknike në Shtetet e Bashkuara. Sipas njoftimit të tij të privatësisë, transferimet mbështeten në vendimin e BE-SHBA për përshtatshmëri (Kuadri i Privatësisë së të Dhënave, Vendimi (BE) 2023/1795) ose në klauzolat kontraktore standarde të Komisionit Evropian (nenet 45 dhe 46 të GDPR)."
+    ],
+    [
+      "h",
+      "7. Sa kohë",
+      "conservazione"
+    ],
+    [
+      "p",
+      "Të dhënat në pajisje mbeten derisa t'i fshish në aplikacion ose të pastrosh të dhënat e faqes në shfletues. Zhvilluesi nuk ruan asgjë. Regjistrat teknikë të ofruesve ndjekin afatet e njoftimeve të tyre të privatësisë."
+    ],
+    [
+      "h",
+      "8. Të drejtat e tua",
+      "diritti"
+    ],
+    [
+      "p",
+      "Ke të drejtat e parashikuara në nenet 15 deri 22 të GDPR: qasje, ndreqje, fshirje, kufizim, bartshmëri dhe kundërshtim. Për të dhënat në pajisje i ushtron drejtpërdrejt në aplikacion (ndryshim, eksport, fshirje); për të dhënat që mbajnë ofruesit, drejtoju atyre. Pëlqimin për statistikat mund ta tërheqësh në çdo kohë te Cilësimet, pa ndikuar në përdorimin e aplikacionit. Mund të paraqesësh ankesë te autoriteti mbikëqyrës i vendit ku jeton ose punon (në Itali Garante per la protezione dei dati personali, garanteprivacy.it). Jashtë Bashkimit Evropian ke të drejta ekuivalente sipas ligjit të vendit tënd, për shembull në Mbretërinë e Bashkuar (UK GDPR), Zvicër (FADP) ose Brazil (LGPD)."
+    ],
+    [
+      "h",
+      "9. Detyrimi dhe vendimet e automatizuara",
+      "obbligo"
+    ],
+    [
+      "p",
+      "Nuk je i detyruar të fusësh asnjë të dhënë. Aplikacioni nuk merr vendime të automatizuara që sjellin pasoja ligjore për ty (neni 22 i GDPR)."
+    ],
+    [
+      "h",
+      "10. Siguria",
+      "sicurezza"
+    ],
+    [
+      "p",
+      "Të dhënat janë të qasshme për këdo që mund ta përdorë pajisjen dhe shfletuesin tënd. Mbroje pajisjen me kyçje ekrani, mos e përdor aplikacionin në pajisje të përbashkëta dhe ruaji kopjet e eksportuara në vend të sigurt."
+    ],
+    [
+      "h",
+      "11. Fëmijët",
+      "minori"
+    ],
+    [
+      "p",
+      "Aplikacioni nuk është projektuar posaçërisht për fëmijë dhe nuk kërkon moshën. Nën moshën e pëlqimit dixhital në vendin e tyre (14 vjeç në Itali), statistikat opsionale mund të aktivizohen vetëm me pëlqimin e prindit."
+    ],
+    [
+      "h",
+      "12. Ndryshimet",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Nëse ky njoftim ndryshon, aplikacioni e shfaq përsëri dhe të kërkon ta pranosh përpara se të vazhdosh."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Objekti dhe pranimi",
+      "oggetto"
+    ],
+    [
+      "p",
+      "Këto kushte rregullojnë përdorimin e aplikacionit Scattotto, që Marketto („zhvilluesi“) e vë falas në dispozicion. Duke përdorur aplikacionin konfirmon se i ke lexuar dhe pranuar; nëse nuk i pranon, mos e përdor."
+    ],
+    [
+      "h",
+      "2. Licenca",
+      "licenza"
+    ],
+    [
+      "p",
+      "Kodi është me burim të hapur nën licencën PolyForm Noncommercial 1.0.0 (github.com/Marketto/scattotto). Përdorimi i aplikacionit është falas dhe nuk kërkon regjistrim."
+    ],
+    [
+      "h",
+      "3. Përdorimi i lejuar",
+      "uso"
+    ],
+    [
+      "p",
+      "Përdore aplikacionin në mënyrë të ligjshme. Je përgjegjës për mënyrën si e përdor dhe për të dhënat që fut, përfshirë të dhënat për persona të tjerë: futi vetëm nëse ke të drejtë."
+    ],
+    [
+      "h",
+      "4. Pa këshillim",
+      "consulenza"
+    ],
+    [
+      "p",
+      "Rezultatet, sugjerimet dhe frazat e maskotës janë vetëm informuese dhe nuk zëvendësojnë një profesionist. Vendimet e marra me ndihmën e aplikacionit janë të tuat."
+    ],
+    [
+      "h",
+      "5. Shërbimet e palëve të treta",
+      "servizi"
+    ],
+    [
+      "p",
+      "Çdo shërbim i jashtëm opsional (për shembull një re) rregullohet nga kushtet e veta; qasja, çelësat dhe çdo kosto e faturuar nga ofruesit janë përgjegjësia jote."
+    ],
+    [
+      "h",
+      "6. Kopjet rezervë",
+      "copie"
+    ],
+    [
+      "p",
+      "Të dhënat mund të humbasin, për shembull duke pastruar të dhënat e shfletuesit ose nga një defekt i pajisjes. Eksporto rregullisht një kopje rezervë me funksionin përkatës."
+    ],
+    [
+      "h",
+      "7. Disponueshmëria dhe përditësimet",
+      "disponibilita"
+    ],
+    [
+      "p",
+      "Aplikacioni përditësohet vetë. Zhvilluesi mund ta ndryshojë, pezullojë ose ndërpresë në çdo kohë; nuk garantohet që do të jetë gjithmonë i disponueshëm ose i përputhshëm me çdo pajisje."
+    ],
+    [
+      "h",
+      "8. Pa garanci",
+      "garanzie"
+    ],
+    [
+      "p",
+      "Aplikacioni jepet „siç është“ dhe „siç disponohet“, pa asnjë garanci, të shprehur ose të nënkuptuar, brenda kufijve të lejuar nga ligji."
+    ],
+    [
+      "h",
+      "9. Kufizimi i përgjegjësisë",
+      "responsabilita"
+    ],
+    [
+      "p",
+      "Në masën maksimale të lejuar nga ligji, zhvilluesi nuk është përgjegjës për dëme të drejtpërdrejta ose të tërthorta që rrjedhin nga përdorimi ose pamundësia për të përdorur aplikacionin, përfshirë humbjen e të dhënave, gabimet, vendimet e marra mbi bazën e aplikacionit ose veprimet e shërbimeve të palëve të treta. Kjo klauzolë nuk kufizon përgjegjësinë për dashje ose pakujdesi të rëndë (neni 1229 i Kodit Civil italian), për lëndime trupore, as të drejtat që ligji u njeh konsumatorëve dhe që nuk mund të hiqen dorë."
+    ],
+    [
+      "h",
+      "10. Ndryshimet e kushteve",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Kushtet mund të ndryshojnë me versione të reja: aplikacioni t'i shfaq dhe mund ta vazhdosh përdorimin vetëm nëse i pranon; përndryshe mund të ndalosh dhe të eksportosh të dhënat e tua."
+    ],
+    [
+      "h",
+      "11. Ligji i zbatueshëm dhe juridiksioni",
+      "legge"
+    ],
+    [
+      "p",
+      "Zbatohet ligji italian. Nëse je konsumator, mbeten të paprekura dispozitat e detyrueshme të vendit ku banon dhe juridiksioni i gjykatës së vendbanimit ose vendqëndrimit tënd (neni 66-bis i Dekretit Legjislativ italian 206/2005)."
+    ],
+    [
+      "h",
+      "12. Kontakti",
+      "contatti"
+    ],
+    [
+      "p",
+      "Raportime dhe ankesa: github.com/Marketto/scattotto/issues."
+    ]
+  ]
+}

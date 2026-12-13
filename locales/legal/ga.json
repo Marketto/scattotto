@@ -1,0 +1,233 @@
+{
+  "title": "Fógra príobháideachta agus coinníollacha úsáide Scattotto",
+  "updated": "Leagan {v}",
+  "summary": [
+    "Fanann na sonraí a chuireann tú isteach ar an ngléas seo: ní fhaigheann an forbróir iad agus ní fheiceann sé iad.",
+    "Níl cuntas ag teastáil agus níl aon fhógraí ann.",
+    "Tá na staitisticí úsáide gan ainm roghnach agus is féidir leat iad a mhúchadh am ar bith i Socruithe.",
+    "Úsáideann tú an aip ar do phriacal féin, laistigh de theorainneacha an dlí: léigh an séanadh thíos."
+  ],
+  "disclaimerTitle": "Séanadh",
+  "disclaimer": "Soláthraítear an aip saor in aisce “mar atá”, gan barántais de chineál ar bith. Trí í a shuiteáil agus a úsáid ar do ghléas glacann tú leis, a mhéid a cheadaíonn an dlí, nach bhfuil an forbróir faoi dhliteanas as damáiste díreach nó indíreach, caillteanas sonraí, mífheidhmiú gléis nó cinntí a rinneadh ar bhonn an méid a thaispeánann an aip. Coinnigh cóipeanna de shonraí tábhachtacha leis an bhfeidhm easpórtála.",
+  "approve": "Ceadaím go sainiúil an séanadh (Airteagail 1341 agus 1342 de Chód Sibhialta na hIodáile).",
+  "privacy": [
+    [
+      "h",
+      "1. Cé atá freagrach",
+      "titolare"
+    ],
+    [
+      "p",
+      "Is aip saor in aisce foinse oscailte í Scattotto a d'fhorbair Marketto ar bhonn neamhghairmiúil. Ní fhaigheann an forbróir, ní fheiceann sé agus ní choinníonn sé na sonraí a chuireann tú isteach: maidir leis na sonraí seo níl sé ina rialaitheoir, mar go ndéantar iad a phróiseáil ar do ghléas chun críocha pearsanta nó teaghlaigh amháin (Airteagal 2(2)(c) de Rialachán (AE) 2016/679, “GDPR”). Is é an forbróir, áfach, rialaitheoir na staitisticí gan ainm roghnacha (roinn 4). Teagmháil príobháideachta: github.com/Marketto/scattotto/issues (leathanach poiblí: ná postáil sonraí pearsanta ansin)."
+    ],
+    [
+      "h",
+      "2. Cad iad na sonraí",
+      "dati"
+    ],
+    [
+      "p",
+      "a) Sonraí a chuireann tú isteach san aip: tascanna (teideal, tosaíocht, am measta, cineál, spriocdháta), gnáthaimh le laethanta cealaithe nó aistrithe, amanna codlata agus béilí, fíoram na dtascanna a mharcálann tú mar chríochnaithe (nach n-úsáidtear ach chun meastacháin a fheabhsú) agus na hiarrataí ama a fhaigheann tú ó aipeanna eile a cheangail tú féin, mar Lunibù: uathu seo ní fhaigheann agus ní choinníonn an aip ach tús, fad, cúis agus an aip seolta, riamh sonraí sláinte. Molaimid gan sonraí sláinte ná sonraí daoine eile a scríobh i dteidil na dtascanna. b) Socruithe (teanga, téama, roghanna toilithe). c) Sonraí teicniúla an iarratais (seoladh IP, brabhsálaí, dáta agus am), a fhaigheann an tseirbhís a óstálann an aip mar a dhéanann aon suíomh gréasáin."
+    ],
+    [
+      "h",
+      "3. Cá stóráiltear iad",
+      "dove"
+    ],
+    [
+      "p",
+      "Fanann na sonraí i stóras brabhsálaí an ghléis seo (localStorage). Ní úsáidtear an stóras seo ach chun an aip a roghnaigh tú a oibriú agus ní chun tú a rianú, mar sin ní theastaíonn toiliú (Airteagal 5(3) de Threoir 2002/58/CE; san Iodáil Airteagal 122 den Chód Príobháideachta). Ní úsáideann an aip fianáin."
+    ],
+    [
+      "h",
+      "4. Críocha agus bunchúiseanna dlí",
+      "finalita"
+    ],
+    [
+      "p",
+      "a) An aip a oibriú: is í an tseirbhís a iarrann tú trí ghlacadh leis na coinníollacha úsáide (Airteagal 6(1)(b) GDPR). b) An suíomh gréasáin a fhoilsiú agus a dhaingniú (logaí teicniúla an óstaigh): leas dlisteanach an tsoláthraí (Airteagal 6(1)(f) GDPR). c) Staitisticí úsáide gan ainm, le do thoiliú amháin (Airteagal 6(1)(a) GDPR): comhaireann siad imeachtaí ar nós “oscailt” nó “feidhm úsáidte”, gan fianáin ná aitheantóirí."
+    ],
+    [
+      "h",
+      "5. Cé a fhéadfaidh sonraí a fháil",
+      "destinatari"
+    ],
+    [
+      "p",
+      "Ní dhíoltar aon sonraí agus ní nochtar don fhorbróir iad. Ní fhéadfaidh sonraí teicniúla teacht ach chuig na soláthraithe seo, rialaitheoirí neamhspleácha faoina bhfógraí príobháideachta féin: GitHub (Microsoft), a óstálann an aip ar GitHub Pages agus a logálann seoltaí IP cuairteoirí ar chúiseanna slándála; GoatCounter, má thoilíonn tú leis na staitisticí amháin, nach n-úsáideann fianáin de réir a fhógra príobháideachta, nach stórálann seoltaí IP, a bhfuil a fhreastalaithe san Aontas Eorpach agus nach roinneann sonraí le tríú páirtithe. Inniu ní úsáideann an aip aon seirbhís eile: déanfar na féilirí agus an sábháil scamall, nuair a thiocfaidh siad, a chur síos anseo sula gcuirtear ar siúl iad."
+    ],
+    [
+      "h",
+      "6. Aistrithe lasmuigh den Aontas Eorpach",
+      "trasferimenti"
+    ],
+    [
+      "p",
+      "Féadfaidh GitHub sonraí teicniúla a phróiseáil sna Stáit Aontaithe. De réir a fhógra príobháideachta, tá na haistrithe bunaithe ar chinneadh leordhóthanachta AE-SAM (Creat Príobháideachta Sonraí, Cinneadh (AE) 2023/1795) nó ar chlásail chonartha chaighdeánacha an Choimisiúin Eorpaigh (Airteagail 45 agus 46 GDPR)."
+    ],
+    [
+      "h",
+      "7. Cá fhad",
+      "conservazione"
+    ],
+    [
+      "p",
+      "Fanann na sonraí ar an ngléas go dtí go scriosann tú iad san aip nó go nglanann tú sonraí an tsuímh sa bhrabhsálaí. Ní choinníonn an forbróir aon rud. Leanann logaí teicniúla na soláthraithe na tréimhsí ina bhfógraí príobháideachta."
+    ],
+    [
+      "h",
+      "8. Do chearta",
+      "diritti"
+    ],
+    [
+      "p",
+      "Tá na cearta atá leagtha amach in Airteagail 15 go 22 GDPR agat: rochtain, ceartú, léirscriosadh, srianadh, iniompartacht agus agóid. Maidir le sonraí ar an ngléas feidhmíonn tú iad go díreach san aip (cuir in eagar, easpórtáil, scrios); maidir le sonraí atá ag soláthraithe, déan teagmháil leo. Is féidir leat toiliú le staitisticí a tharraingt siar am ar bith i Socruithe, gan difear d'úsáid na haipe. Is féidir leat gearán a dhéanamh le húdarás maoirseachta na tíre ina gcónaíonn nó ina n-oibríonn tú (san Iodáil an Garante per la protezione dei dati personali, garanteprivacy.it). Lasmuigh den Aontas Eorpach tá cearta comhionanna agat faoi dhlí do thíre, mar shampla sa Ríocht Aontaithe (UK GDPR), san Eilvéis (FADP) nó sa Bhrasaíl (LGPD)."
+    ],
+    [
+      "h",
+      "9. Oibleagáid agus cinntí uathoibrithe",
+      "obbligo"
+    ],
+    [
+      "p",
+      "Níl tú faoi oibleagáid aon sonraí a chur isteach. Ní dhéanann an aip aon chinntí uathoibrithe a tháirgeann éifeachtaí dlíthiúla maidir leat (Airteagal 22 GDPR)."
+    ],
+    [
+      "h",
+      "10. Slándáil",
+      "sicurezza"
+    ],
+    [
+      "p",
+      "Tá na sonraí inrochtana ag aon duine a fhéadfaidh do ghléas agus do bhrabhsálaí a úsáid. Cosain an gléas le glas scáileáin, ná húsáid an aip ar ghléasanna comhroinnte agus coinnigh cóipeanna easpórtáilte slán."
+    ],
+    [
+      "h",
+      "11. Leanaí",
+      "minori"
+    ],
+    [
+      "p",
+      "Níl an aip deartha go sonrach do leanaí agus ní iarrann sí aois. Faoi bhun aois an toilithe dhigitigh ina dtír (14 san Iodáil), ní féidir na staitisticí roghnacha a chur ar siúl ach le toiliú tuismitheora."
+    ],
+    [
+      "h",
+      "12. Athruithe",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Má athraíonn an fógra seo, taispeánann an aip arís é agus iarrann sí ort glacadh leis sula leanann tú ar aghaidh."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Raon feidhme agus glacadh",
+      "oggetto"
+    ],
+    [
+      "p",
+      "Rialaíonn na coinníollacha seo úsáid na haipe Scattotto, a chuireann Marketto (“an forbróir”) ar fáil saor in aisce. Trí úsáid a bhaint as an aip deimhníonn tú gur léigh agus gur ghlac tú leo; mura nglacann tú leo, ná húsáid í."
+    ],
+    [
+      "h",
+      "2. Ceadúnas",
+      "licenza"
+    ],
+    [
+      "p",
+      "Is foinse oscailte é an cód faoin gceadúnas PolyForm Noncommercial 1.0.0 (github.com/Marketto/scattotto). Tá úsáid na haipe saor in aisce agus ní theastaíonn clárú."
+    ],
+    [
+      "h",
+      "3. Úsáid cheadaithe",
+      "uso"
+    ],
+    [
+      "p",
+      "Úsáid an aip go dleathach. Tá tú freagrach as an gcaoi a n-úsáideann tú í agus as na sonraí a chuireann tú isteach, lena n-áirítear sonraí faoi dhaoine eile: ná cuir isteach iad ach amháin má tá an ceart agat."
+    ],
+    [
+      "h",
+      "4. Gan comhairle",
+      "consulenza"
+    ],
+    [
+      "p",
+      "Tá torthaí, moltaí agus frásaí an mhascóta ar fhaisnéis amháin agus ní ionadaíonn siad gairmí. Is leatsa na cinntí a dhéantar leis an aip."
+    ],
+    [
+      "h",
+      "5. Seirbhísí tríú páirtí",
+      "servizi"
+    ],
+    [
+      "p",
+      "Tá seirbhísí seachtracha roghnacha (mar shampla scamall) faoi réir a gcoinníollacha féin; is leatsa an fhreagracht as rochtain, eochracha agus aon chostais a ghearrann soláthraithe."
+    ],
+    [
+      "h",
+      "6. Cúltacaí",
+      "copie"
+    ],
+    [
+      "p",
+      "Is féidir sonraí a chailleadh, mar shampla trí shonraí an bhrabhsálaí a ghlanadh nó de bharr locht gléis. Easpórtáil cúltaca go rialta leis an bhfeidhm tiomnaithe."
+    ],
+    [
+      "h",
+      "7. Infhaighteacht agus nuashonruithe",
+      "disponibilita"
+    ],
+    [
+      "p",
+      "Nuashonraíonn an aip í féin. Féadfaidh an forbróir í a athrú, a chur ar fionraí nó a scor ag am ar bith; ní ráthaítear go mbeidh sí ar fáil i gcónaí ná comhoiriúnach le gach gléas."
+    ],
+    [
+      "h",
+      "8. Gan barántas",
+      "garanzie"
+    ],
+    [
+      "p",
+      "Soláthraítear an aip “mar atá” agus “mar atá ar fáil”, gan barántais de chineál ar bith, sainráite nó intuigthe, a mhéid a cheadaíonn an dlí."
+    ],
+    [
+      "h",
+      "9. Teorannú dliteanais",
+      "responsabilita"
+    ],
+    [
+      "p",
+      "A mhéid is mó a cheadaíonn an dlí, níl an forbróir faoi dhliteanas as damáiste díreach nó indíreach a eascraíonn as úsáid na haipe nó as nach féidir í a úsáid, lena n-áirítear caillteanas sonraí, earráidí, cinntí a rinneadh ar bhonn na haipe nó gníomhartha seirbhísí tríú páirtí. Ní chuireann an clásal seo teorainn le dliteanas as mídhílseacht d'aon ghnó nó as mífhaichill throm (Airteagal 1229 de Chód Sibhialta na hIodáile), as gortú pearsanta, ná le haon chearta a thugann an dlí do thomhaltóirí agus nach féidir a tharscaoileadh."
+    ],
+    [
+      "h",
+      "10. Athruithe ar na coinníollacha",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Féadfaidh na coinníollacha athrú le leaganacha nua: taispeánann an aip duit iad agus ní féidir leat leanúint ar aghaidh á húsáid ach amháin trí ghlacadh leo; ar shlí eile is féidir leat stopadh agus do shonraí a easpórtáil."
+    ],
+    [
+      "h",
+      "11. Dlí infheidhme agus dlínse",
+      "legge"
+    ],
+    [
+      "p",
+      "Tá dlí na hIodáile i bhfeidhm. Más tomhaltóir thú, fanann rialacha éigeantacha do thíre cónaithe agus dlínse chúirt d'áit chónaithe nó do ghnáthóige gan athrú (Airteagal 66-bis d'Fhoraithne Reachtach Iodálach 206/2005)."
+    ],
+    [
+      "h",
+      "12. Teagmháil",
+      "contatti"
+    ],
+    [
+      "p",
+      "Tuarascálacha agus gearáin: github.com/Marketto/scattotto/issues."
+    ]
+  ]
+}

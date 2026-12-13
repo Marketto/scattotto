@@ -1,0 +1,233 @@
+{
+  "title": "Zásady ochrany osobních údajů a podmínky používání aplikace Scattotto",
+  "updated": "Verze {v}",
+  "summary": [
+    "Údaje, které zadáš, zůstávají v tomto zařízení: vývojář je nedostává ani nevidí.",
+    "Není potřeba účet a nejsou žádné reklamy.",
+    "Anonymní statistiky používání jsou volitelné a můžeš je kdykoli vypnout v Nastavení.",
+    "Aplikaci používáš na vlastní riziko, v mezích zákona: přečti si upozornění níže."
+  ],
+  "disclaimerTitle": "Vyloučení odpovědnosti",
+  "disclaimer": "Aplikace je poskytována zdarma „tak, jak je“, bez záruky jakéhokoli druhu. Instalací a používáním na svém zařízení souhlasíš s tím, že vývojář v rozsahu povoleném zákonem neodpovídá za přímé ani nepřímé škody, ztrátu dat, poruchy zařízení ani rozhodnutí učiněná na základě toho, co aplikace zobrazuje. Důležitá data si zálohuj pomocí funkce exportu.",
+  "approve": "Výslovně schvaluji vyloučení odpovědnosti (články 1341 a 1342 italského občanského zákoníku).",
+  "privacy": [
+    [
+      "h",
+      "1. Kdo je odpovědný",
+      "titolare"
+    ],
+    [
+      "p",
+      "Scattotto je bezplatná aplikace s otevřeným zdrojovým kódem, kterou vyvíjí Marketto nepodnikatelsky. Vývojář nedostává, nevidí ani neuchovává údaje, které zadáš: ve vztahu k nim není správcem, protože se zpracovávají ve tvém zařízení výhradně pro osobní nebo domácí účely (čl. 2 odst. 2 písm. c) nařízení (EU) 2016/679, „GDPR“). Vývojář je však správcem volitelných anonymních statistik (oddíl 4). Kontakt pro ochranu soukromí: github.com/Marketto/scattotto/issues (veřejná stránka: nezveřejňuj tam osobní údaje)."
+    ],
+    [
+      "h",
+      "2. Jaké údaje",
+      "dati"
+    ],
+    [
+      "p",
+      "a) Údaje zadané v aplikaci: úkoly (název, priorita, odhadovaný čas, druh, termín), rutiny se zrušenými nebo přesunutými dny, časy spánku a jídel, skutečný čas úkolů označených jako hotové (používá se jen ke zlepšení odhadů) a žádosti o čas přijaté z jiných aplikací, které sis sám/sama propojil/a, například Lunibù: z nich aplikace přijímá a uchovává jen začátek, délku, důvod a odesílající aplikaci, nikdy údaje o zdraví. Doporučujeme nepsat do názvů úkolů údaje o zdraví ani údaje o jiných lidech. b) Nastavení (jazyk, motiv, volby souhlasů). c) Technické údaje požadavku (IP adresa, prohlížeč, datum a čas), které služba hostující aplikaci přijímá jako u každého webu."
+    ],
+    [
+      "h",
+      "3. Kde jsou uloženy",
+      "dove"
+    ],
+    [
+      "p",
+      "Údaje zůstávají v úložišti prohlížeče v tomto zařízení (localStorage). Toto úložiště slouží jen k fungování aplikace, kterou sis vybral/a, a ne ke sledování, takže nevyžaduje souhlas (čl. 5 odst. 3 směrnice 2002/58/ES; v Itálii čl. 122 Kodexu ochrany osobních údajů). Aplikace nepoužívá cookies."
+    ],
+    [
+      "h",
+      "4. Účely a právní základy",
+      "finalita"
+    ],
+    [
+      "p",
+      "a) Fungování aplikace: jde o službu, kterou požaduješ přijetím podmínek používání (čl. 6 odst. 1 písm. b) GDPR). b) Zveřejnění a zabezpečení webu (technické logy hostingu): oprávněný zájem poskytovatele (čl. 6 odst. 1 písm. f) GDPR). c) Anonymní statistiky používání, pouze s tvým souhlasem (čl. 6 odst. 1 písm. a) GDPR): počítají události, jako je „otevření“ nebo „použití funkce“, bez cookies a identifikátorů."
+    ],
+    [
+      "h",
+      "5. Kdo může údaje získat",
+      "destinatari"
+    ],
+    [
+      "p",
+      "Žádné údaje se neprodávají ani nesdělují vývojáři. Technické údaje mohou získat pouze tito poskytovatelé, samostatní správci podle vlastních zásad ochrany osobních údajů: GitHub (Microsoft), který hostuje aplikaci na GitHub Pages a z bezpečnostních důvodů zaznamenává IP adresy návštěvníků; GoatCounter, pouze pokud souhlasíš se statistikami, který podle svých zásad nepoužívá cookies, neukládá IP adresy, má servery v Evropské unii a nesdílí údaje s třetími stranami. Aplikace dnes nepoužívá žádné jiné služby: kalendáře a ukládání do cloudu budou, až přijdou, popsány zde před jejich zapnutím."
+    ],
+    [
+      "h",
+      "6. Předávání mimo Evropskou unii",
+      "trasferimenti"
+    ],
+    [
+      "p",
+      "GitHub může zpracovávat technické údaje ve Spojených státech. Podle jeho zásad ochrany osobních údajů se předávání opírá o rozhodnutí o odpovídající ochraně EU–USA (Data Privacy Framework, rozhodnutí (EU) 2023/1795) nebo o standardní smluvní doložky Evropské komise (čl. 45 a 46 GDPR)."
+    ],
+    [
+      "h",
+      "7. Jak dlouho",
+      "conservazione"
+    ],
+    [
+      "p",
+      "Údaje v zařízení zůstávají, dokud je nesmažeš v aplikaci nebo nevymažeš data webu v prohlížeči. Vývojář neuchovává nic. Technické logy poskytovatelů se řídí lhůtami uvedenými v jejich zásadách ochrany osobních údajů."
+    ],
+    [
+      "h",
+      "8. Tvoje práva",
+      "diritti"
+    ],
+    [
+      "p",
+      "Máš práva podle čl. 15 až 22 GDPR: přístup, oprava, výmaz, omezení zpracování, přenositelnost a námitku. U údajů v zařízení je uplatňuješ přímo v aplikaci (úprava, export, smazání); u údajů držených poskytovateli se obrať na ně. Souhlas se statistikami můžeš kdykoli odvolat v Nastavení, aniž by to ovlivnilo používání aplikace. Můžeš podat stížnost u dozorového úřadu země, kde žiješ nebo pracuješ (v Itálii Garante per la protezione dei dati personali, garanteprivacy.it; v České republice Úřad pro ochranu osobních údajů). Mimo Evropskou unii máš rovnocenná práva podle právního řádu své země, například ve Spojeném království (UK GDPR), Švýcarsku (FADP) nebo Brazílii (LGPD)."
+    ],
+    [
+      "h",
+      "9. Povinnost a automatizovaná rozhodnutí",
+      "obbligo"
+    ],
+    [
+      "p",
+      "Nejsi povinen/povinna zadávat žádné údaje. Aplikace nepřijímá automatizovaná rozhodnutí s právními účinky vůči tobě (čl. 22 GDPR)."
+    ],
+    [
+      "h",
+      "10. Zabezpečení",
+      "sicurezza"
+    ],
+    [
+      "p",
+      "Údaje jsou přístupné každému, kdo může používat tvé zařízení a prohlížeč. Zabezpeč zařízení zámkem obrazovky, nepoužívej aplikaci na sdílených zařízeních a exportované kopie uchovávej v bezpečí."
+    ],
+    [
+      "h",
+      "11. Děti",
+      "minori"
+    ],
+    [
+      "p",
+      "Aplikace není určena zvlášť dětem a neptá se na věk. Pod věkem digitálního souhlasu v dané zemi (v Itálii 14 let) lze volitelné statistiky zapnout jen se souhlasem rodiče."
+    ],
+    [
+      "h",
+      "12. Změny",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Pokud se tyto zásady změní, aplikace je zobrazí znovu a před pokračováním tě požádá o jejich přijetí."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Předmět a přijetí",
+      "oggetto"
+    ],
+    [
+      "p",
+      "Tyto podmínky upravují používání aplikace Scattotto, kterou zdarma poskytuje Marketto („vývojář“). Používáním aplikace potvrzuješ, že sis je přečetl/a a přijímáš je; pokud je nepřijímáš, aplikaci nepoužívej."
+    ],
+    [
+      "h",
+      "2. Licence",
+      "licenza"
+    ],
+    [
+      "p",
+      "Kód je open source pod licencí PolyForm Noncommercial 1.0.0 (github.com/Marketto/scattotto). Používání aplikace je zdarma a nevyžaduje registraci."
+    ],
+    [
+      "h",
+      "3. Dovolené použití",
+      "uso"
+    ],
+    [
+      "p",
+      "Používej aplikaci v souladu se zákonem. Odpovídáš za způsob používání i za zadané údaje, včetně údajů o jiných osobách: zadávej je, jen pokud k tomu máš právo."
+    ],
+    [
+      "h",
+      "4. Žádné poradenství",
+      "consulenza"
+    ],
+    [
+      "p",
+      "Výsledky, návrhy a hlášky maskota mají pouze informativní charakter a nenahrazují odborníka. Rozhodnutí učiněná s pomocí aplikace jsou tvá."
+    ],
+    [
+      "h",
+      "5. Služby třetích stran",
+      "servizi"
+    ],
+    [
+      "p",
+      "Případné volitelné externí služby (například cloud) se řídí vlastními podmínkami; přístup, klíče a případné poplatky účtované poskytovateli jdou na tvůj účet."
+    ],
+    [
+      "h",
+      "6. Zálohy",
+      "copie"
+    ],
+    [
+      "p",
+      "Data lze ztratit, například vymazáním dat prohlížeče nebo poruchou zařízení. Pravidelně exportuj zálohu pomocí příslušné funkce."
+    ],
+    [
+      "h",
+      "7. Dostupnost a aktualizace",
+      "disponibilita"
+    ],
+    [
+      "p",
+      "Aplikace se aktualizuje sama. Vývojář ji může kdykoli změnit, pozastavit nebo ukončit; není zaručeno, že bude vždy dostupná nebo kompatibilní s každým zařízením."
+    ],
+    [
+      "h",
+      "8. Bez záruky",
+      "garanzie"
+    ],
+    [
+      "p",
+      "Aplikace je poskytována „tak, jak je“ a „jak je dostupná“, bez záruky jakéhokoli druhu, výslovné ani předpokládané, v rozsahu povoleném zákonem."
+    ],
+    [
+      "h",
+      "9. Omezení odpovědnosti",
+      "responsabilita"
+    ],
+    [
+      "p",
+      "V nejširším rozsahu povoleném zákonem vývojář neodpovídá za přímé ani nepřímé škody vzniklé používáním aplikace nebo nemožností ji používat, včetně ztráty dat, chyb, rozhodnutí učiněných na základě aplikace nebo jednání služeb třetích stran. Toto ustanovení neomezuje odpovědnost za úmyslné jednání nebo hrubou nedbalost (čl. 1229 italského občanského zákoníku), za újmu na zdraví ani práva, která zákon přiznává spotřebitelům a kterých se nelze vzdát."
+    ],
+    [
+      "h",
+      "10. Změny podmínek",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Podmínky se mohou měnit s novými verzemi: aplikace je zobrazí a pokračovat v používání můžeš, jen pokud je přijmeš; jinak můžeš přestat a exportovat svá data."
+    ],
+    [
+      "h",
+      "11. Rozhodné právo a příslušnost",
+      "legge"
+    ],
+    [
+      "p",
+      "Použije se italské právo. Pokud jsi spotřebitel, zůstávají nedotčena imperativní ustanovení země tvého bydliště a příslušnost soudu místa tvého bydliště nebo pobytu (čl. 66-bis italského legislativního dekretu 206/2005)."
+    ],
+    [
+      "h",
+      "12. Kontakt",
+      "contatti"
+    ],
+    [
+      "p",
+      "Hlášení a stížnosti: github.com/Marketto/scattotto/issues."
+    ]
+  ]
+}

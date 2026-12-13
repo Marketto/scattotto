@@ -1,0 +1,233 @@
+{
+  "title": "Scattotto privaatsusteatis ja kasutustingimused",
+  "updated": "Versioon {v}",
+  "summary": [
+    "Sinu sisestatud andmed jäävad sellesse seadmesse: arendaja ei saa ega näe neid.",
+    "Kontot pole vaja ja reklaame pole.",
+    "Anonüümne kasutusstatistika on vabatahtlik ja saad selle igal ajal seadetes välja lülitada.",
+    "Kasutad rakendust omal vastutusel, seaduses lubatud piirides: loe allolevat vastutuse välistust."
+  ],
+  "disclaimerTitle": "Vastutuse välistus",
+  "disclaimer": "Rakendus antakse tasuta kasutada „nagu on“, mingeid garantiisid andmata. Rakenduse oma seadmesse paigaldades ja kasutades nõustud, et arendaja ei vastuta seadusega lubatud ulatuses otsese ega kaudse kahju, andmete kaotsimineku, seadme tõrgete ega rakenduse näidatu põhjal tehtud otsuste eest. Hoia olulistest andmetest koopiaid ekspordifunktsiooniga.",
+  "approve": "Kinnitan eraldi vastutuse välistust (Itaalia tsiviilkoodeksi artiklid 1341 ja 1342).",
+  "privacy": [
+    [
+      "h",
+      "1. Vastutav isik",
+      "titolare"
+    ],
+    [
+      "p",
+      "Scattotto on Marketto poolt mitteprofessionaalselt arendatud tasuta avatud lähtekoodiga rakendus. Arendaja ei saa, ei näe ega säilita sinu sisestatud andmeid: nende andmete puhul ei ole arendaja vastutav töötleja, sest neid töödeldakse sinu seadmes puhtalt isiklikel või kodustel eesmärkidel (määruse (EL) 2016/679 („GDPR“) artikli 2 lõike 2 punkt c). Arendaja on aga vastutav töötleja vabatahtliku anonüümse statistika osas (jaotis 4). Privaatsuskontakt: github.com/Marketto/scattotto/issues (avalik leht: ära avalda seal isikuandmeid)."
+    ],
+    [
+      "h",
+      "2. Millised andmed",
+      "dati"
+    ],
+    [
+      "p",
+      "a) Rakendusse sisestatud andmed: ülesanded (pealkiri, prioriteet, hinnanguline aeg, liik, tähtaeg), rutiinid koos tühistatud või teisaldatud päevadega, une- ja söögiajad, tehtuks märgitud ülesannete tegelik kestus (kasutatakse ainult hinnangute täpsustamiseks) ning ajapäringud, mida saad teistelt sinu enda ühendatud rakendustelt, näiteks Lunibù: neist saab ja säilitab rakendus ainult alguse, kestuse, põhjuse ja saatnud rakenduse, mitte kunagi terviseandmeid. Soovitame mitte kirjutada ülesannete pealkirjadesse terviseandmeid ega teiste inimeste andmeid. b) Seaded (keel, teema, nõusolekuvalikud). c) Tehnilised päringuandmed (IP-aadress, brauser, kuupäev ja kellaaeg), mida rakendust majutav teenus saab nagu iga veebisait."
+    ],
+    [
+      "h",
+      "3. Kus andmeid säilitatakse",
+      "dove"
+    ],
+    [
+      "p",
+      "Andmed jäävad selle seadme brauserisalvestusse (localStorage). Seda salvestust kasutatakse ainult sinu valitud rakenduse toimimiseks, mitte sinu jälgimiseks, mistõttu see ei vaja nõusolekut (direktiivi 2002/58/EÜ artikli 5 lõige 3; Itaalias isikuandmete kaitse seadustiku artikkel 122). Rakendus ei kasuta küpsiseid."
+    ],
+    [
+      "h",
+      "4. Eesmärgid ja õiguslikud alused",
+      "finalita"
+    ],
+    [
+      "p",
+      "a) Rakenduse toimimine: see on teenus, mida taotled kasutustingimustega nõustudes (GDPR artikli 6 lõike 1 punkt b). b) Veebisaidi avaldamine ja turvamine (majutaja tehnilised logid): teenuseosutaja õigustatud huvi (GDPR artikli 6 lõike 1 punkt f). c) Anonüümne kasutusstatistika ainult sinu nõusolekul (GDPR artikli 6 lõike 1 punkt a): see loendab sündmusi nagu „avamine“ või „funktsiooni kasutamine“, ilma küpsiste ja identifikaatoriteta."
+    ],
+    [
+      "h",
+      "5. Kes võivad andmeid saada",
+      "destinatari"
+    ],
+    [
+      "p",
+      "Andmeid ei müüda ega avaldata arendajale. Tehnilisi andmeid võivad saada ainult järgmised teenuseosutajad, kes on sõltumatud vastutavad töötlejad oma privaatsusteatiste alusel: GitHub (Microsoft), mis majutab rakendust GitHub Pagesis ja logib turvalisuse huvides külastajate IP-aadresse; GoatCounter, ainult siis, kui nõustud statistikaga ja mis oma privaatsusteatise kohaselt ei kasuta küpsiseid, ei salvesta IP-aadresse, asub serveritega Euroopa Liidus ega jaga andmeid kolmandate isikutega. Praegu rakendus muid teenuseid ei kasuta: kalendrid ja pilvesalvestus kirjeldatakse siin enne nende sisselülitamist."
+    ],
+    [
+      "h",
+      "6. Edastamine väljapoole Euroopa Liitu",
+      "trasferimenti"
+    ],
+    [
+      "p",
+      "GitHub võib töödelda tehnilisi andmeid Ameerika Ühendriikides. Tema privaatsusteatise kohaselt põhineb edastamine ELi ja USA piisavusotsusel (andmekaitseraamistik, otsus (EL) 2023/1795) või Euroopa Komisjoni tüüplepingutingimustel (GDPR artiklid 45 ja 46)."
+    ],
+    [
+      "h",
+      "7. Kui kaua",
+      "conservazione"
+    ],
+    [
+      "p",
+      "Seadmes olevad andmed säilivad, kuni need rakenduses kustutad või brauseris saidiandmed tühjendad. Arendaja ei säilita midagi. Teenuseosutajate tehnilised logid järgivad nende privaatsusteatistes märgitud tähtaegu."
+    ],
+    [
+      "h",
+      "8. Sinu õigused",
+      "diritti"
+    ],
+    [
+      "p",
+      "Sul on GDPR artiklites 15–22 sätestatud õigused: juurdepääs, parandamine, kustutamine, piiramine, ülekantavus ja vastuväide. Seadmes olevate andmete puhul kasutad neid otse rakenduses (muutmine, eksport, kustutamine); teenuseosutajate hoitavate andmete puhul pöördu nende poole. Statistikanõusoleku saad igal ajal seadetes tagasi võtta, ilma et see mõjutaks rakenduse kasutamist. Kaebuse võid esitada oma elu- või töökoha riigi järelevalveasutusele (Itaalias Garante per la protezione dei dati personali, garanteprivacy.it). Väljaspool Euroopa Liitu on sul samaväärsed õigused oma riigi õiguse alusel, näiteks Ühendkuningriigis (UK GDPR), Šveitsis (FADP) või Brasiilias (LGPD)."
+    ],
+    [
+      "h",
+      "9. Kohustus ja automatiseeritud otsused",
+      "obbligo"
+    ],
+    [
+      "p",
+      "Sa ei ole kohustatud ühtegi andmet sisestama. Rakendus ei tee automatiseeritud otsuseid, millel oleks sinu suhtes õiguslikke tagajärgi (GDPR artikkel 22)."
+    ],
+    [
+      "h",
+      "10. Turvalisus",
+      "sicurezza"
+    ],
+    [
+      "p",
+      "Andmed on kättesaadavad igaühele, kes saab sinu seadet ja brauserit kasutada. Kaitse seadet ekraaniluku abil, ära kasuta rakendust jagatud seadmetes ja hoia eksporditud koopiad turvaliselt."
+    ],
+    [
+      "h",
+      "11. Lapsed",
+      "minori"
+    ],
+    [
+      "p",
+      "Rakendus ei ole spetsiaalselt lastele mõeldud ega küsi vanust. Digitaalse nõusoleku east noorematel (Itaalias 14) võib vabatahtliku statistika sisse lülitada ainult vanema nõusolekul."
+    ],
+    [
+      "h",
+      "12. Muudatused",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Kui see teatis muutub, näitab rakendus seda uuesti ja palub enne jätkamist nõustuda."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Reguleerimisala ja nõustumine",
+      "oggetto"
+    ],
+    [
+      "p",
+      "Need tingimused reguleerivad rakenduse Scattotto kasutamist, mille Marketto („arendaja“) teeb kättesaadavaks tasuta. Rakendust kasutades kinnitad, et oled need läbi lugenud ja nendega nõustunud; kui sa nendega ei nõustu, ära kasuta seda."
+    ],
+    [
+      "h",
+      "2. Litsents",
+      "licenza"
+    ],
+    [
+      "p",
+      "Lähtekood on avatud lähtekoodiga litsentsi PolyForm Noncommercial 1.0.0 all (github.com/Marketto/scattotto). Rakenduse kasutamine on tasuta ja registreerimist ei vaja."
+    ],
+    [
+      "h",
+      "3. Lubatud kasutus",
+      "uso"
+    ],
+    [
+      "p",
+      "Kasuta rakendust seaduslikult. Vastutad selle eest, kuidas seda kasutad, ja sisestatud andmete eest, sh teiste inimeste andmete eest: sisesta need ainult siis, kui sul on selleks õigus."
+    ],
+    [
+      "h",
+      "4. Nõustamise puudumine",
+      "consulenza"
+    ],
+    [
+      "p",
+      "Tulemused, soovitused ja maskoti fraasid on ainult informatiivsed ega asenda spetsialisti. Rakenduse abil tehtud otsused on sinu omad."
+    ],
+    [
+      "h",
+      "5. Kolmandate isikute teenused",
+      "servizi"
+    ],
+    [
+      "p",
+      "Võimalikke vabatahtlikke väliseid teenuseid (näiteks pilve) reguleerivad nende enda tingimused; juurdepääs, võtmed ja teenuseosutajate võetavad kulud on sinu vastutusel."
+    ],
+    [
+      "h",
+      "6. Varukoopiad",
+      "copie"
+    ],
+    [
+      "p",
+      "Andmed võivad kaduda, näiteks brauseri andmete tühjendamisel või seadme rikke tõttu. Ekspordi regulaarselt varukoopia selleks ettenähtud funktsiooniga."
+    ],
+    [
+      "h",
+      "7. Kättesaadavus ja uuendused",
+      "disponibilita"
+    ],
+    [
+      "p",
+      "Rakendus uuendab ennast ise. Arendaja võib seda igal ajal muuta, peatada või lõpetada; ei garanteerita, et see on alati kättesaadav või ühilduv igas seadmes."
+    ],
+    [
+      "h",
+      "8. Garantiide puudumine",
+      "garanzie"
+    ],
+    [
+      "p",
+      "Rakendus antakse „nagu on“ ja „nagu on saadaval“, ilma mingite sõnaselgete või kaudsete garantiideta, seadusega lubatud ulatuses."
+    ],
+    [
+      "h",
+      "9. Vastutuse piiramine",
+      "responsabilita"
+    ],
+    [
+      "p",
+      "Seadusega lubatud suurimas ulatuses arendaja ei vastuta otsese ega kaudse kahju eest, mis tuleneb rakenduse kasutamisest või kasutamise võimatusest, sh andmete kaotsimineku, vigade, rakenduse põhjal tehtud otsuste või kolmandate isikute teenuste tegevuse eest. See klausel ei piira vastutust tahtluse või raske hooletuse eest (Itaalia tsiviilkoodeksi artikkel 1229), kehavigastuse eest ega õiguste eest, mille seadus annab tarbijatele ja millest ei saa loobuda."
+    ],
+    [
+      "h",
+      "10. Tingimuste muutmine",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Tingimused võivad uute versioonidega muutuda: rakendus näitab neid sulle ja saad seda edasi kasutada ainult nendega nõustudes; muidu võid lõpetada ja oma andmed eksportida."
+    ],
+    [
+      "h",
+      "11. Kohaldatav õigus ja jurisdiktsioon",
+      "legge"
+    ],
+    [
+      "p",
+      "Kohaldatakse Itaalia õigust. Kui oled tarbija, jäävad puutumata sinu elukohariigi kohustuslikud normid ning sinu elu- või asukohajärgse kohtu jurisdiktsioon (Itaalia seadusandliku dekreedi 206/2005 artikkel 66-bis)."
+    ],
+    [
+      "h",
+      "12. Kontakt",
+      "contatti"
+    ],
+    [
+      "p",
+      "Teated ja kaebused: github.com/Marketto/scattotto/issues."
+    ]
+  ]
+}

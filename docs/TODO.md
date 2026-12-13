@@ -6,7 +6,7 @@
 - [x] Requisiti in `docs/REQUISITI.md`; logica pura del motore con oracolo (`js/logic/`).
 - [x] Oggi (due viste), Attività con aiuto alla stima, proposta del mattino con swipe, finestra da Lunibù, palette (proposte 2026-12-13-schermate).
 - [x] Ricorrenze: elenco dei prossimi giorni (proposte v2, P1), annulla più giorni, sposta, ripristina.
-- [ ] Traduzioni delle schermate nuove in 40 lingue (skill `traduzioni`): bloccano il deploy.
+- [x] Traduzioni in 42 lingue, interfaccia e testi legali.
 - [ ] Calendari: Google (ID client da variabile del repo), Microsoft 365, file .ics; iCloud e link .ics col ponte (skill `calendari`).
 - [ ] Finestre: link `#finestra=` e casella sul cloud; provare se con `drive.file` la casella scritta da Lunibù è leggibile (decisione 0002).
 - [ ] Lunibù: pulsante/invio della finestra «Cura dei figli» (nel repo di Lunibù, solo se l'utente la collega).

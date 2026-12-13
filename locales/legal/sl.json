@@ -1,0 +1,233 @@
+{
+  "title": "Obvestilo o zasebnosti in pogoji uporabe aplikacije Scattotto",
+  "updated": "Različica {v}",
+  "summary": [
+    "Podatki, ki jih vneseš, ostanejo v tej napravi: razvijalec jih ne prejema in ne vidi.",
+    "Račun ni potreben in oglasov ni.",
+    "Anonimna statistika uporabe je izbirna in jo lahko kadar koli izklopiš v Nastavitvah.",
+    "Aplikacijo uporabljaš na lastno odgovornost, v mejah zakona: preberi izjavo o omejitvi odgovornosti spodaj."
+  ],
+  "disclaimerTitle": "Omejitev odgovornosti",
+  "disclaimer": "Aplikacija je brezplačno na voljo »takšna, kot je«, brez kakršnih koli jamstev. Z namestitvijo in uporabo na svoji napravi sprejemaš, da razvijalec v obsegu, ki ga dovoljuje zakon, ne odgovarja za neposredno ali posredno škodo, izgubo podatkov, okvare naprav ali odločitve, sprejete na podlagi tega, kar aplikacija prikazuje. Pomembne podatke varnostno kopiraj s funkcijo izvoza.",
+  "approve": "Izrecno odobravam omejitev odgovornosti (člena 1341 in 1342 italijanskega civilnega zakonika).",
+  "privacy": [
+    [
+      "h",
+      "1. Kdo je odgovoren",
+      "titolare"
+    ],
+    [
+      "p",
+      "Scattotto je brezplačna aplikacija z odprto kodo, ki jo Marketto razvija neprofesionalno. Razvijalec podatkov, ki jih vneseš, ne prejema, ne vidi in ne hrani: glede teh podatkov ni upravljavec, ker se obdelujejo v tvoji napravi izključno za osebne ali domače namene (člen 2(2)(c) Uredbe (EU) 2016/679, »GDPR«). Razvijalec pa je upravljavec izbirne anonimne statistike (razdelek 4). Stik za zasebnost: github.com/Marketto/scattotto/issues (javna stran: tam ne objavljaj osebnih podatkov)."
+    ],
+    [
+      "h",
+      "2. Kateri podatki",
+      "dati"
+    ],
+    [
+      "p",
+      "a) Podatki, vneseni v aplikacijo: opravila (naslov, prednost, ocenjeni čas, vrsta, rok), rutine s preklicanimi ali prestavljenimi dnevi, ure spanja in obrokov, dejanski čas opravil, označenih kot opravljena (uporablja se samo za izboljšanje ocen), in prošnje za čas, prejete iz drugih aplikacij, ki si jih povezal/a sam/a, na primer Lunibù: iz teh aplikacija prejme in hrani samo začetek, trajanje, razlog in aplikacijo pošiljateljico, nikoli zdravstvenih podatkov. Priporočamo, da v naslove opravil ne pišeš zdravstvenih podatkov ali podatkov drugih oseb. b) Nastavitve (jezik, tema, izbire glede soglasij). c) Tehnični podatki zahteve (naslov IP, brskalnik, datum in ura), ki jih storitev, ki gostuje aplikacijo, prejme kot pri vsakem spletnem mestu."
+    ],
+    [
+      "h",
+      "3. Kje so shranjeni",
+      "dove"
+    ],
+    [
+      "p",
+      "Podatki ostanejo v shrambi brskalnika v tej napravi (localStorage). Ta shramba služi samo delovanju aplikacije, ki si jo izbral/a, in ne sledenju, zato ne zahteva soglasja (člen 5(3) Direktive 2002/58/ES; v Italiji člen 122 Zakonika o zasebnosti). Aplikacija ne uporablja piškotkov."
+    ],
+    [
+      "h",
+      "4. Nameni in pravne podlage",
+      "finalita"
+    ],
+    [
+      "p",
+      "a) Delovanje aplikacije: to je storitev, ki jo zahtevaš s sprejetjem pogojev uporabe (člen 6(1)(b) GDPR). b) Objava in zaščita spletnega mesta (tehnični dnevniki gostitelja): zakoniti interes ponudnika (člen 6(1)(f) GDPR). c) Anonimna statistika uporabe, samo z tvojim soglasjem (člen 6(1)(a) GDPR): šteje dogodke, kot sta »odprtje« ali »uporaba funkcije«, brez piškotkov in identifikatorjev."
+    ],
+    [
+      "h",
+      "5. Kdo lahko prejme podatke",
+      "destinatari"
+    ],
+    [
+      "p",
+      "Nobeni podatki se ne prodajajo ali razkrivajo razvijalcu. Tehnične podatke lahko prejmejo samo ti ponudniki, neodvisni upravljavci po lastnih obvestilih o zasebnosti: GitHub (Microsoft), ki gosti aplikacijo na GitHub Pages in iz varnostnih razlogov beleži naslove IP obiskovalcev; GoatCounter, samo če soglašaš s statistiko, ki po svojem obvestilu o zasebnosti ne uporablja piškotkov, ne shranjuje naslovov IP, ima strežnike v Evropski uniji in podatkov ne deli s tretjimi osebami. Aplikacija danes ne uporablja drugih storitev: koledarji in shranjevanje v oblak bodo, ko pridejo, opisani tu, preden se vklopijo."
+    ],
+    [
+      "h",
+      "6. Prenosi zunaj Evropske unije",
+      "trasferimenti"
+    ],
+    [
+      "p",
+      "GitHub lahko tehnične podatke obdeluje v Združenih državah. Po njegovem obvestilu o zasebnosti se prenosi opirajo na sklep o ustreznosti EU–ZDA (Data Privacy Framework, Sklep (EU) 2023/1795) ali na standardne pogodbene klavzule Evropske komisije (člena 45 in 46 GDPR)."
+    ],
+    [
+      "h",
+      "7. Kako dolgo",
+      "conservazione"
+    ],
+    [
+      "p",
+      "Podatki v napravi ostanejo, dokler jih ne izbrišeš v aplikaciji ali ne počistiš podatkov spletnega mesta v brskalniku. Razvijalec ne hrani ničesar. Tehnični dnevniki ponudnikov sledijo rokom iz njihovih obvestil o zasebnosti."
+    ],
+    [
+      "h",
+      "8. Tvoje pravice",
+      "diritti"
+    ],
+    [
+      "p",
+      "Imaš pravice iz členov 15 do 22 GDPR: dostop, popravek, izbris, omejitev, prenosljivost in ugovor. Za podatke v napravi jih uveljavljaš neposredno v aplikaciji (urejanje, izvoz, brisanje); za podatke, ki jih hranijo ponudniki, se obrni nanje. Soglasje za statistiko lahko kadar koli prekličeš v Nastavitvah, ne da bi to vplivalo na uporabo aplikacije. Pritožbo lahko vložiš pri nadzornem organu države, v kateri živiš ali delaš (v Italiji Garante per la protezione dei dati personali, garanteprivacy.it; v Sloveniji Informacijski pooblaščenec). Zunaj Evropske unije imaš enakovredne pravice po pravu svoje države, na primer v Združenem kraljestvu (UK GDPR), Švici (FADP) ali Braziliji (LGPD)."
+    ],
+    [
+      "h",
+      "9. Obveznost in avtomatizirane odločitve",
+      "obbligo"
+    ],
+    [
+      "p",
+      "Ni te obveznosti vnašati nobenih podatkov. Aplikacija ne sprejema avtomatiziranih odločitev, ki bi imele pravne učinke zate (člen 22 GDPR)."
+    ],
+    [
+      "h",
+      "10. Varnost",
+      "sicurezza"
+    ],
+    [
+      "p",
+      "Podatki so dostopni vsakomur, ki lahko uporablja tvojo napravo in brskalnik. Zaščiti napravo z zaklepom zaslona, aplikacije ne uporabljaj na skupnih napravah in izvožene kopije hrani na varnem."
+    ],
+    [
+      "h",
+      "11. Otroci",
+      "minori"
+    ],
+    [
+      "p",
+      "Aplikacija ni posebej namenjena otrokom in ne sprašuje po starosti. Pod starostjo digitalnega soglasja v posamezni državi (v Italiji 14 let) se lahko izbirna statistika vklopi samo s soglasjem starša."
+    ],
+    [
+      "h",
+      "12. Spremembe",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Če se to obvestilo spremeni, ga aplikacija znova prikaže in te pred nadaljevanjem prosi za sprejetje."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Predmet in sprejetje",
+      "oggetto"
+    ],
+    [
+      "p",
+      "Ti pogoji urejajo uporabo aplikacije Scattotto, ki jo brezplačno daje na voljo Marketto (»razvijalec«). Z uporabo aplikacije potrjuješ, da si jih prebral/a in jih sprejemaš; če jih ne sprejemaš, aplikacije ne uporabljaj."
+    ],
+    [
+      "h",
+      "2. Licenca",
+      "licenza"
+    ],
+    [
+      "p",
+      "Koda je odprtokodna z licenco PolyForm Noncommercial 1.0.0 (github.com/Marketto/scattotto). Uporaba aplikacije je brezplačna in ne zahteva registracije."
+    ],
+    [
+      "h",
+      "3. Dovoljena uporaba",
+      "uso"
+    ],
+    [
+      "p",
+      "Aplikacijo uporabljaj zakonito. Odgovarjaš za način uporabe in za podatke, ki jih vneseš, vključno s podatki o drugih osebah: vnašaj jih samo, če imaš do tega pravico."
+    ],
+    [
+      "h",
+      "4. Brez svetovanja",
+      "consulenza"
+    ],
+    [
+      "p",
+      "Rezultati, predlogi in izreki maskote so zgolj informativni in ne nadomeščajo strokovnjaka. Odločitve, sprejete z uporabo aplikacije, so tvoje."
+    ],
+    [
+      "h",
+      "5. Storitve tretjih oseb",
+      "servizi"
+    ],
+    [
+      "p",
+      "Morebitne izbirne zunanje storitve (na primer oblak) urejajo njihovi lastni pogoji; dostop, ključi in morebitni stroški, ki jih zaračunajo ponudniki, so tvoja skrb."
+    ],
+    [
+      "h",
+      "6. Varnostne kopije",
+      "copie"
+    ],
+    [
+      "p",
+      "Podatke je mogoče izgubiti, na primer s čiščenjem podatkov brskalnika ali zaradi okvare naprave. Redno izvozi varnostno kopijo z ustrezno funkcijo."
+    ],
+    [
+      "h",
+      "7. Razpoložljivost in posodobitve",
+      "disponibilita"
+    ],
+    [
+      "p",
+      "Aplikacija se posodablja sama. Razvijalec jo lahko kadar koli spremeni, začasno ustavi ali ukine; ni zagotovljeno, da bo vedno na voljo ali združljiva z vsako napravo."
+    ],
+    [
+      "h",
+      "8. Brez jamstva",
+      "garanzie"
+    ],
+    [
+      "p",
+      "Aplikacija je na voljo »takšna, kot je« in »kot je na voljo«, brez kakršnih koli jamstev, izrecnih ali implicitnih, v obsegu, ki ga dovoljuje zakon."
+    ],
+    [
+      "h",
+      "9. Omejitev odgovornosti",
+      "responsabilita"
+    ],
+    [
+      "p",
+      "V največjem obsegu, ki ga dovoljuje zakon, razvijalec ne odgovarja za neposredno ali posredno škodo, ki izhaja iz uporabe aplikacije ali nezmožnosti njene uporabe, vključno z izgubo podatkov, napakami, odločitvami, sprejetimi na podlagi aplikacije, ali ravnanjem storitev tretjih oseb. Ta določba ne omejuje odgovornosti za naklep ali hudo malomarnost (člen 1229 italijanskega civilnega zakonika), za telesne poškodbe ali pravic, ki jih zakon priznava potrošnikom in se jim ni mogoče odpovedati."
+    ],
+    [
+      "h",
+      "10. Spremembe pogojev",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Pogoji se lahko spreminjajo z novimi različicami: aplikacija jih prikaže in z uporabo lahko nadaljuješ samo, če jih sprejmeš; sicer lahko nehaš in izvoziš svoje podatke."
+    ],
+    [
+      "h",
+      "11. Pristojno pravo in sodna pristojnost",
+      "legge"
+    ],
+    [
+      "p",
+      "Uporablja se italijansko pravo. Če si potrošnik, ostanejo nedotaknjeni obvezni predpisi države tvojega prebivališča in pristojnost sodišča kraja tvojega prebivališča ali bivališča (člen 66-bis italijanske zakonodajne uredbe 206/2005)."
+    ],
+    [
+      "h",
+      "12. Stik",
+      "contatti"
+    ],
+    [
+      "p",
+      "Prijave in pritožbe: github.com/Marketto/scattotto/issues."
+    ]
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "title": "Scattotto privātuma paziņojums un lietošanas noteikumi",
+  "updated": "Versija {v}",
+  "summary": [
+    "Dati, ko ievadāt, paliek šajā ierīcē: izstrādātājs tos nesaņem un neredz.",
+    "Konts nav vajadzīgs, reklāmu nav.",
+    "Anonīma lietojuma statistika nav obligāta, un jūs to jebkurā brīdī varat izslēgt iestatījumos.",
+    "Lietotni izmantojat uz savu atbildību, likuma pieļautajās robežās: izlasiet turpmāko atrunu."
+  ],
+  "disclaimerTitle": "Atruna",
+  "disclaimer": "Lietotne tiek nodrošināta bez maksas „tāda, kāda tā ir“, bez jebkādām garantijām. Instalējot un izmantojot to savā ierīcē, jūs piekrītat, ka likuma pieļautajā apjomā izstrādātājs neatbild par tiešiem vai netiešiem zaudējumiem, datu zudumu, ierīču darbības traucējumiem vai lēmumiem, kas pieņemti, pamatojoties uz lietotnes rādīto. Svarīgu datu kopijas glabājiet, izmantojot eksportēšanas funkciju.",
+  "approve": "Es īpaši apstiprinu atrunu (Itālijas Civilkodeksa 1341. un 1342. pants).",
+  "privacy": [
+    [
+      "h",
+      "1. Kas ir atbildīgais",
+      "titolare"
+    ],
+    [
+      "p",
+      "Scattotto ir bezmaksas atvērtā koda lietotne, ko neprofesionāli izstrādājis Marketto. Izstrādātājs nesaņem, neredz un neglabā jūsu ievadītos datus: attiecībā uz šiem datiem izstrādātājs nav pārzinis, jo tie tiek apstrādāti jūsu ierīcē tikai personiskām vai mājsaimniecības vajadzībām (Regulas (ES) 2016/679, „VDAR“, 2. panta 2. punkta c) apakšpunkts). Tomēr izstrādātājs ir pārzinis attiecībā uz neobligāto anonīmo statistiku (4. sadaļa). Kontakts privātuma jautājumos: github.com/Marketto/scattotto/issues (publiska lapa: nepublicējiet tur personas datus)."
+    ],
+    [
+      "h",
+      "2. Kādi dati",
+      "dati"
+    ],
+    [
+      "p",
+      "a) Dati, ko ievadāt lietotnē: uzdevumi (nosaukums, prioritāte, paredzamais laiks, veids, termiņš), atkārtojumi ar atceltām vai pārceltām dienām, miega un ēdienreižu laiki, faktiskais laiks uzdevumiem, ko atzīmējat kā paveiktus (izmanto tikai aprēķinu uzlabošanai), un laika pieprasījumi no citām lietotnēm, ko pievienojāt paši, piemēram, Lunibù: no tiem lietotne saņem un glabā tikai sākumu, ilgumu, iemeslu un sūtītāju lietotni, nekad veselības datus. Iesakām uzdevumu nosaukumos nerakstīt veselības datus vai citu cilvēku datus. b) Iestatījumi (valoda, motīvs, piekrišanas izvēles). c) Tehniskie pieprasījuma dati (IP adrese, pārlūks, datums un laiks), ko, tāpat kā jebkura tīmekļa vietne, saņem lietotni mitinošais pakalpojums."
+    ],
+    [
+      "h",
+      "3. Kur tie tiek glabāti",
+      "dove"
+    ],
+    [
+      "p",
+      "Dati tiek glabāti pārlūka krātuvē šajā ierīcē (localStorage). Šī krātuve tiek izmantota tikai jūsu izvēlētās lietotnes darbināšanai, nevis jūsu izsekošanai, tāpēc piekrišana nav vajadzīga (Direktīvas 2002/58/EK 5. panta 3. punkts; Itālijā Privātuma kodeksa 122. pants). Lietotne neizmanto sīkfailus."
+    ],
+    [
+      "h",
+      "4. Nolūki un juridiskais pamats",
+      "finalita"
+    ],
+    [
+      "p",
+      "a) Lietotnes darbības nodrošināšana: tas ir pakalpojums, ko pieprasāt, piekrītot lietošanas noteikumiem (VDAR 6. panta 1. punkta b) apakšpunkts). b) Vietnes publicēšana un aizsardzība (mitināšanas tehniskie žurnāli): pakalpojumu sniedzēja leģitīmās intereses (VDAR 6. panta 1. punkta f) apakšpunkts). c) Anonīma lietojuma statistika, tikai ar jūsu piekrišanu (VDAR 6. panta 1. punkta a) apakšpunkts): tā skaita notikumus, piemēram, „atvēršana“ vai „funkcijas izmantošana“, bez sīkfailiem un identifikatoriem."
+    ],
+    [
+      "h",
+      "5. Kas var saņemt datus",
+      "destinatari"
+    ],
+    [
+      "p",
+      "Dati netiek pārdoti un netiek atklāti izstrādātājam. Tehniskie dati var nonākt tikai pie šiem pakalpojumu sniedzējiem, kas ir neatkarīgi pārziņi saskaņā ar savu privātuma paziņojumu: GitHub (Microsoft), kas mitina lietotni GitHub Pages un drošības nolūkos reģistrē apmeklētāju IP adreses; GoatCounter, tikai ja piekrītat statistikai, kas, kā norādīts tā privātuma paziņojumā, neizmanto sīkfailus, neglabā IP adreses, tā serveri atrodas Eiropas Savienībā un tas nedala datus ar trešajām personām. Šodien lietotne neizmanto citus pakalpojumus: kalendāri un saglabāšana mākonī, kad tie parādīsies, tiks aprakstīti šeit pirms to ieslēgšanas."
+    ],
+    [
+      "h",
+      "6. Nosūtīšana ārpus Eiropas Savienības",
+      "trasferimenti"
+    ],
+    [
+      "p",
+      "GitHub var apstrādāt tehniskos datus Amerikas Savienotajās Valstīs. Saskaņā ar tā privātuma paziņojumu nosūtīšanas pamatā ir ES un ASV līmeņa atbilstības lēmums (Datu privātuma satvars, Lēmums (ES) 2023/1795) vai Eiropas Komisijas standarta līguma klauzulas (VDAR 45. un 46. pants)."
+    ],
+    [
+      "h",
+      "7. Cik ilgi",
+      "conservazione"
+    ],
+    [
+      "p",
+      "Dati ierīcē paliek, līdz tos izdzēšat lietotnē vai notīrāt vietnes datus pārlūkā. Izstrādātājs neglabā neko. Pakalpojumu sniedzēju tehniskie žurnāli tiek glabāti to privātuma paziņojumos norādītos termiņus."
+    ],
+    [
+      "h",
+      "8. Jūsu tiesības",
+      "diritti"
+    ],
+    [
+      "p",
+      "Jums ir VDAR 15.–22. pantā noteiktās tiesības: piekļuve, labošana, dzēšana, ierobežošana, pārnesamība un iebilde. Attiecībā uz datiem ierīcē tās īstenojat tieši lietotnē (rediģēt, eksportēt, dzēst); attiecībā uz pakalpojumu sniedzēju glabātajiem datiem vērsieties pie viņiem. Piekrišanu statistikai varat atsaukt jebkurā brīdī iestatījumos, tas neietekmē lietotnes izmantošanu. Varat iesniegt sūdzību uzraudzības iestādē valstī, kurā dzīvojat vai strādājat (Itālijā Garante per la protezione dei dati personali, garanteprivacy.it). Ārpus Eiropas Savienības jums ir līdzvērtīgas tiesības saskaņā ar jūsu valsts tiesību aktiem, piemēram, Apvienotajā Karalistē (UK GDPR), Šveicē (FADP) vai Brazīlijā (LGPD)."
+    ],
+    [
+      "h",
+      "9. Pienākums un automatizēti lēmumi",
+      "obbligo"
+    ],
+    [
+      "p",
+      "Jums nav pienākuma ievadīt nekādus datus. Lietotne nepieņem automatizētus lēmumus, kas jums rada juridiskas sekas (VDAR 22. pants)."
+    ],
+    [
+      "h",
+      "10. Drošība",
+      "sicurezza"
+    ],
+    [
+      "p",
+      "Dati ir pieejami ikvienam, kas var izmantot jūsu ierīci un pārlūku. Aizsargājiet ierīci ar ekrāna bloķēšanu, neizmantojiet lietotni koplietojamās ierīcēs un glabājiet eksportētās kopijas drošā vietā."
+    ],
+    [
+      "h",
+      "11. Bērni",
+      "minori"
+    ],
+    [
+      "p",
+      "Lietotne nav īpaši paredzēta bērniem un neprasa vecumu. Jaunākiem par digitālās piekrišanas vecumu savā valstī (Itālijā 14 gadi) neobligāto statistiku var ieslēgt tikai ar vecāka piekrišanu."
+    ],
+    [
+      "h",
+      "12. Izmaiņas",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Ja šis paziņojums mainīsies, lietotne to parādīs vēlreiz un lūgs tam piekrist, pirms turpināt."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Darbības joma un piekrišana",
+      "oggetto"
+    ],
+    [
+      "p",
+      "Šie noteikumi reglamentē lietotnes Scattotto lietošanu, ko bez maksas nodrošina Marketto („izstrādātājs“). Izmantojot lietotni, jūs apliecināt, ka esat tos izlasījis un tiem piekrītat; ja nepiekrītat, neizmantojiet to."
+    ],
+    [
+      "h",
+      "2. Licence",
+      "licenza"
+    ],
+    [
+      "p",
+      "Kods ir atvērtā koda saskaņā ar licenci PolyForm Noncommercial 1.0.0 (github.com/Marketto/scattotto). Lietotnes izmantošana ir bez maksas un nav jāreģistrējas."
+    ],
+    [
+      "h",
+      "3. Atļautā lietošana",
+      "uso"
+    ],
+    [
+      "p",
+      "Izmantojiet lietotni likumīgi. Jūs atbildat par to, kā to izmantojat, un par ievadītajiem datiem, tostarp datiem par citām personām: ievadiet tos tikai tad, ja jums ir tiesības."
+    ],
+    [
+      "h",
+      "4. Nav konsultācija",
+      "consulenza"
+    ],
+    [
+      "p",
+      "Rezultāti, ieteikumi un talismana frāzes ir tikai informatīvi un neaizstāj speciālistu. Lēmumi, kas pieņemti, izmantojot lietotni, ir jūsu."
+    ],
+    [
+      "h",
+      "5. Trešo pušu pakalpojumi",
+      "servizi"
+    ],
+    [
+      "p",
+      "Uz jebkuriem neobligātiem ārējiem pakalpojumiem (piemēram, mākoni) attiecas to pašu noteikumi; piekļuve, atslēgas un jebkuras pakalpojumu sniedzēju iekasētās maksas ir jūsu atbildība."
+    ],
+    [
+      "h",
+      "6. Dublējumkopijas",
+      "copie"
+    ],
+    [
+      "p",
+      "Datus var zaudēt, piemēram, notīrot pārlūka datus vai ierīces bojājuma dēļ. Regulāri eksportējiet dublējumkopiju ar šim nolūkam paredzēto funkciju."
+    ],
+    [
+      "h",
+      "7. Pieejamība un atjauninājumi",
+      "disponibilita"
+    ],
+    [
+      "p",
+      "Lietotne atjauninās pati. Izstrādātājs jebkurā laikā var to mainīt, apturēt vai pārtraukt; netiek garantēts, ka tā vienmēr būs pieejama vai saderīga ar katru ierīci."
+    ],
+    [
+      "h",
+      "8. Garantiju neesamība",
+      "garanzie"
+    ],
+    [
+      "p",
+      "Lietotne tiek nodrošināta „tāda, kāda tā ir“ un „kā pieejama“, bez jebkādām tiešām vai netiešām garantijām, likuma pieļautajā apjomā."
+    ],
+    [
+      "h",
+      "9. Atbildības ierobežojums",
+      "responsabilita"
+    ],
+    [
+      "p",
+      "Likuma pieļautajā maksimālajā apjomā izstrādātājs neatbild par tiešiem vai netiešiem zaudējumiem, kas rodas lietotnes izmantošanas vai nespējas to izmantot dēļ, tostarp datu zudumu, kļūdām, lēmumiem, kas pieņemti, pamatojoties uz lietotni, vai trešo pušu pakalpojumu darbībām. Šis noteikums neierobežo atbildību par tīšu nodarījumu vai rupju neuzmanību (Itālijas Civilkodeksa 1229. pants), par miesas bojājumiem vai jebkurām tiesībām, ko likums piešķir patērētājiem un no kurām nevar atteikties."
+    ],
+    [
+      "h",
+      "10. Noteikumu izmaiņas",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Noteikumi var mainīties ar jaunām versijām: lietotne tos parādīs, un turpināt to izmantot varēsiet, tikai tiem piekrītot; pretējā gadījumā varat pārtraukt lietošanu un eksportēt savus datus."
+    ],
+    [
+      "h",
+      "11. Piemērojamie tiesību akti un jurisdikcija",
+      "legge"
+    ],
+    [
+      "p",
+      "Tiek piemēroti Itālijas tiesību akti. Ja esat patērētājs, paliek spēkā jūsu dzīvesvietas valsts obligātās normas un jūsu dzīvesvietas vai uzturēšanās vietas tiesas jurisdikcija (Itālijas likumdošanas dekrēta Nr. 206/2005 66.-bis pants)."
+    ],
+    [
+      "h",
+      "12. Kontakti",
+      "contatti"
+    ],
+    [
+      "p",
+      "Ziņojumi un sūdzības: github.com/Marketto/scattotto/issues."
+    ]
+  ]
+}

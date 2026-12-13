@@ -1,0 +1,233 @@
+{
+  "title": "Scattotto privatumo pranešimas ir naudojimo sąlygos",
+  "updated": "Versija {v}",
+  "summary": [
+    "Jūsų įvedami duomenys lieka šiame įrenginyje: kūrėjas jų negauna ir nemato.",
+    "Paskyros nereikia, reklamos nėra.",
+    "Anoniminė naudojimo statistika yra neprivaloma, ją bet kada galite išjungti nustatymuose.",
+    "Programėle naudojatės savo rizika, įstatymų leidžiamose ribose: perskaitykite toliau pateiktą atsakomybės atsisakymą."
+  ],
+  "disclaimerTitle": "Atsakomybės atsisakymas",
+  "disclaimer": "Programėlė teikiama nemokamai „tokia, kokia yra“, be jokių garantijų. Įdiegdami ir naudodami ją savo įrenginyje sutinkate, kad, įstatymų leidžiamose ribose, kūrėjas neatsako už tiesioginę ar netiesioginę žalą, duomenų praradimą, įrenginių veikimo sutrikimus ar sprendimus, priimtus remiantis tuo, ką rodo programėlė. Svarbių duomenų kopijas saugokite naudodami eksporto funkciją.",
+  "approve": "Aiškiai pritariu atsakomybės atsisakymui (Italijos civilinio kodekso 1341 ir 1342 straipsniai).",
+  "privacy": [
+    [
+      "h",
+      "1. Kas atsakingas",
+      "titolare"
+    ],
+    [
+      "p",
+      "Scattotto yra nemokama atvirojo kodo programėlė, kurią ne profesiniu pagrindu sukūrė Marketto. Kūrėjas negauna, nemato ir nesaugo jūsų įvedamų duomenų: šių duomenų atžvilgiu kūrėjas nėra duomenų valdytojas, nes jie tvarkomi jūsų įrenginyje tik asmeniniais ar namų ūkio tikslais (Reglamento (ES) 2016/679, „BDAR“, 2 straipsnio 2 dalies c punktas). Tačiau kūrėjas yra neprivalomos anoniminės statistikos valdytojas (4 skyrius). Privatumo kontaktas: github.com/Marketto/scattotto/issues (viešas puslapis: ten neskelbkite asmens duomenų)."
+    ],
+    [
+      "h",
+      "2. Kokie duomenys",
+      "dati"
+    ],
+    [
+      "p",
+      "a) Programėlėje įvedami duomenys: užduotys (pavadinimas, prioritetas, numatytas laikas, tipas, terminas), pasikartojimai su atšauktomis ar perkeltomis dienomis, miego ir valgių laikai, faktinis atliktomis pažymėtų užduočių laikas (naudojamas tik įverčiams gerinti) ir laiko prašymai iš kitų programėlių, kurias prijungėte patys, pavyzdžiui, Lunibù: iš jų programėlė gauna ir saugo tik pradžią, trukmę, priežastį ir siunčiančią programėlę, niekada sveikatos duomenų. Rekomenduojame užduočių pavadinimuose nerašyti sveikatos duomenų ar kitų žmonių duomenų. b) Nustatymai (kalba, tema, sutikimų pasirinkimai). c) Techniniai užklausos duomenys (IP adresas, naršyklė, data ir laikas), kuriuos, kaip ir bet kuri svetainė, gauna programėlę talpinanti paslauga."
+    ],
+    [
+      "h",
+      "3. Kur saugoma",
+      "dove"
+    ],
+    [
+      "p",
+      "Duomenys saugomi naršyklės saugykloje šiame įrenginyje (localStorage). Ši saugykla naudojama tik jūsų pasirinktai programėlei veikti, o ne jums sekti, todėl sutikimo nereikia (Direktyvos 2002/58/EB 5 straipsnio 3 dalis; Italijoje Privatumo kodekso 122 straipsnis). Programėlė nenaudoja slapukų."
+    ],
+    [
+      "h",
+      "4. Tikslai ir teisinis pagrindas",
+      "finalita"
+    ],
+    [
+      "p",
+      "a) Programėlės veikimo užtikrinimas: tai paslauga, kurios prašote sutikdami su naudojimo sąlygomis (BDAR 6 straipsnio 1 dalies b punktas). b) Svetainės skelbimas ir apsauga (talpinimo techniniai žurnalai): teikėjo teisėtas interesas (BDAR 6 straipsnio 1 dalies f punktas). c) Anoniminė naudojimo statistika, tik gavus jūsų sutikimą (BDAR 6 straipsnio 1 dalies a punktas): ji skaičiuoja tokius įvykius kaip „atidarymas“ ar „funkcijos naudojimas“, be slapukų ir identifikatorių."
+    ],
+    [
+      "h",
+      "5. Kas gali gauti duomenis",
+      "destinatari"
+    ],
+    [
+      "p",
+      "Jokie duomenys neparduodami ir kūrėjui neatskleidžiami. Techniniai duomenys gali patekti tik šiems teikėjams, savarankiškiems valdytojams pagal jų privatumo pranešimus: GitHub (Microsoft), kuris talpina programėlę GitHub Pages ir saugumo tikslais registruoja lankytojų IP adresus; GoatCounter, tik jei sutinkate su statistika, kuris pagal savo privatumo pranešimą nenaudoja slapukų, nesaugo IP adresų, turi serverius Europos Sąjungoje ir nesidalija duomenimis su trečiosiomis šalimis. Šiandien programėlė nenaudoja kitų paslaugų: kalendoriai ir saugojimas debesyje, kai jie atsiras, bus aprašyti čia prieš juos įjungiant."
+    ],
+    [
+      "h",
+      "6. Perdavimas už Europos Sąjungos ribų",
+      "trasferimenti"
+    ],
+    [
+      "p",
+      "GitHub gali tvarkyti techninius duomenis Jungtinėse Valstijose. Pagal jo privatumo pranešimą, duomenys perduodami remiantis ES ir JAV tinkamumo sprendimu (Duomenų privatumo sistema, Sprendimas (ES) 2023/1795) arba Europos Komisijos standartinėmis sutarčių sąlygomis (BDAR 45 ir 46 straipsniai)."
+    ],
+    [
+      "h",
+      "7. Kiek laiko",
+      "conservazione"
+    ],
+    [
+      "p",
+      "Įrenginyje esantys duomenys lieka, kol juos ištrinsite programėlėje arba išvalysite svetainės duomenis naršyklėje. Kūrėjas nieko nesaugo. Teikėjų techniniai žurnalai saugomi jų privatumo pranešimuose nurodytus laikotarpius."
+    ],
+    [
+      "h",
+      "8. Jūsų teisės",
+      "diritti"
+    ],
+    [
+      "p",
+      "Turite BDAR 15–22 straipsniuose numatytas teises: susipažinti, ištaisyti, ištrinti, apriboti, perkelti ir nesutikti. Įrenginyje esančių duomenų atžvilgiu jas vykdote tiesiogiai programėlėje (redaguoti, eksportuoti, ištrinti); dėl teikėjų turimų duomenų kreipkitės į juos. Sutikimą dėl statistikos bet kada galite atšaukti nustatymuose, tai neturės įtakos naudojimuisi programėle. Galite pateikti skundą jūsų gyvenamosios ar darbo vietos šalies priežiūros institucijai (Italijoje Garante per la protezione dei dati personali, garanteprivacy.it). Už Europos Sąjungos ribų turite lygiavertes teises pagal savo šalies teisę, pavyzdžiui, Jungtinėje Karalystėje (UK GDPR), Šveicarijoje (FADP) ar Brazilijoje (LGPD)."
+    ],
+    [
+      "h",
+      "9. Pareiga ir automatizuoti sprendimai",
+      "obbligo"
+    ],
+    [
+      "p",
+      "Neprivalote įvesti jokių duomenų. Programėlė nepriima automatizuotų sprendimų, sukeliančių jums teisinių pasekmių (BDAR 22 straipsnis)."
+    ],
+    [
+      "h",
+      "10. Saugumas",
+      "sicurezza"
+    ],
+    [
+      "p",
+      "Duomenys prieinami kiekvienam, kas gali naudotis jūsų įrenginiu ir naršykle. Apsaugokite įrenginį ekrano užraktu, nenaudokite programėlės bendrai naudojamuose įrenginiuose ir saugiai laikykite eksportuotas kopijas."
+    ],
+    [
+      "h",
+      "11. Vaikai",
+      "minori"
+    ],
+    [
+      "p",
+      "Programėlė nėra specialiai skirta vaikams ir neprašo amžiaus. Jaunesniems nei skaitmeninio sutikimo amžius jų šalyje (Italijoje 14 metų), neprivalomą statistiką galima įjungti tik gavus tėvų sutikimą."
+    ],
+    [
+      "h",
+      "12. Pakeitimai",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Jei šis pranešimas pasikeis, programėlė parodys jį iš naujo ir prieš tęsiant paprašys su juo sutikti."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Taikymo sritis ir sutikimas",
+      "oggetto"
+    ],
+    [
+      "p",
+      "Šios sąlygos reglamentuoja programėlės Scattotto, kurią nemokamai teikia Marketto („kūrėjas“), naudojimą. Naudodamiesi programėle patvirtinate, kad jas perskaitėte ir sutinkate; jei nesutinkate, nesinaudokite."
+    ],
+    [
+      "h",
+      "2. Licencija",
+      "licenza"
+    ],
+    [
+      "p",
+      "Kodas yra atvirojo kodo pagal PolyForm Noncommercial 1.0.0 licenciją (github.com/Marketto/scattotto). Programėle naudotis nemokama ir registruotis nereikia."
+    ],
+    [
+      "h",
+      "3. Leidžiamas naudojimas",
+      "uso"
+    ],
+    [
+      "p",
+      "Naudokitės programėle teisėtai. Atsakote už tai, kaip ja naudojatės, ir už įvedamus duomenis, įskaitant duomenis apie kitus asmenis: įveskite juos tik tada, jei turite teisę."
+    ],
+    [
+      "h",
+      "4. Ne konsultacija",
+      "consulenza"
+    ],
+    [
+      "p",
+      "Rezultatai, pasiūlymai ir talismano frazės yra tik informacinio pobūdžio ir nepakeičia specialisto. Sprendimai, priimti naudojantis programėle, yra jūsų."
+    ],
+    [
+      "h",
+      "5. Trečiųjų šalių paslaugos",
+      "servizi"
+    ],
+    [
+      "p",
+      "Bet kokioms neprivalomoms išorinėms paslaugoms (pavyzdžiui, debesijai) taikomos jų pačių sąlygos; prieiga, raktai ir bet kokie teikėjų imami mokesčiai yra jūsų atsakomybė."
+    ],
+    [
+      "h",
+      "6. Atsarginės kopijos",
+      "copie"
+    ],
+    [
+      "p",
+      "Duomenys gali būti prarasti, pavyzdžiui, išvalius naršyklės duomenis arba dėl įrenginio gedimo. Reguliariai eksportuokite atsarginę kopiją skirta funkcija."
+    ],
+    [
+      "h",
+      "7. Prieinamumas ir atnaujinimai",
+      "disponibilita"
+    ],
+    [
+      "p",
+      "Programėlė atsinaujina pati. Kūrėjas gali bet kada ją keisti, sustabdyti ar nutraukti; negarantuojama, kad ji visada bus prieinama ar suderinama su kiekvienu įrenginiu."
+    ],
+    [
+      "h",
+      "8. Garantijų nebuvimas",
+      "garanzie"
+    ],
+    [
+      "p",
+      "Programėlė teikiama „tokia, kokia yra“ ir „kaip prieinama“, be jokių aiškių ar numanomų garantijų, įstatymų leidžiamose ribose."
+    ],
+    [
+      "h",
+      "9. Atsakomybės apribojimas",
+      "responsabilita"
+    ],
+    [
+      "p",
+      "Kiek leidžia įstatymai, kūrėjas neatsako už tiesioginę ar netiesioginę žalą, atsiradusią naudojantis programėle ar negalint ja naudotis, įskaitant duomenų praradimą, klaidas, sprendimus, priimtus remiantis programėle, ar trečiųjų šalių paslaugų veiksmus. Ši nuostata neapriboja atsakomybės už tyčią ar didelį neatsargumą (Italijos civilinio kodekso 1229 straipsnis), už asmens sužalojimą ar teisių, kurias įstatymas suteikia vartotojams ir kurių negalima atsisakyti."
+    ],
+    [
+      "h",
+      "10. Sąlygų pakeitimai",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Sąlygos gali keistis su naujomis versijomis: programėlė jas parodys, o toliau naudotis ja galėsite tik su jomis sutikę; priešingu atveju galite nustoti naudotis ir eksportuoti savo duomenis."
+    ],
+    [
+      "h",
+      "11. Taikytina teisė ir jurisdikcija",
+      "legge"
+    ],
+    [
+      "p",
+      "Taikoma Italijos teisė. Jei esate vartotojas, išlieka jūsų gyvenamosios šalies imperatyvios normos ir jūsų gyvenamosios ar buvimo vietos teismo jurisdikcija (Italijos 206/2005 įstatyminio dekreto 66-bis straipsnis)."
+    ],
+    [
+      "h",
+      "12. Kontaktai",
+      "contatti"
+    ],
+    [
+      "p",
+      "Pranešimai ir skundai: github.com/Marketto/scattotto/issues."
+    ]
+  ]
+}

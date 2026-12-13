@@ -1,0 +1,233 @@
+{
+  "title": "Persónuverndarstefna og notkunarskilmálar Scattotto",
+  "updated": "Útgáfa {v}",
+  "summary": [
+    "Gögnin sem þú slærð inn verða áfram í þessu tæki: þróunaraðilinn tekur ekki við þeim og sér þau ekki.",
+    "Enginn aðgangur nauðsynlegur og engar auglýsingar.",
+    "Nafnlaus notkunartölfræði er valfrjáls og þú getur slökkt á henni hvenær sem er í Stillingum.",
+    "Þú notar appið á eigin ábyrgð, innan marka laga: lestu fyrirvarann hér að neðan."
+  ],
+  "disclaimerTitle": "Fyrirvari",
+  "disclaimer": "Appið er veitt án endurgjalds „eins og það er“, án nokkurrar ábyrgðar. Með því að setja það upp og nota í tækinu þínu samþykkir þú að þróunaraðilinn beri, að því marki sem lög leyfa, ekki ábyrgð á beinu eða óbeinu tjóni, gagnatapi, bilunum í tækjum eða ákvörðunum sem teknar eru á grundvelli þess sem appið sýnir. Geymdu afrit af mikilvægum gögnum með útflutningsaðgerðinni.",
+  "approve": "Ég samþykki sérstaklega fyrirvarann (greinar 1341 og 1342 í ítölsku einkamálalögunum).",
+  "privacy": [
+    [
+      "h",
+      "1. Hver ber ábyrgð",
+      "titolare"
+    ],
+    [
+      "p",
+      "Scattotto er ókeypis app með opnum hugbúnaði, þróað af Marketto án atvinnuskyni. Þróunaraðilinn tekur ekki við, sér ekki og geymir ekki gögnin sem þú slærð inn: að því er varðar þessi gögn er þróunaraðilinn ekki ábyrgðaraðili, því þau eru unnin í tækinu þínu í eingöngu persónulegum tilgangi eða á heimili (c-liður 2. mgr. 2. gr. reglugerðar (ESB) 2016/679, „GDPR“). Þróunaraðilinn er hins vegar ábyrgðaraðili valfrjálsu nafnlausu tölfræðinnar (4. liður). Samband vegna persónuverndar: github.com/Marketto/scattotto/issues (opinber síða: birtu engar persónuupplýsingar þar)."
+    ],
+    [
+      "h",
+      "2. Hvaða gögn",
+      "dati"
+    ],
+    [
+      "p",
+      "a) Gögn sem þú slærð inn í appið: verkefni (titill, forgangur, áætlaður tími, tegund, frestur), venjur með niðurfelldum eða færðum dögum, svefn- og matartímar, raunverulegur tími verkefna sem þú merkir sem lokið (notaður eingöngu til að bæta áætlanir) og tímabeiðnir sem þú færð frá öðrum öppum sem þú tengdir sjálf(ur), svo sem Lunibù: úr þeim tekur appið við og geymir aðeins upphaf, lengd, ástæðu og sendandi app, aldrei heilsufarsgögn. Við mælum með að þú skrifir ekki heilsufarsgögn eða gögn annarra í titla verkefna. b) Stillingar (tungumál, þema, val um samþykki). c) Tæknileg beiðnigögn (IP-tala, vafri, dagsetning og tími), sem þjónustan sem hýsir appið fær eins og hver önnur vefsíða."
+    ],
+    [
+      "h",
+      "3. Hvar þau eru geymd",
+      "dove"
+    ],
+    [
+      "p",
+      "Gögnin eru áfram í geymslu vafrans í þessu tæki (localStorage). Þessi geymsla er eingöngu notuð til að láta appið sem þú valdir virka en ekki til að rekja þig, svo hún krefst ekki samþykkis (3. mgr. 5. gr. tilskipunar 2002/58/EB; á Ítalíu 122. gr. persónuverndarlaganna). Appið notar ekki vafrakökur."
+    ],
+    [
+      "h",
+      "4. Tilgangur og lagagrundvöllur",
+      "finalita"
+    ],
+    [
+      "p",
+      "a) Að láta appið virka: það er þjónustan sem þú óskar eftir með því að samþykkja notkunarskilmálana (b-liður 1. mgr. 6. gr. GDPR). b) Útgáfa og öryggi vefsvæðisins (tæknilegar skrár hjá hýsingaraðila): lögmætir hagsmunir þjónustuveitanda (f-liður 1. mgr. 6. gr. GDPR). c) Nafnlaus notkunartölfræði, aðeins með samþykki þínu (a-liður 1. mgr. 6. gr. GDPR): hún telur atburði eins og „opna“ eða „aðgerð notuð“, án vafrakaka eða auðkenna."
+    ],
+    [
+      "h",
+      "5. Hverjir kunna að fá gögn",
+      "destinatari"
+    ],
+    [
+      "p",
+      "Engin gögn eru seld eða afhent þróunaraðilanum. Tæknileg gögn geta aðeins borist þessum þjónustuveitendum, sem eru sjálfstæðir ábyrgðaraðilar samkvæmt eigin persónuverndarstefnum: GitHub (Microsoft), sem hýsir appið á GitHub Pages og skráir IP-tölur gesta af öryggisástæðum; GoatCounter, aðeins ef þú samþykkir tölfræði, sem samkvæmt persónuverndarstefnu sinni notar ekki vafrakökur, geymir ekki IP-tölur, hefur netþjóna sína í Evrópusambandinu og deilir ekki gögnum með þriðju aðilum. Í dag notar appið engar aðrar þjónustur: dagatöl og skýjavistun verða lýst hér áður en kveikt er á þeim, þegar þau koma."
+    ],
+    [
+      "h",
+      "6. Miðlun út fyrir Evrópusambandið",
+      "trasferimenti"
+    ],
+    [
+      "p",
+      "GitHub kann að vinna tæknileg gögn í Bandaríkjunum. Samkvæmt persónuverndarstefnu sinni byggist miðlunin á ákvörðun um fullnægjandi vernd milli ESB og Bandaríkjanna (Data Privacy Framework, ákvörðun (ESB) 2023/1795) eða á stöðluðum samningsákvæðum Evrópuframkvæmdastjórnarinnar (45. og 46. gr. GDPR)."
+    ],
+    [
+      "h",
+      "7. Hversu lengi",
+      "conservazione"
+    ],
+    [
+      "p",
+      "Gögn í tækinu eru áfram þar til þú eyðir þeim í appinu eða hreinsar vefsvæðisgögn í vafranum. Þróunaraðilinn geymir ekkert. Tæknilegar skrár þjónustuveitenda fylgja tímabilunum í persónuverndarstefnum þeirra."
+    ],
+    [
+      "h",
+      "8. Réttindi þín",
+      "diritti"
+    ],
+    [
+      "p",
+      "Þú átt réttindin sem kveðið er á um í 15. til 22. gr. GDPR: aðgang, leiðréttingu, eyðingu, takmörkun, flutning gagna og andmæli. Varðandi gögn í tækinu nýtir þú þau beint í appinu (breyta, flytja út, eyða); varðandi gögn hjá þjónustuveitendum hefur þú samband við þá. Þú getur afturkallað samþykki fyrir tölfræði hvenær sem er í Stillingum, án þess að það hafi áhrif á notkun þína á appinu. Þú getur lagt fram kvörtun hjá eftirlitsyfirvaldi í landinu þar sem þú býrð eða starfar (á Ítalíu Garante per la protezione dei dati personali, garanteprivacy.it). Utan Evrópusambandsins átt þú sambærileg réttindi samkvæmt lögum lands þíns, til dæmis í Bretlandi (UK GDPR), Sviss (FADP) eða Brasilíu (LGPD)."
+    ],
+    [
+      "h",
+      "9. Skylda og sjálfvirkar ákvarðanir",
+      "obbligo"
+    ],
+    [
+      "p",
+      "Þér er ekki skylt að slá inn nein gögn. Appið tekur engar sjálfvirkar ákvarðanir sem hafa réttaráhrif gagnvart þér (22. gr. GDPR)."
+    ],
+    [
+      "h",
+      "10. Öryggi",
+      "sicurezza"
+    ],
+    [
+      "p",
+      "Gögnin eru aðgengileg öllum sem geta notað tækið þitt og vafrann. Verndaðu tækið með skjálás, notaðu ekki appið í sameiginlegum tækjum og geymdu útfluttu afritin á öruggum stað."
+    ],
+    [
+      "h",
+      "11. Börn",
+      "minori"
+    ],
+    [
+      "p",
+      "Appið er ekki sérstaklega hannað fyrir börn og spyr ekki um aldur. Undir aldri stafræns samþykkis í heimalandi þeirra (14 ár á Ítalíu) má aðeins kveikja á valfrjálsu tölfræðinni með samþykki foreldris."
+    ],
+    [
+      "h",
+      "12. Breytingar",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Ef þessi stefna breytist sýnir appið hana aftur og biður þig um að samþykkja hana áður en þú heldur áfram."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Gildissvið og samþykki",
+      "oggetto"
+    ],
+    [
+      "p",
+      "Þessir skilmálar gilda um notkun appsins Scattotto, sem Marketto („þróunaraðilinn“) býður án endurgjalds. Með því að nota appið staðfestir þú að þú hafir lesið þá og samþykkt; ef þú samþykkir þá ekki skaltu ekki nota það."
+    ],
+    [
+      "h",
+      "2. Leyfi",
+      "licenza"
+    ],
+    [
+      "p",
+      "Kóðinn er opinn hugbúnaður með PolyForm Noncommercial 1.0.0 leyfinu (github.com/Marketto/scattotto). Notkun appsins er ókeypis og krefst engrar skráningar."
+    ],
+    [
+      "h",
+      "3. Leyfileg notkun",
+      "uso"
+    ],
+    [
+      "p",
+      "Notaðu appið í samræmi við lög. Þú berð ábyrgð á því hvernig þú notar það og á gögnunum sem þú slærð inn, þar á meðal gögnum um annað fólk: sláðu þau aðeins inn ef þú hefur rétt til þess."
+    ],
+    [
+      "h",
+      "4. Engin ráðgjöf",
+      "consulenza"
+    ],
+    [
+      "p",
+      "Niðurstöður, ábendingar og setningar lukkudýrsins eru eingöngu til upplýsinga og koma ekki í stað fagmanns. Ákvarðanir sem teknar eru með hjálp appsins eru þínar."
+    ],
+    [
+      "h",
+      "5. Þjónusta þriðju aðila",
+      "servizi"
+    ],
+    [
+      "p",
+      "Valfrjálsar ytri þjónustur (til dæmis ský) lúta eigin skilmálum; aðgangur, lyklar og hugsanlegur kostnaður sem þjónustuveitendur innheimta er á þína ábyrgð."
+    ],
+    [
+      "h",
+      "6. Afrit",
+      "copie"
+    ],
+    [
+      "p",
+      "Gögn geta glatast, til dæmis við hreinsun vafragagna eða vegna bilunar í tæki. Fluttu reglulega út afrit með sérstakri aðgerð."
+    ],
+    [
+      "h",
+      "7. Aðgengi og uppfærslur",
+      "disponibilita"
+    ],
+    [
+      "p",
+      "Appið uppfærir sig sjálft. Þróunaraðilinn getur hvenær sem er breytt því, stöðvað eða hætt með það; engin trygging er fyrir því að það sé alltaf aðgengilegt eða samhæft öllum tækjum."
+    ],
+    [
+      "h",
+      "8. Engin ábyrgð",
+      "garanzie"
+    ],
+    [
+      "p",
+      "Appið er veitt „eins og það er“ og „eins og það er í boði“, án nokkurrar ábyrgðar, hvorki beinnar né óbeinnar, að því marki sem lög leyfa."
+    ],
+    [
+      "h",
+      "9. Takmörkun ábyrgðar",
+      "responsabilita"
+    ],
+    [
+      "p",
+      "Að því marki sem lög leyfa ber þróunaraðilinn ekki ábyrgð á beinu eða óbeinu tjóni sem hlýst af notkun appsins eða því að geta ekki notað það, þar með talið gagnatapi, villum, ákvörðunum sem teknar eru á grundvelli appsins eða athöfnum þjónustu þriðju aðila. Þetta ákvæði takmarkar ekki ábyrgð vegna ásetnings eða stórfellds gáleysis (1229. gr. ítölsku einkamálalaganna), vegna líkamstjóns eða réttinda sem lög veita neytendum og ekki er unnt að afsala sér."
+    ],
+    [
+      "h",
+      "10. Breytingar á skilmálum",
+      "modifiche"
+    ],
+    [
+      "p",
+      "Skilmálunum getur verið breytt með nýjum útgáfum: appið sýnir þér þá og þú getur aðeins haldið áfram að nota það með því að samþykkja þá; annars getur þú hætt og flutt út gögnin þín."
+    ],
+    [
+      "h",
+      "11. Gildandi lög og lögsaga",
+      "legge"
+    ],
+    [
+      "p",
+      "Ítölsk lög gilda. Ef þú ert neytandi haldast óbreyttar ófrávíkjanlegar reglur í búsetulandi þínu og lögsaga dómstólsins á búsetu- eða dvalarstað þínum (66. gr. bis ítölsku lagaboðsins 206/2005)."
+    ],
+    [
+      "h",
+      "12. Samband",
+      "contatti"
+    ],
+    [
+      "p",
+      "Ábendingar og kvartanir: github.com/Marketto/scattotto/issues."
+    ]
+  ]
+}
